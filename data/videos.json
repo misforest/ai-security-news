@@ -1,6 +1,6 @@
 {
  "note": "以 YouTube 公開影片為來源，依上架日期由新到舊排列；標示「約」的日期為依搜尋結果推估。",
- "updatedAt": "2026-11-28T08:20:00+08:00",
+ "updatedAt": "2026-11-29T08:15:00+08:00",
  "videos": [
   {
    "approx": false,
@@ -153,6 +153,21 @@
    "title": "徹底解放！Gemini「技能 Skill」全新功能登場！不用複雜提示詞，教一次就能自動搞定所有工作！【欸那個AJ】",
    "type": "課程",
    "zone": "AJ"
+  },
+  {
+   "id": "96KCGV-Ykx4",
+   "type": "講座",
+   "title": "【下班國際線】馬斯克大變臉！台積電只能當房客？Intel沒出局？烏凌翔揭Terafab晶片戰內幕 ft.烏凌翔 Ep.71路怡珍",
+   "speaker": "烏凌翔（主持：路怡珍）",
+   "channel": "風傳媒 The Storm Media",
+   "date": "2026-10-10",
+   "approx": true,
+   "summary": "風傳媒《下班國際線》第 71 集節目專訪，依標題談馬斯克晶片計畫 Terafab、台積電與 Intel 在 AI 晶片競局中的角色。",
+   "tags": [
+    "AI 晶片",
+    "半導體",
+    "節目專訪"
+   ]
   },
   {
    "approx": false,

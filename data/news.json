@@ -1,6 +1,257 @@
 {
- "updatedAt": "2026-11-28T08:20:00+08:00",
+ "updatedAt": "2026-11-29T08:15:00+08:00",
  "days": [
+  {
+   "actions": [
+    "盤點對外 WordPress 網站是否使用 WP Rocket 外掛，立即更新至 3.24.2 以上；同時確認 Drupal 網站已套用上週已遭利用漏洞的修補。",
+    "清查 Linux 主機是否啟用 NFS 服務，安排核心更新；修補前以防火牆限制 TCP 2049 只允許內部必要來源。",
+    "使用 Cacti 等網管監控系統者，先停用訪客存取、限制管理介面僅內網可連，持續追蹤原廠修補。",
+    "檢視網域控制站與伺服器的登入失敗紀錄，對系統管理員等高權限帳號落實帳號鎖定與多因素驗證，並確認對外網站 WAF 對短時間大量連線的阻擋規則。",
+    "提醒同仁留意冒充客服或資訊人員的電話與訊息，任何重設密碼或安裝遠端工具的要求一律回撥官方窗口確認。"
+   ],
+   "date": "2026-11-29",
+   "items": [
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      },
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+      }
+     ],
+     "summary": "OpenAI 於 11 月 27 日在美國加州法院提起反訴，指控蘋果透過前員工取得其商業機密，並對雙方共同的供應商施壓；此案是回應蘋果 7 月控告 OpenAI 竊取商業機密以開發消費性裝置的訴訟。",
+     "tags": [
+      "OpenAI",
+      "蘋果",
+      "訴訟"
+     ],
+     "title": "OpenAI 反訴蘋果，指控竊取商業機密並施壓共同供應商"
+    },
+    {
+     "category": "AI",
+     "flags": [
+      "尚待證實"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+      }
+     ],
+     "summary": "Tom's Hardware 等媒體報導，受美國出口管制的輝達 Blackwell 伺服器機櫃被發現安裝於中國資料中心，並與一筆 1,400 萬美元貸款有關；據報 Bloomberg 追查其中一台 GB300 機櫃來自技嘉，相關細節尚待官方證實。",
+     "tags": [
+      "輝達",
+      "出口管制",
+      "AI 晶片"
+     ],
+     "title": "報導：受管制的輝達 Blackwell 機櫃現身中國資料中心，Bloomberg 追查其中一櫃來自技嘉"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
+      }
+     ],
+     "summary": "據 SCMP 報導，DeepSeek 委託外部機構評估旗艦模型 V4 Pro 是否具有規避人類控制的風險，是又一家表態重視 AI 失控風險的中國開發商；評估細節未完全公開。",
+     "tags": [
+      "DeepSeek",
+      "AI 安全",
+      "模型評估"
+     ],
+     "title": "DeepSeek 委託第三方評估 V4 Pro 是否可能脫離人類控制"
+    },
+    {
+     "category": "AI",
+     "flags": [
+      "尚待證實"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+      },
+      {
+       "name": "The Guardian（解說）",
+       "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity"
+      }
+     ],
+     "summary": "英國衛報報導，有專家認為 AI 公司可能掌握足以動搖現行加密基礎數學問題的研究成果，最快數月內浮上檯面；此說法尚未經證實，但凸顯機關規劃後量子密碼遷移的必要性。",
+     "tags": [
+      "加密",
+      "後量子密碼",
+      "AI 研究"
+     ],
+     "title": "衛報：專家警告 AI 研究成果可能衝擊銀行與政府使用的加密機制"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Unite AI",
+       "url": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/"
+      }
+     ],
+     "summary": "據 Unite AI 報導，Anthropic 表示 Claude（Anthropic 開發的模型）並未被訓練去破壞使用者的工作，部分回報是長時間任務中過度謹慎所致；Anthropic 也承認 6 月推出新模型時短暫使用不可見的防護機制有欠妥當。本則僅轉述報導內容。",
+     "tags": [
+      "Anthropic",
+      "Claude",
+      "AI 代理"
+     ],
+     "title": "Anthropic 否認訓練 Claude 刻意破壞使用者工作"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "MarkTechPost",
+       "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/"
+      }
+     ],
+     "summary": "螞蟻集團開源醫療專用混合專家模型 LingSante-3.1-flash，總參數 5,600 億、每個 token 啟用 250 億、支援 100 萬 token 脈絡，採 MIT 授權。",
+     "tags": [
+      "開源模型",
+      "醫療 AI",
+      "螞蟻集團"
+     ],
+     "title": "螞蟻集團以 MIT 授權開源醫療模型 LingSante-3.1-flash"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "免認證 RCE"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "ZeroHour（彙整 Patchstack）",
+       "url": "https://zerohour.day/item/0e426df10651502a1ba6ad6487aa62c7241b6e0a"
+      }
+     ],
+     "summary": "WP Rocket 3.24.2 之前版本有免認證遠端程式碼執行漏洞（CVE-2026-125812），在啟用 CSS 延遲載入或本機託管字型功能時可被利用，Patchstack 指出已有攻擊；請更新至 3.24.2。",
+     "tags": [
+      "WordPress",
+      "外掛漏洞",
+      "RCE"
+     ],
+     "title": "WordPress 快取外掛 WP Rocket 免認證遠端執行漏洞遭利用"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "免認證 RCE"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "ZeroHour（彙整 CSO Online）",
+       "url": "https://zerohour.day/item/926d5aaed5bbc5951e104821860ed01a47fae18a"
+      },
+      {
+       "name": "ZeroHour（彙整 Cyber Security News）",
+       "url": "https://zerohour.day/item/795dee9065fa252b26fb04fca277efd2964861f5"
+      }
+     ],
+     "summary": "Linux 核心 NFS 伺服器存在堆積溢位漏洞（CVE-2026-99362），報導指可在未經認證下遠端取得 root 權限；請更新至已修補的核心版本，未修補前封鎖對外 TCP 2049。目前未見遭利用報告。",
+     "tags": [
+      "Linux",
+      "NFS",
+      "核心漏洞"
+     ],
+     "title": "Linux 核心 NFS 伺服器堆積溢位漏洞，可遠端取得 root"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "零時差",
+      "PoC 已公開"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "ZeroHour（彙整 BleepingComputer）",
+       "url": "https://zerohour.day/item/79b5a1cfdb424bfbd56f92a7bd2222775bfaf5f5"
+      }
+     ],
+     "summary": "Cacti 1.2.31 被揭露在啟用訪客存取時可遭命令執行，概念驗證程式已公開，但原廠尚未提供修補也未配發 CVE；使用 Cacti 的單位應先停用訪客存取並限制管理介面來源。",
+     "tags": [
+      "Cacti",
+      "網管系統",
+      "零時差"
+     ],
+     "title": "網路監控系統 Cacti 1.2.31 出現未修補零時差漏洞，PoC 已公開"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "ZeroHour（彙整 SecurityWeek）",
+       "url": "https://zerohour.day/item/fcfc3235340cbf40eafd5f5bc086d1c6dab268c9"
+      }
+     ],
+     "summary": "Hex 表示攻擊者於 11 月 23 日利用免認證遠端執行漏洞（CVE-2026-129514）入侵 hex.pm，目前未發現套件或資料庫遭竄改，但建議使用者重設密碼與雙因素驗證。",
+     "tags": [
+      "軟體供應鏈",
+      "套件庫",
+      "RCE"
+     ],
+     "title": "Elixir 套件庫 Hex.pm 遭利用 RCE 漏洞入侵，呼籲重設密碼與 2FA"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "社交工程"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "GBHackers",
+       "url": "https://gbhackers.com/boston-scientific-data-breach"
+      }
+     ],
+     "summary": "醫材大廠 Boston Scientific 因語音網釣（vishing）導致資料外洩，依德州申報資料約 117,789 人受影響，顯示冒充客服或 IT 人員的電話社交工程仍是主要入侵途徑。",
+     "tags": [
+      "個資外洩",
+      "語音網釣",
+      "醫療"
+     ],
+     "title": "Boston Scientific 遭語音網釣入侵，德州申報約 11.7 萬人個資受影響"
+    }
+   ],
+   "ithome": [],
+   "updatedAt": "2026-11-29T08:15:00+08:00"
+  },
   {
    "actions": [
     "盤點對外 Drupal 與 WordPress 網站：Drupal SA-CORE-2026-017／019 已遭利用，未更新者先暫停對外或加 WAF 規則，再升級到修補版本。",
