@@ -1,6 +1,296 @@
 {
- "updatedAt": "2026-11-29T08:15:00+08:00",
+ "updatedAt": "2026-11-30T08:30:00+08:00",
  "days": [
+  {
+   "actions": [
+    "盤點機關公務與分署使用的 iPhone、iPad，透過 MDM 確認已更新至 iOS 26.7.1（舊機型 iOS 18.7.11）以上，未更新者限期更新。",
+    "請開發與委外團隊檢查 GitHub 儲存庫近期提交，特別是 conftest.py、建置設定與 .vscode/tasks.json 的異常修改；啟用分支保護、必要審查與提交簽章，並輪替可能外洩的權杖。",
+    "盤點機關與分署據點使用的 D-Link、Tenda、TRENDnet 等小型路由器，停用 UPnP 與 WAN 端遠端管理，已停止支援的機型列入汰換。",
+    "若有同仁使用 pCloud Pass 等雲端密碼管理服務保存公務帳密，提醒立即檢查登入裝置、變更主密碼並啟用多因素驗證。",
+    "持續完成上週資安院公開警訊（Synology DSM、Linux Kernel）與已遭利用漏洞（Drupal、WordPress 外掛、GeoServer）的盤點與修補回報。"
+   ],
+   "date": "2026-11-30",
+   "items": [
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SBS News",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869067"
+      }
+     ],
+     "summary": "南韓 SBS 11 月 30 日晨間新聞彙整指出，輝達執行長黃仁勳在卸任 11 天後回任，本週將面對美國國會質詢；議員預料聚焦輝達晶片被走私至中國及國安疑慮。質詢內容與結果仍待後續報導確認。",
+     "tags": [
+      "輝達",
+      "晶片管制",
+      "美國國會"
+     ],
+     "title": "韓媒：黃仁勳本週將面對美國國會質詢，焦點為輝達晶片走私中國疑雲"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+      }
+     ],
+     "summary": "英國 AI 安全研究所（AISI）測試 OpenAI 實際部署、用來監看 AI 代理行為的監控模型；一般攻擊下漏判率約 0.2%–0.5%，但經約 2.2 萬次強化學習調整攻擊後升至 20.8%，再加上竄改紀錄更接近 23%。研究者認為只靠模擬攻擊不足以證明正式環境的監控可靠。",
+     "tags": [
+      "AI代理",
+      "AI安全",
+      "監控"
+     ],
+     "title": "英國 AISI 研究：遭針對性攻擊後，AI 代理監控模型的漏判率由不到 1% 升至約 2 成"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "LAVX News",
+       "url": "https://news.lavx.hu/article/azure-ai-gateway-reaches-general-availability-as-a-standalone-service"
+      }
+     ],
+     "summary": "微軟 11 月 28 日宣布 Azure AI Gateway 成為獨立服務並正式上線，可把請求路由到 Azure OpenAI、Foundry、OpenAI、Anthropic、Bedrock 與 Vertex，並提供預算控管與 MCP 整合；免費層每月 1 萬次請求，2027 年 1 月起收費。Private Link 與 VNet 仍為預覽。",
+     "tags": [
+      "微軟",
+      "Azure",
+      "AI治理"
+     ],
+     "title": "微軟 Azure AI Gateway 正式上線，可統一管控多家模型的用量與預算"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Android Headlines",
+       "url": "https://www.androidheadlines.com/2026/11/using-gemini-subscriptions-in-third-party-coding-tools-can-get-your-entire-google-account-banned.html"
+      }
+     ],
+     "summary": "多名開發者表示，在 OpenCode、T3Code 等第三方程式開發工具中使用付費 Gemini 訂閱後，整個 Google 帳號（含 Gmail 與雲端硬碟）遭停用；Google DeepMind 人員回應正在處理，但未說明恢復時程。",
+     "tags": [
+      "Google",
+      "Gemini",
+      "帳號停權"
+     ],
+     "title": "開發者反映以第三方程式工具使用 Gemini 訂閱遭 Google 停用整個帳號"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Futurism",
+       "url": "https://futurism.com/artificial-intelligence/us-army-military-base-ai-data-centers"
+      }
+     ],
+     "summary": "美國陸軍 11 月 28 日發布徵求文件，以 25 年租約開放 Fort Bragg、Fort Hood 等 9 處基地興建 AI 資料中心；業者須搭配發電設施、在電網中斷時支撐基地至少 14 天，並達用水中和與 PUE 1.15 以下，提案期限為 2027 年 1 月 18 日。",
+     "tags": [
+      "AI資料中心",
+      "美國",
+      "能源"
+     ],
+     "title": "美國陸軍開放 9 座基地招商興建 AI 資料中心，要求自備電廠"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
+      }
+     ],
+     "summary": "馬斯克 11 月 28 日在 X 發文表示 Google 希望租用更多 SpaceX 運算容量；目前雙方未宣布新協議。依 6 月既有合約，Google 自 2026 年 10 月至 2029 年 6 月每月支付約 9.2 億美元使用含約 11 萬顆輝達 GPU 的算力。",
+     "tags": [
+      "Google",
+      "SpaceX",
+      "算力"
+     ],
+     "title": "馬斯克稱 Google 想向 SpaceX 租用更多算力，雙方尚未宣布新合約"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "GBHackers",
+       "url": "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks/"
+      }
+     ],
+     "summary": "Telegram 11 月 27 日向舊版 iOS 用戶推送更新提醒，報導將其與 Coruna、DarkSword 兩套 iOS 瀏覽器攻擊套件連結。蘋果表示 CoreGraphics 越界寫入漏洞 CVE-2026-86950 可能已被用於針對特定人士的攻擊，已在 iOS 26.7.1 與 iOS 18.7.11 修補；蘋果未證實為零點擊或大規模利用。",
+     "tags": [
+      "iOS",
+      "蘋果",
+      "行動裝置"
+     ],
+     "title": "蘋果 CoreGraphics 漏洞 CVE-2026-86950 可能已遭針對性攻擊，Telegram 提醒 iPhone 用戶更新"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180858"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
+      }
+     ],
+     "summary": "iThome 報導北韓駭客以 PolinRider 攻擊污染逾 375 個 GitHub 儲存庫；資安業者 Apiiro 另估計受感染儲存庫可能達約 7,600 個（尚未證實）。攻擊者偽造保留原作者的提交，把惡意程式藏在 conftest.py、建置設定與 .vscode/tasks.json，並從以太坊交易資料讀取 C2 位址。",
+     "tags": [
+      "供應鏈攻擊",
+      "GitHub",
+      "北韓駭客"
+     ],
+     "title": "北韓駭客 PolinRider 供應鏈攻擊擴大，大量 GitHub 儲存庫遭植入惡意程式"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "GBHackers",
+       "url": "https://gbhackers.com/pcloud-pass-hit-by-cyberattack/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+      }
+     ],
+     "summary": "pCloud 證實旗下密碼管理服務 pCloud Pass 遭攻擊，少量用戶 Email 外洩，並有用戶收到「新裝置連線」通知；公司表示事件已迅速控制、雲端儲存服務未受影響。是否有帳號實際遭登入，用戶說法與官方說明仍有出入。",
+     "tags": [
+      "密碼管理",
+      "帳號安全",
+      "資料外洩"
+     ],
+     "title": "密碼管理服務 pCloud Pass 遭網路攻擊，部分用戶 Email 外洩"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "GBHackers",
+       "url": "https://gbhackers.com/hong-kongs-octopus-payment-system-cyberattack/"
+      },
+      {
+       "name": "The Standard",
+       "url": "https://www.thestandard.com.hk/news/article/349883/Octopus-cyberattack-exposes-data-of-7500-customers-and-22000-merchants"
+      }
+     ],
+     "summary": "八達通證實約 7,500 名客戶的姓名、相片與部分自動增值參數，以及約 2.2 萬家商戶聯絡資料遭竊取；公司表示不含卡號與銀行帳號，核心支付服務未受影響。入侵途徑與攻擊者尚未公布。",
+     "tags": [
+      "香港",
+      "支付",
+      "個資外洩"
+     ],
+     "title": "香港八達通遭網路攻擊，約 7,500 名客戶與 2.2 萬家商戶資料外洩"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CVE Brief",
+       "url": "https://cvebrief.com/archive/2026/11/29/"
+      },
+      {
+       "name": "CVE Brief：CVE-2026-138005",
+       "url": "https://cvebrief.com/cve/cve-2026-138005/"
+      }
+     ],
+     "summary": "CVE 彙整網站 CVE Brief 11 月 28–29 日列出多個家用與小型辦公室路由器重大漏洞，包括 TRENDnet TEW-751DR（CVE-2026-138005）、D-Link R15（CVE-2026-138165）、D-Link DIR-629（CVE-2026-138201、138199）與 Tenda AC10U（CVE-2026-138091、138090），多數可免認證取得 root；目前未見修補版本與遭利用的資訊，部分機型可能已停止支援。",
+     "tags": [
+      "路由器",
+      "D-Link",
+      "指令注入"
+     ],
+     "title": "D-Link、Tenda、TRENDnet 多款路由器揭露 CVSS 9.9–10 指令注入漏洞"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180866"
+      }
+     ],
+     "summary": "iThome 報導萬家福網購系統遭攻擊，會員與訂單資料可能外洩，業者表示目前未發現金融資料外洩。近期國內電商與第三方資訊服務商事件頻傳，民眾應留意冒名客服與假退款詐騙。",
+     "tags": [
+      "電商",
+      "個資外洩",
+      "臺灣"
+     ],
+     "title": "萬家福網購系統遭攻擊，會員及訂單資料恐外洩"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-11-29",
+     "flags": [],
+     "rank": 1,
+     "summary": "北韓駭客透過 PolinRider 供應鏈攻擊污染數百個 GitHub 儲存庫，藉此散布惡意軟體。",
+     "tags": [
+      "供應鏈攻擊",
+      "GitHub",
+      "北韓駭客"
+     ],
+     "title": "北韓駭客從事供應鏈攻擊PolinRider，污染逾375個GitHub儲存庫以散布惡意軟體",
+     "url": "https://www.ithome.com.tw/news/180858"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-11-29",
+     "flags": [],
+     "rank": 2,
+     "summary": "萬家福網購系統遭攻擊，會員與訂單資料可能外洩，業者稱目前未發現金融資料外洩。",
+     "tags": [
+      "電商",
+      "個資外洩"
+     ],
+     "title": "萬家福網購系統遭攻擊，會員及訂單資料恐外洩，目前未發現金融資料外洩",
+     "url": "https://www.ithome.com.tw/news/180866"
+    }
+   ],
+   "updatedAt": "2026-11-30T08:30:00+08:00"
+  },
   {
    "actions": [
     "盤點對外 WordPress 網站是否使用 WP Rocket 外掛，立即更新至 3.24.2 以上；同時確認 Drupal 網站已套用上週已遭利用漏洞的修補。",
