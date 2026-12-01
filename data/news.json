@@ -1,6 +1,306 @@
 {
- "updatedAt": "2026-11-30T08:30:00+08:00",
+ "updatedAt": "2026-12-01T08:30:00+08:00",
  "days": [
+  {
+   "actions": [
+    "盤點機關與委外系統使用的 Apache Tomcat 版本與叢集設定；如有以 TLS 1.3 搭配 TLS-PSK 的叢集，先改為 TLS 1.2，待官方釋出 11.0.30／10.1.63／9.0.125 後儘速更新（曝露公網者 3 天內處置）。",
+    "依 Broadcom 公告更新 VMware vCenter、ESX 與 Workstation／Fusion；vCenter 7.0 已停止一般支援者規劃升級，並確認管理介面不對外開放。",
+    "檢視 Microsoft 365 條件式存取，限制或封鎖不需要的裝置代碼（Device Code）登入流程，並提醒同仁勿依陌生訊息輸入驗證碼。",
+    "提醒開發與委外團隊妥善保管 AI 程式工具（Claude Code、Copilot、Cursor 等）的權杖與 API 金鑰、定期輪替，並確認 Metabase 等內部 BI 工具未曝露於網際網路且已更新。",
+    "若有系統呼叫 Gemini 2.5 API，確認 12 月 1 日起模型改導向與 Gemini 4 價格調整對輸出品質與預算的影響。"
+   ],
+   "date": "2026-12-01",
+   "items": [
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      },
+      {
+       "name": "R&D World",
+       "url": "https://www.rdworldonline.com/anthropic-delays-training-its-next-frontier-model-by-six-weeks/"
+      }
+     ],
+     "summary": "Anthropic 執行長 Amodei 11 月 30 日發文表示，原訂 11 月開始的下一代模型預訓練延後至少 6 週到 1 月，用於強化模型權重安全與對齊工作，並非因特定事件；另將逾百名技術人員調往對齊與資安工作，並主張立法要求達到特定能力門檻的模型須有相應安全措施。（Claude 為 Anthropic 開發，此處僅轉述報導）",
+     "tags": [
+      "Anthropic",
+      "AI安全",
+      "AI治理"
+     ],
+     "title": "Anthropic 將下一代前沿模型預訓練延後至 2027 年 1 月，執行長呼籲立法控管 AI 發展速度"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "科技新報（中央社）",
+       "url": "https://technews.tw/?p=1652716"
+      },
+      {
+       "name": "SBS News",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871029"
+      }
+     ],
+     "summary": "依中央社與科技新報報導，黃仁勳將於美東時間 12 月 1 日接受眾議院外交、情報及中共問題特別委員會閉門約談，輝達法務長 12 月 2 日接續；輝達已成立董事會層級的國安與出口管制監督委員會。韓媒 SBS 並報導川普家族與輝達的投資關係引發利益衝突疑慮。",
+     "tags": [
+      "輝達",
+      "出口管制",
+      "美國國會"
+     ],
+     "title": "黃仁勳 12 月 1 日赴美國眾議院 3 委員會閉門約談，輝達法務長隔日接續"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "DEV Community AI Daily Digest",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
+      },
+      {
+       "name": "Google AI Studio Changelog",
+       "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      }
+     ],
+     "summary": "依開發者彙整與 Google AI Studio 更新紀錄，呼叫 gemini-2.5-pro、gemini-2.5-flash 的請求自 12 月 1 日改由較新的 Flash 系列模型回應，回傳碼不變；Gemini 4 Argon、Carbon 的推出優惠價 11 月 30 日到期，輸入與輸出單價約調高一倍。",
+     "tags": [
+      "Google",
+      "Gemini",
+      "API"
+     ],
+     "title": "Google 自 12 月 1 日起將舊版 Gemini 2.5 API 請求改由新模型回應，Gemini 4 優惠價格結束"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "EU AI Act Article 50",
+       "url": "https://artificialintelligenceact.eu/article/50/"
+      },
+      {
+       "name": "DEV Community AI Daily Digest",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
+      }
+     ],
+     "summary": "依歐盟 AI Omnibus 暫行協議，2026 年 8 月 2 日前已上市的生成式 AI 系統，須在 12 月 2 日前完成合成輸出的機器可讀標示（例如浮水印或中繼資料）。",
+     "tags": [
+      "歐盟AI法",
+      "AI治理",
+      "內容標示"
+     ],
+     "title": "歐盟 AI 法第 50 條第 2 項寬限期 12 月 2 日屆滿，既有生成式 AI 須以機器可讀方式標示合成內容"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Grok News",
+       "url": "https://grok.com/news/cursor-is-now-grok-build"
+      },
+      {
+       "name": "DEV Community AI Daily Digest",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
+      }
+     ],
+     "summary": "SpaceX 8 月完成收購 Cursor 後，11 月 30 日宣布 Cursor 桌面版更名為 Grok Build；自 12 月 7 日起，在 Slack、GitHub、Jira 等工具中呼叫的 @cursor 需改為 @build，CLI 與 API 自動化不受影響。",
+     "tags": [
+      "程式開發",
+      "AI代理",
+      "SpaceX"
+     ],
+     "title": "Cursor 程式開發工具併入 SpaceX 旗下並更名 Grok Build"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Star",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/11/30/chip-startup-nuvacore-raises-more-than-200-million-at-22-billion-valuation-to-build-new-cpu"
+      }
+     ],
+     "summary": "成立約 8 個月的晶片新創 Nuvacore 完成逾 2 億美元 A 輪募資、估值 22 億美元，由 Coatue 領投、Arm 為策略投資人，計畫推出以 Arm 架構、針對 AI 代理工作負載的資料中心 CPU，代工夥伴評估台積電、英特爾與三星。",
+     "tags": [
+      "AI晶片",
+      "新創",
+      "Arm"
+     ],
+     "title": "前蘋果晶片主管創立的 Nuvacore 募資逾 2 億美元，開發 AI 資料中心 CPU"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "尚無修補"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "NVD",
+       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133325"
+      },
+      {
+       "name": "Apache 公告",
+       "url": "https://lists.apache.org/thread.html/b53dmjwf81667pw1r27zxx8s6hw71bdn"
+      }
+     ],
+     "summary": "Tomcat 叢集以 TLS 1.3 搭配預先共享金鑰（TLS-PSK）通訊時，未鑑別對端節點，未經驗證的遠端攻擊者可加入叢集，影響 11.0.28–11.0.29、10.1.62、9.0.124。資安院評估可被自動化利用、影響為完全控制；官方建議先改用 TLS 1.2 搭配 TLS-PSK，待 11.0.30、10.1.63、9.0.125 釋出後更新。",
+     "tags": [
+      "Apache Tomcat",
+      "漏洞",
+      "資安院警訊"
+     ],
+     "title": "Apache Tomcat 叢集 TLS-PSK 缺乏身分鑑別漏洞 CVE-2026-133325，官方尚未釋出修補"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "免認證 RCE"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Broadcom 安全公告",
+       "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+      }
+     ],
+     "summary": "CVE-2026-123903 可繞過 vCenter 目錄服務身分鑑別；CVE-2026-123910、123911 可經 ESX I/O Filter 服務免認證執行任意程式碼；CVE-2026-123912 為 XHCI USB 控制器越界寫入。影響 vCenter 8.0 U3m 前與 7.0、ESX 8.0／7.0、VCF 5.x／9.x、Workstation 與 Fusion 25H2，目前未知遭利用，官方已釋出更新。",
+     "tags": [
+      "VMware",
+      "虛擬化",
+      "漏洞"
+     ],
+     "title": "Broadcom 修補 VMware ESX、vCenter 等 4 項高風險漏洞，含 2 項免認證遠端執行程式碼"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CloudSEK",
+       "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
+      },
+      {
+       "name": "The Hacker News 週報",
+       "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+      }
+     ],
+     "summary": "CloudSEK 報告指出，Rhysida 勒索軟體加盟者使用開源 AI 程式代理 OpenCode 協助入侵，僅憑 Metabase 漏洞 CVE-2026-72898 即在多國取得企業資料庫的管理權限，顯示 AI 代理已降低攻擊門檻。",
+     "tags": [
+      "勒索軟體",
+      "AI代理",
+      "Metabase"
+     ],
+     "title": "Rhysida 勒索軟體成員以開源 AI 代理 OpenCode 攻擊，利用 Metabase 漏洞取得企業資料庫管理權"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SpyCloud",
+       "url": "https://spycloud.com/blog/infostealers-now-target-ai-tokens-and-api-keys/"
+      },
+      {
+       "name": "The Hacker News 週報",
+       "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+      }
+     ],
+     "summary": "SpyCloud 指出 WardenStealer 與 Aoki 等竊密程式會竊取 Claude Code、Codex、Cursor、Copilot 等 AI 程式工具的權杖與 API 金鑰；WardenStealer 自 2026 年 8 月以來感染超過 13 萬台裝置，外洩權杖可被用來存取企業程式碼與雲端資源。",
+     "tags": [
+      "竊密程式",
+      "API金鑰",
+      "開發工具"
+     ],
+     "title": "竊密程式開始鎖定 AI 程式工具權杖，WardenStealer 8 月以來感染逾 13 萬台"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "社交工程"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Microsoft Security Blog",
+       "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/"
+      },
+      {
+       "name": "The Hacker News 週報",
+       "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+      }
+     ],
+     "summary": "Hornetsecurity 觀察到濫用 OAuth 裝置代碼流程的 Microsoft 365 釣魚攻擊在 11 月回升；微軟 11 月 17 日也提醒，AI 程式代理常用的裝置代碼登入可能被誘騙授權，建議以條件式存取限制此流程。",
+     "tags": [
+      "Microsoft 365",
+      "網路釣魚",
+      "身分驗證"
+     ],
+     "title": "針對 Microsoft 365 的裝置代碼網路釣魚 11 月再度增加"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-11-30",
+     "flags": [],
+     "rank": 1,
+     "summary": "資安日報指出 New Balance 的第三方服務廠商遭入侵，約 374 萬筆會員個資可能受影響（依標題改寫）。",
+     "tags": [
+      "資安日報",
+      "個資外洩",
+      "供應鏈"
+     ],
+     "title": "【資安日報】11月30日，New Balance第三方服務廠商遭入侵，374萬筆會員個資恐受影響",
+     "url": "https://www.ithome.com.tw/news/180895"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-11-30",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "summary": "CISA 警告 GeoServer 與 Drupal 的漏洞已遭實際利用，提醒使用單位儘速修補（依標題改寫）。",
+     "tags": [
+      "CISA",
+      "GeoServer",
+      "Drupal"
+     ],
+     "title": "美國CISA警告GeoServer與Drupal漏洞遭到積極利用",
+     "url": "https://www.ithome.com.tw/news/180891"
+    }
+   ],
+   "updatedAt": "2026-12-01T08:30:00+08:00"
+  },
   {
    "actions": [
     "盤點機關公務與分署使用的 iPhone、iPad，透過 MDM 確認已更新至 iOS 26.7.1（舊機型 iOS 18.7.11）以上，未更新者限期更新。",
