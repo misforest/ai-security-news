@@ -1,17 +1,57 @@
 {
  "note": "公開版只收錄資安院一般警訊；EWA／INT 等機關專屬通報、標示 TLP 的內容，以及 SOC 與安碁通報不放在公開網站。",
- "updatedAt": "2026-12-01T08:30:00+08:00",
+ "updatedAt": "2026-12-01T11:16:32+08:00",
  "days": [
   {
    "date": "2026-12-01",
-   "updatedAt": "2026-12-01T08:30:00+08:00",
+   "updatedAt": "2026-12-01T11:16:16+08:00",
    "period": {
     "from": "2026-11-30T00:00:00+08:00",
-    "to": "2026-12-01T08:30:00+08:00"
+    "to": "2026-12-01T11:16:16+08:00"
    },
-   "alertCount": 0,
-   "note": "此期間無資安院通報",
-   "items": []
+   "alertCount": 2,
+   "note": "資安院 2 則：Synology 多項產品 NGINX HTTP/2 高風險漏洞（PoC 已公開）、Microsoft Office Visio 高風險漏洞（免認證 RCE）",
+   "items": [
+    {
+     "action": "依微軟公告更新 Office／Visio 至修補版本；曝露公網者 3 天內、未曝露者 60 天內處置（已被自動化利用）",
+     "dupCount": 1,
+     "eventType": "漏洞預警",
+     "flags": [
+      "免認證 RCE"
+     ],
+     "id": "NICS-ANA-2026-0001119",
+     "kind": "ANA",
+     "level": "高",
+     "platform": "Microsoft 365 Apps for Enterprise（Current／Monthly／Semi-Annual Channel 未修補組件）、Office LTSC 2021／2024",
+     "priority": "高",
+     "public": true,
+     "publishedAt": "2026-12-01T10:23:17+08:00",
+     "receivedAt": "2026-12-01T10:54:53+08:00",
+     "source": "資安院",
+     "title": "Microsoft Office Visio存在高風險安全漏洞(CVE-2026-112732)，請儘速確認並進行處置",
+     "tlp": ""
+    },
+    {
+     "action": "依官方公告更新 APM／BeeStation OS／DSM；DSM Enterprise 尚無更新，先停用 HTTP/2 緩解；曝露公網者 14 天內處置",
+     "dupCount": 1,
+     "eventType": "漏洞預警",
+     "flags": [
+      "PoC 已公開",
+      "免認證 RCE"
+     ],
+     "id": "NICS-ANA-2026-0001118",
+     "kind": "ANA",
+     "level": "高",
+     "platform": "Synology APM 2.0.2-88107前、BeeStation OS 1.5.6-68000前、DSM 7.1–7.4 未修補版本、DSM Enterprise 1.0（NGINX HTTP/2 元件）",
+     "priority": "高",
+     "public": true,
+     "publishedAt": "2026-12-01T10:23:18+08:00",
+     "receivedAt": "2026-12-01T11:07:29+08:00",
+     "source": "資安院",
+     "title": "Synology多項產品存在高風險安全漏洞(CVE-2026-123007)，請儘速確認並進行處置",
+     "tlp": ""
+    }
+   ]
   },
   {
    "date": "2026-11-30",
