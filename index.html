@@ -389,7 +389,9 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
   <div class="wrap">
     <main>
       <p class="lawlinks"><b>資料來源：全國法規資料庫</b><a href="https://law.moj.gov.tw/" target="_blank" rel="noopener noreferrer">首頁 ↗</a><a href="https://law.moj.gov.tw/Law/LawSearchAll.aspx" target="_blank" rel="noopener noreferrer">綜合查詢 ↗</a><span>每週五更新，當週發布的法規於下週五上線</span></p>
+      <p class="lawlinks"><b>資料來源：農業部主管法規共用系統</b><a href="https://law.moa.gov.tw/index.aspx" target="_blank" rel="noopener noreferrer">首頁 ↗</a><a href="https://law.moa.gov.tw/LawQuery.aspx" target="_blank" rel="noopener noreferrer">法規檢索 ↗</a><span>收錄農業部及所屬機關與資安、AI、個資相關的行政規則（要點、規範）</span></p>
       <section class="block" aria-labelledby="h-lupd"><h2 id="h-lupd">最新法規動態 <span class="count" id="cnt-lupd"></span></h2><div id="list-lupd"></div></section>
+      <section class="block" aria-labelledby="h-lmoa"><h2 id="h-lmoa">農業部資安、AI 與個資規定 <span class="count" id="cnt-lmoa"></span></h2><p class="srcnote" style="margin:0 0 12px">農業部及所屬機關自訂的內部規定，來源為農業部主管法規共用系統。農業部所管特定非公務機關資通安全管理作業辦法等法規命令列在下方各類別。</p><div class="list" id="list-lmoa"></div></section>
       <section class="block" aria-labelledby="h-lai"><h2 id="h-lai">AI 法規 <span class="count" id="cnt-lai"></span></h2><div class="list" id="list-lai"></div></section>
       <div class="groups">
         <section class="group" aria-labelledby="h-lsec"><h2 id="h-lsec">資安法規 <span class="count" id="cnt-lsec"></span></h2><div class="list" id="list-lsec"></div></section>
@@ -848,9 +850,12 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
     var lastD = function(l){ return String(l.amended || l.promulgated || l.abolished || ""); };
     var laws = state.laws.filter(function(l){ return l && lawMatch(l); }).sort(function(a,b){ return ((a.rank||99) - (b.rank||99)) || (lastD(b) > lastD(a) ? 1 : (lastD(b) < lastD(a) ? -1 : 0)); });
     var noData = state.laws.length ? "沒有符合條件的法規。" : "目前還沒有法規資料。";
-    renderList("law-ai", laws.filter(function(l){ return l.category === "AI"; }), "list-lai", "cnt-lai", lawCard, noData, "項");
-    renderList("law-sec", laws.filter(function(l){ return l.category === "資安"; }), "list-lsec", "cnt-lsec", lawCard, noData, "項");
-    renderList("law-pd", laws.filter(function(l){ return l.category === "個資"; }), "list-lpd", "cnt-lpd", lawCard, noData, "項");
+    var isMoa = function(l){ return l.origin === "農業部"; };
+    var moa = laws.filter(isMoa); laws = laws.filter(function(l){ return !isMoa(l); }).concat(moa);
+    renderList("law-moa", moa, "list-lmoa", "cnt-lmoa", lawCard, noData, "項");
+    renderList("law-ai", laws.filter(function(l){ return !isMoa(l) && l.category === "AI"; }), "list-lai", "cnt-lai", lawCard, noData, "項");
+    renderList("law-sec", laws.filter(function(l){ return !isMoa(l) && l.category === "資安"; }), "list-lsec", "cnt-lsec", lawCard, noData, "項");
+    renderList("law-pd", laws.filter(function(l){ return !isMoa(l) && l.category === "個資"; }), "list-lpd", "cnt-lpd", lawCard, noData, "項");
     var nAb = state.laws.filter(function(l){ return l && l.status === "已廢止"; }).length;
     $("lsummary").innerHTML = state.laws.length ? "資料庫共收錄 <b>" + state.laws.length + "</b> 項（現行 " + (state.laws.length - nAb) + "、已廢止 " + nAb + "）；符合條件：法規 <b>" + laws.length + "</b> 項、動態 <b>" + ups.length + "</b> 則" + (state.lq.trim() ? "，關鍵字「" + esc(state.lq.trim()) + "」" : "") + (state.lstatus === "active" && nAb ? "。已廢止法規請在「狀態」選「全部」或「已廢止」" : "") : "";
     var m = state.lawMeta || {};
