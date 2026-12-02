@@ -1,6 +1,367 @@
 {
- "updatedAt": "2026-12-01T08:30:00+08:00",
+ "updatedAt": "2026-12-02T08:14:00+08:00",
  "days": [
+  {
+   "actions": [
+    "盤點對外服務是否使用 Rejetto HFS、TYPO3 或 WordPress（WP Rocket），有則立即升級至修補版本，並檢查是否已遭植入後門或可疑檔案。",
+    "確認 FortiGate、FortiManager 等邊界設備已套用最新 PSIRT 修補，並預排 12/8（美國時間）Microsoft 每月安全更新的測試與部署時程。",
+    "因應 AI 自動化攻擊趨勢，複查對外網站與活動型系統（抽獎、報名、預約）的存取紀錄與速率限制，並刪除超過保存期限的歷史個資。",
+    "中華電信、inline 等個資事件可能衍生冒名詐騙，提醒同仁與民眾勿依來電或簡訊指示轉帳或提供驗證碼，一律透過官方管道查證。",
+    "將伺服器 BIOS／UEFI 韌體更新納入資產管理追蹤；OEM 修補前停用不必要的 PXE 網路開機並隔離佈建網段。"
+   ],
+   "date": "2026-12-02",
+   "items": [
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AWS News Blog",
+       "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+      },
+      {
+       "name": "ITPro",
+       "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+      }
+     ],
+     "summary": "AWS 執行長 Matt Garman 12/1 發表多項代理人服務：AWS Greenlight（預覽）把自然語言政策轉成在代理人外部執行的規則，可攔下越權或外傳資料動作；IAM for agents 讓每個代理人有獨立身分；Bedrock Gateway 可設預算上限並做模型路由。另推出開放權重模型 Amazon Ergo、Graviton5 執行個體與 P7 伺服器；收購 DuckDB 一事目前僅見媒體報導。",
+     "tags": [
+      "AWS",
+      "AI代理人",
+      "雲端",
+      "治理"
+     ],
+     "title": "AWS re:Invent 首日主題演講聚焦 AI 代理人治理與身分管理，發表開放權重模型 Amazon Ergo"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "OpenAI",
+       "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+      },
+      {
+       "name": "About Amazon",
+       "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+      }
+     ],
+     "summary": "OpenAI 12/1 宣布符合資格的 AWS 客戶可在 Bedrock 使用 GPT-6 Cyber 進行漏洞挖掘與滲透測試，並提供關鍵服務產業客戶 AWS 抵用額度（2027/3/31 到期）。AWS 弱點驗證服務也將與 OpenAI 的工具串接，讓團隊在合併程式碼前驗證修補是否有效。",
+     "tags": [
+      "OpenAI",
+      "AWS",
+      "資安AI",
+      "紅隊演練"
+     ],
+     "title": "OpenAI 與 AWS 擴大合作，資安專用模型 GPT-6 Cyber 上架 Amazon Bedrock"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+      },
+      {
+       "name": "CIRG 聲明",
+       "url": "https://cirg.org/statements/1/"
+      }
+     ],
+     "summary": "據報導，Anthropic 11/30 公開論文，說明其模型 Claude 協助找到針對固定秩 Module-LWE 問題的量子攻擊思路，而後量子密碼標準 ML-KEM、ML-DSA 正建立在此問題上。獨立的密碼事件審查小組（CIRG）認為在標準參數下攻擊不實際，現行標準無立即風險。可作為機關規劃後量子遷移時保持密碼敏捷性的提醒。（Claude 為 Anthropic 開發，此處僅轉述報導）",
+     "tags": [
+      "後量子密碼",
+      "Anthropic",
+      "ML-KEM"
+     ],
+     "title": "Anthropic 公布 AI 協助發現的格密碼量子攻擊研究，審查小組評估短期不影響 ML-KEM／ML-DSA"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+      }
+     ],
+     "summary": "據 TechCrunch 報導，Nvidia 將要求美國以外的專業 AI 雲端客戶執行監控軟體，以便核實 GPU 所在位置、配合出口管制，並新設首席合規長、首席安全長等職位。可能影響國內租用海外 GPU 算力的單位，實施細節尚未證實。",
+     "tags": [
+      "Nvidia",
+      "出口管制",
+      "GPU"
+     ],
+     "title": "Nvidia 傳要求海外 AI 雲端業者安裝 GPU 位置追蹤軟體，並新設合規與安全主管"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+      }
+     ],
+     "summary": "Google 在消費者團體批評後宣布新增設定，讓使用者保留搜尋紀錄但不讓之後的搜尋活動用於訓練生成式 AI，將於未來數月全球陸續推出。機關可將此選項納入同仁使用公有雲 AI 服務的隱私宣導。",
+     "tags": [
+      "Google",
+      "隱私",
+      "AI訓練資料"
+     ],
+     "title": "Google 調整政策，使用者可保留搜尋紀錄同時拒絕用於生成式 AI 訓練"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "Yahoo 股市／MoneyDJ",
+       "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E7%99%BC%E6%9C%83%E6%94%9C%E6%95%B8%E7%99%BC%E9%83%A8%E6%8E%A8%E5%8B%95%E6%99%BA%E6%85%A7%E6%94%BF%E5%BA%9C-%E6%B7%B1%E5%8C%96ai%E5%85%AC%E5%85%B1%E6%B2%BB%E7%90%86-085100536.html"
+      }
+     ],
+     "summary": "國發會與數位發展部 12/1–12/2 舉辦第 16 次行政院公共治理協調會報，以「AI 治理與政府應用」為主題，中央與地方機關逾百位主管參加。會中說明國家 AI 發展策略，並報告依《AI 基本法》訂定的 AI 風險分級框架、政府資料創新應用與數位憑證皮夾。",
+     "tags": [
+      "AI基本法",
+      "智慧政府",
+      "風險分級"
+     ],
+     "title": "國發會與數發部召開公共治理協調會報，主題為 AI 治理與政府應用"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "需立即修補"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      },
+      {
+       "name": "Security Affairs",
+       "url": "https://securityaffairs.com/204439/security/u-s-cisa-adds-rejetto-http-file-server-and-typo3-cms-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+      }
+     ],
+     "summary": "CISA 11/30 將 Rejetto HTTP File Server 3.0.0–3.2.0 的重大漏洞 CVE-2026-61500（CVSS v4 9.3）列入 KEV：弱亂數讓未經驗證攻擊者可推算 cookie 簽章金鑰、偽造管理員並遠端執行程式碼。同批列入 TYPO3 Form Framework 資訊洩漏漏洞 CVE-2026-125160。修補：HFS 升級至 3.2.1；TYPO3 升級至 12.4.52／13.4.40／14.3.12 LTS 等版本。",
+     "tags": [
+      "CISA KEV",
+      "Rejetto HFS",
+      "TYPO3"
+     ],
+     "title": "CISA 將 Rejetto HFS（CVE-2026-61500）與 TYPO3（CVE-2026-125160）列入已遭利用漏洞清單"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "需立即修補"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+      },
+      {
+       "name": "Patchstack",
+       "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+      }
+     ],
+     "summary": "WP Rocket 3.24.2 以前版本存在未經驗證遠端程式碼執行漏洞 CVE-2026-125812（CVSS 9.8），啟用「CSS 背景圖延遲載入」或「本機託管字型」功能的網站受影響（預設關閉）。資安業者觀察到 11/25 起大量攻擊。請升級至 3.24.2，並檢查網站目錄是否已被植入可疑 PHP 檔案。",
+     "tags": [
+      "WordPress",
+      "WP Rocket",
+      "RCE"
+     ],
+     "title": "WordPress 快取外掛 WP Rocket 重大 RCE 漏洞 CVE-2026-125812 遭大量攻擊"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+      }
+     ],
+     "summary": "加拿大全球事務部證實處理軍品與戰略物資出口許可的 NEXCOL 系統遭入侵，系統曾暫時下線、已恢復並聯絡受影響使用者。部長表示攻擊者看似使用 AI 工具，但未說明依據；資料是否遭竊尚未證實。",
+     "tags": [
+      "政府機關",
+      "AI輔助攻擊",
+      "網頁應用"
+     ],
+     "title": "加拿大軍品出口許可系統 NEXCOL 遭入侵，官方稱疑似使用 AI 工具"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+      }
+     ],
+     "summary": "Google 與 Anthropic 分別發現 EDK II（多數伺服器 UEFI 韌體基礎）PXE IPv6 網路開機路徑存在約 18 年的遠端程式碼執行漏洞 CVE-2026-97631（CVSS 4.0 9.5），目前無遭利用報告。修補已合併，但需各 OEM 發布 BIOS 更新；等待期間可停用不需要的 PXE 並隔離佈建網段。（Anthropic 稱以 Claude 研究模型找到，Claude 為 Anthropic 開發，僅轉述）",
+     "tags": [
+      "UEFI",
+      "韌體",
+      "安全開機"
+     ],
+     "title": "EDK II 伺服器韌體網路開機漏洞 CVE-2026-97631 可繞過安全開機，需等 OEM 更新 BIOS"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "中央社",
+       "url": "https://www.cna.com.tw/news/afe/202611300250.aspx"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180911"
+      }
+     ],
+     "summary": "中華電信 11/30 晚間公告，外部駭客以 AI 自動化工具攻擊一套非關鍵電信設施系統，第三方鑑識初判約 4.6 萬筆往年抽獎與贈品活動資料（含姓名、身分證字號、電話）可能遭未經授權存取，不含密碼與信用卡資料；核心網路未受影響，已通報主管機關並簡訊通知客戶。外洩筆數以鑑識結果為準。",
+     "tags": [
+      "中華電信",
+      "個資外洩",
+      "AI自動化攻擊"
+     ],
+     "title": "中華電信非核心系統遭 AI 自動化工具攻擊，約 4.6 萬筆抽獎活動個資疑遭存取"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "鏡週刊",
+       "url": "https://www.mirrormedia.mg/story/20261201edi061"
+      },
+      {
+       "name": "知新聞",
+       "url": "https://www.knews.com.tw/news/B354ECA12C349D5844B25CE3379CA0A5"
+      }
+     ],
+     "summary": "inline 12/1 公告系統 11/25 起遭外部攻擊，部分訂位資料（姓名、電話、Email、訂位紀錄）遭未經授權存取，付訂金者可能外洩信用卡末四碼，完整卡號不在其系統中。王品集團證實委外訂位廠商通報異常，共 11 位顧客受影響；總外洩筆數尚未證實。",
+     "tags": [
+      "inline",
+      "供應鏈",
+      "個資外洩"
+     ],
+     "title": "餐廳訂位平台 inline 遭攻擊，部分訂位個資外洩，王品證實顧客受影響"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180917"
+      }
+     ],
+     "summary": "iThome 報導新光人壽電子保單下載系統傳出遭未經授權存取（依標題改寫，影響範圍待官方說明）。",
+     "tags": [
+      "金融保險",
+      "個資",
+      "資安事件"
+     ],
+     "title": "新光人壽電子保單下載系統傳遭未經授權存取"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-01",
+     "flags": [],
+     "rank": 1,
+     "summary": "中華電信傳出遭駭客以 AI 手法攻擊，抽獎活動約 4.6 萬筆個資疑似遭未經授權存取。",
+     "tags": [
+      "個資外洩",
+      "AI攻擊",
+      "電信業"
+     ],
+     "title": "中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+     "url": "https://www.ithome.com.tw/news/180911"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-01",
+     "flags": [],
+     "rank": 2,
+     "summary": "新光人壽的電子保單下載系統傳出遭到未經授權存取（依標題改寫）。",
+     "tags": [
+      "資安事件",
+      "金融保險",
+      "個資"
+     ],
+     "title": "新光人壽電子保單下載系統遭未經授權存取",
+     "url": "https://www.ithome.com.tw/news/180917"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-01",
+     "flags": [],
+     "rank": 3,
+     "summary": "12 月 1 日資安日報以中華電信抽獎個資疑遭 AI 攻擊存取為頭條，彙整當天資安新聞。",
+     "tags": [
+      "資安日報",
+      "個資外洩"
+     ],
+     "title": "【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+     "url": "https://www.ithome.com.tw/news/180920"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-02",
+     "flags": [],
+     "rank": 4,
+     "summary": "國內三大電信業者推出 5G SA 獨立組網服務，支援以 SUCI 加密用戶識別碼與網路切片。",
+     "tags": [
+      "5G",
+      "電信",
+      "網路安全"
+     ],
+     "title": "電信三雄正式推出5G SA獨立組網服務！支援SUCI加密及網路切片",
+     "url": "https://www.ithome.com.tw/news/180923"
+    }
+   ],
+   "updatedAt": "2026-12-02T08:14:00+08:00"
+  },
   {
    "actions": [
     "盤點機關與委外系統使用的 Apache Tomcat 版本與叢集設定；如有以 TLS 1.3 搭配 TLS-PSK 的叢集，先改為 TLS 1.2，待官方釋出 11.0.30／10.1.63／9.0.125 後儘速更新（曝露公網者 3 天內處置）。",
