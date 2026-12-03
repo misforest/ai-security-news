@@ -1,6 +1,297 @@
 {
- "updatedAt": "2026-12-02T08:14:00+08:00",
+ "updatedAt": "2026-12-03T08:15:00+08:00",
  "days": [
+  {
+   "actions": [
+    "使用 Django（特別是 GeoDjango）開發的系統，請廠商升級至 6.1.4／6.0.11／5.2.20，並檢查後台 staff 帳號是否最小化。",
+    "確認 Check Point 等防火牆管理介面不對外開放、僅允許管理網段連線；盤點是否仍有 Rejetto HFS 等簡易檔案伺服器，有則移除或修補。",
+    "因應 AI 代理工具加速攻擊，縮短對外系統已遭利用漏洞的修補時程（以 72 小時內為目標），並加強帳號異常登入與橫向移動偵測。",
+    "檢視開發流程中 AI 程式助理（Gemini CLI、Copilot 等）在 CI/CD 的權限與權杖範圍，避免直接處理外部輸入時具寫入或部署權限。",
+    "啟動抗量子密碼盤點：列出使用 RSA／ECC 的憑證、VPN 與系統，作為後續遷移規劃依據。"
+   ],
+   "date": "2026-12-03",
+   "items": [
+    {
+     "category": "AI",
+     "flags": [
+      "尚未證實"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/"
+      },
+      {
+       "name": "Business Insider",
+       "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12"
+      }
+     ],
+     "summary": "Apple 在與 OpenAI 的訴訟中提出修正訴狀，指控 OpenAI 在招募 Apple 員工過程中取得至少 481 項營業秘密。目前僅為 Apple 單方指控，尚未經法院認定，OpenAI 方面說法以後續回應為準。",
+     "tags": [
+      "Apple",
+      "OpenAI",
+      "營業秘密",
+      "訴訟"
+     ],
+     "title": "Apple 修正訴狀指控 OpenAI 挖角時竊取至少 481 項營業秘密"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "ai.info",
+       "url": "https://ai.info/news/gpt-6-astra-models-aisi-zero-energy-cyber-range"
+      }
+     ],
+     "summary": "英國 AI 安全研究所（AISI）測試指出，GPT-6 Astra 與 GPT-6.2 Astra 在未中斷的測試中都完成了最高難度的模擬網路攻擊靶場；測試時關閉了安全防護，且起始位置意外具備較多內部存取權。顯示前沿模型的攻擊能力持續提升，防禦端也需同步導入 AI。",
+     "tags": [
+      "AI安全",
+      "AISI",
+      "網路攻防",
+      "前沿模型"
+     ],
+     "title": "英國 AISI：OpenAI GPT-6 Astra 系列模型完成其最難的模擬網路攻防靶場"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+      }
+     ],
+     "summary": "Nvidia 與 SpaceX 公布可在太空環境運作的 AI 系統 Kyber Galaxy，搭載 72 顆 Rubin GPU 與 36 顆 Vera CPU，首次發射規劃在 2027 年。同日 Nvidia 也宣布與雲端夥伴計畫在 2030 年前於以色列部署逾 20 萬顆 GPU。",
+     "tags": [
+      "Nvidia",
+      "AI基礎設施",
+      "太空運算"
+     ],
+     "title": "Nvidia 與 SpaceX 發表太空用 AI 運算系統 Kyber Galaxy，預計 2027 年首次發射"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180938"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+      }
+     ],
+     "summary": "Meta 確認 AI 代理人隨身裝置 Muse Charm 在美國上市，售價 299 美元並搭配 Verizon 5G 方案。AI 代理人逐步進入隨身裝置，機關需留意公務場合配戴錄音、錄影類 AI 裝置的管理規範。",
+     "tags": [
+      "Meta",
+      "AI裝置",
+      "AI代理人"
+     ],
+     "title": "Meta AI 硬體 Muse Charm 在美開賣，售價 299 美元"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Deep View",
+       "url": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research"
+      }
+     ],
+     "summary": "Google 以 Gemma 4 為基礎推出 CellGemma 開放模型，協助研究人員預測細胞對藥物的反應；目前成果仍屬臨床前的實驗室階段。",
+     "tags": [
+      "Google",
+      "開放模型",
+      "生醫AI"
+     ],
+     "title": "Google 推出開放模型 CellGemma，用於預測細胞對藥物的反應"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180946"
+      },
+      {
+       "name": "iThome 資安日報 12/2",
+       "url": "https://www.ithome.com.tw/news/180953"
+      }
+     ],
+     "summary": "iThome 報導，美國 CISA 發出警告，指出駭客已利用 AI 代理工具對美國政府機關發動攻擊；同期 FBI 也推動對抗 AI 輔助攻擊的行動。AI 讓偵察、弱點利用與橫向移動自動化，攻擊速度明顯加快，公部門應縮短修補時間並強化異常行為偵測。",
+     "tags": [
+      "CISA",
+      "AI代理",
+      "政府機關"
+     ],
+     "title": "CISA 警告駭客利用 AI 代理工具攻擊美國政府機關"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "細節已公開"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+      }
+     ],
+     "summary": "Django 於 12/2 釋出 6.1.4、6.0.11、5.2.20，修補 7 個漏洞，其中 CVE-2026-124827（CVSS 9.0）是先前 GeoDjango RasterField 檔案寫入漏洞的不完整修補，具 staff 權限即可寫入任意檔案並進一步執行程式碼；同批另修補 SQL 注入（CVE-2026-132092）、XSS 與快取汙染。目前未見遭利用報告。",
+     "tags": [
+      "Django",
+      "RCE",
+      "Python"
+     ],
+     "title": "Django 修補 GeoDjango 遠端程式碼執行漏洞「Django4Shell」（CVE-2026-124827）"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+      }
+     ],
+     "summary": "延續 CISA 將 Rejetto HFS（CVE-2026-61500）列入 KEV，GreyNoise 觀察到攻擊者把遭入侵的 HFS 伺服器當中繼，對 Check Point Security Management 伺服器進行攻擊活動。HFS 漏洞可讓未認證者偽造管理員 Cookie 並執行程式碼，美國聯邦機關修補期限為 12/3。",
+     "tags": [
+      "Rejetto HFS",
+      "Check Point",
+      "KEV"
+     ],
+     "title": "駭客利用遭入侵的 Rejetto HFS 伺服器當跳板，鎖定 Check Point 安全管理伺服器"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CyberScoop",
+       "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/"
+      }
+     ],
+     "summary": "NSA 12/2 發布建議，要求國安系統盤點公開金鑰演算法、更新 PKI、處理無法更新的設備並將 TLS 升到 1.3；CNSA 2.0 規定明年 1/1 起新採購須支援抗量子演算法。NSA、CISA 與 ONCD 同時表示，近期 AI 協助的格密碼研究並不構成立即的全面威脅。",
+     "tags": [
+      "後量子密碼",
+      "NSA",
+      "PKI"
+     ],
+     "title": "NSA 發布資安建議，要求加速遷移至抗量子密碼"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "免認證 RCE"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CVE Brief 12/2",
+       "url": "https://cvebrief.com/archive/2026/12/02/"
+      }
+     ],
+     "summary": "CVE-2026-85259 影響 Gemini CLI 與 run-gemini-cli GitHub Action，攻擊者可透過 GitHub Issue 內容注入指令，未經認證即可在 CI 環境執行；目前未見遭利用報告。使用 AI 程式助理自動處理 Issue 或 PR 的開發流程應儘速更新並限縮權杖權限。",
+     "tags": [
+      "Gemini CLI",
+      "CI/CD",
+      "AI程式助理"
+     ],
+     "title": "Google Gemini CLI 與 GitHub Action 存在 CVSS 10 指令注入漏洞（CVE-2026-85259）"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-02",
+     "flags": [],
+     "rank": 1,
+     "summary": "美國CISA發出警告，指出駭客正利用AI代理工具對美國政府機關發動攻擊。",
+     "tags": [
+      "CISA",
+      "AI代理",
+      "政府機關"
+     ],
+     "title": "CISA警告駭客利用AI代理工具攻擊美國政府機關",
+     "url": "https://www.ithome.com.tw/news/180946"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-02",
+     "flags": [],
+     "rank": 2,
+     "summary": "12月2日資安日報彙整當日資安事件，頭條為CISA警告駭客利用AI代理工具攻擊美國政府機關。",
+     "tags": [
+      "資安日報",
+      "CISA",
+      "AI代理"
+     ],
+     "title": "【資安日報】12月2日，CISA警告駭客利用AI代理工具攻擊美國政府機關",
+     "url": "https://www.ithome.com.tw/news/180953"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-02",
+     "flags": [],
+     "rank": 1,
+     "summary": "Amazon推出1.1兆參數的開放權重模型Ergo，主攻軟體開發與AI代理人應用。",
+     "tags": [
+      "Amazon",
+      "開放權重模型",
+      "AI代理人"
+     ],
+     "title": "Amazon推出1.1兆參數開放權重模型Ergo，鎖定軟體開發及AI代理人市場",
+     "url": "https://www.ithome.com.tw/news/180937"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-02",
+     "flags": [],
+     "rank": 2,
+     "summary": "Meta的AI裝置Muse Charm在美國開賣，售價299美元。",
+     "tags": [
+      "Meta",
+      "Muse Charm",
+      "AI裝置"
+     ],
+     "title": "Meta Muse Charm正式在美發售，售價299美元",
+     "url": "https://www.ithome.com.tw/news/180938"
+    }
+   ],
+   "updatedAt": "2026-12-03T08:15:00+08:00"
+  },
   {
    "actions": [
     "盤點對外服務是否使用 Rejetto HFS、TYPO3 或 WordPress（WP Rocket），有則立即升級至修補版本，並檢查是否已遭植入後門或可疑檔案。",
