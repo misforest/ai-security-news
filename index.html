@@ -945,7 +945,7 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
     groups.forEach(function(g){
       var items = shown.filter(function(a){ return srcOf(a) === g[0]; });
       var sec = $(g[4]).parentNode;
-      sec.hidden = state.asrc !== "all" && state.asrc !== g[0];
+      sec.hidden = (publicOnly && g[0] !== "資安院") || (state.asrc !== "all" && state.asrc !== g[0]);
       var t = { "緊急":0, "高":0, "中低":0 };
       items.forEach(function(a){ t[isLow(a) ? "中低" : a.priority]++; });
       tally[g[0]] = items.length;
@@ -956,7 +956,7 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
     var ds = alertDaysInRange(), d0 = ds[0];
     var per = d0 && d0.period ? fmtTime(d0.period.from) + " ～ " + fmtTime(d0.period.to) : "";
     $("asummary").innerHTML = state.alertDays.length ? (state.arange === "latest" && d0 ? "最新彙整 <b>" + esc(d0.date) + "</b>" + (per ? "（期間 " + esc(per) + "）" : "") + "：" : "") +
-      "緊急 <b>" + byPri("緊急").length + "</b>、高 <b>" + byPri("高").length + "</b>、中／低 <b>" + byPri("中低").length + "</b> 則（資安院 " + tally["資安院"] + "、SOC " + tally["SOC"] + "、ACSI訊息通知 " + tally["ACSI"] + "、其他 " + tally["OTHER"] + "）" + (state.aq.trim() ? "，關鍵字「" + esc(state.aq.trim()) + "」" : "") : "";
+      "緊急 <b>" + byPri("緊急").length + "</b>、高 <b>" + byPri("高").length + "</b>、中／低 <b>" + byPri("中低").length + "</b> 則" + (publicOnly ? "（資安院一般警訊 ANA）" : "（資安院 " + tally["資安院"] + "、SOC " + tally["SOC"] + "、ACSI訊息通知 " + tally["ACSI"] + "、其他 " + tally["OTHER"] + "）") + (state.aq.trim() ? "，關鍵字「" + esc(state.aq.trim()) + "」" : "") : "";
     $("asrc").textContent = d0 && d0.note ? d0.note : "";
     Array.prototype.forEach.call($("apris").querySelectorAll("button"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-apri") === state.apri); });
     Array.prototype.forEach.call($("asrcs").querySelectorAll("button"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-asrc") === state.asrc); });
@@ -1204,8 +1204,36 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
     state.courses = doc && Array.isArray(doc.courses) ? doc.courses : [];
     state.courseMeta = doc || null;
   }
+  /* GitHub 公開版：資安通報只顯示資安院 ANA，不提供重要工作 */
+  function applyPublicMode(){
+    var wi = VIEWS.indexOf("work"); if(wi !== -1) VIEWS.splice(wi, 1);
+    $("tab-work").hidden = true; $("view-work").hidden = true;
+    if(state.view === "work") setView("news");
+    ["SOC","ACSI","OTHER"].forEach(function(k){ var b = $("asrcs").querySelector('button[data-asrc="' + k + '"]'); if(b) b.hidden = true; });
+    if(["SOC","ACSI","OTHER"].indexOf(state.asrc) !== -1) state.asrc = "all";
+    var g = $("h-asoc").parentNode.parentNode; if(g) g.hidden = true;
+    $("h-aother2").parentNode.hidden = true;
+    $("h-acrit").firstChild.nodeValue = "緊急：立即處理（今日・資安院） ";
+    $("h-ahigh").firstChild.nodeValue = "高：儘速處理（今日・資安院） ";
+    var src = $("h-acrit").parentNode.previousElementSibling;
+    if(src && src.classList.contains("lawlinks")){
+      src.querySelector("b").textContent = "資料來源：資安院（國家資通安全研究院）發布的一般漏洞／資安警訊（ANA）";
+      src.querySelector("span").textContent = "更新頻率：每天 8:00 彙整前一天 00:00 起的信件（週一從上週五 00:00 起）；週一至週五 9:00–18:00 每小時再更新一次當天信件。重要性：緊急＝立即處理、高＝儘速處理、中／低＝例行追蹤；「緊急」「高」兩區只列當天收到的通報。公開版只收錄資安院 ANA 一般警訊。";
+    }
+    $("aq").placeholder = "例如：Fortinet、SQL Injection、Apache";
+    var tg = document.querySelector(".tagline"); if(tg) tg.innerHTML = tg.innerHTML.replace("資安院與 SOC 通報", "資安院通報");
+  }
+  function publicAlertDays(days){
+    return (days || []).map(function(d){
+      if(!d || !Array.isArray(d.items)) return d;
+      var o = {}; Object.keys(d).forEach(function(k){ o[k] = d[k]; });
+      o.items = d.items.filter(function(a){ return a && (!a.source || a.source === "資安院") && String(a.kind || "ANA") === "ANA" && a.public !== false; });
+      return o;
+    });
+  }
   function loadFromFiles(){
     state.mode = "files";
+    applyPublicMode();
     var timer = setTimeout(function(){ if(state.status === "loading"){ state.status = "slow"; render(); } }, 10000);
     var get = function(p){ return fetch(p + "?ts=" + Date.now(), { cache: "no-store" }).then(function(r){ if(!r.ok) throw new Error(p); return r.json(); }); };
     Promise.all([
@@ -1220,7 +1248,7 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
       var n = res[0]; setDays(Array.isArray(n) ? n : (n && n.days)); setCourses(res[1]);
       state.videos = res[2] && Array.isArray(res[2].videos) ? res[2].videos : [];
       setLaws(res[3]);
-      state.alertDays = res[4] && Array.isArray(res[4].days) ? res[4].days : [];
+      state.alertDays = publicAlertDays(res[4] && Array.isArray(res[4].days) ? res[4].days : []);
       state.status = "ok"; render();
     });
   }
