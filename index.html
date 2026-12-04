@@ -186,6 +186,14 @@ section.block h2 .count{font-family:var(--font-tech);font-size:12.5px;color:var(
 .pill.crit{background:#b3261e;color:#fff}
 .afield{margin:0;font-size:14px;max-width:70ch}
 .afield b{color:var(--muted);font-weight:500;margin-right:6px}
+.clist{border-top:1px dashed var(--line);margin-top:4px;padding-top:8px;display:flex;flex-direction:column;gap:8px}
+.clist .ch{font-size:12.5px;color:var(--muted);font-weight:500}
+.crow{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;font-size:14px;align-items:start}
+.crow .cd{font-family:var(--font-mono);font-size:13px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.crow .cd.none{font-family:var(--font-body);color:var(--muted);font-size:12.5px}
+.crow .ct a{font-weight:500}
+.crow .cx{font-size:12.5px;color:var(--muted)}
+@media (max-width:560px){.crow{grid-template-columns:1fr}}
 [hidden]{display:none!important}
 footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px solid var(--line)}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
@@ -226,6 +234,7 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
     <nav class="tabs" role="tablist" aria-label="內容類別">
       <button type="button" role="tab" id="tab-news" aria-controls="view-news" aria-selected="true">資訊新聞<span class="n" id="tabn-news"></span></button>
       <button type="button" role="tab" id="tab-courses" aria-controls="view-courses" aria-selected="false">資訊課程<span class="n" id="tabn-courses"></span></button>
+      <button type="button" role="tab" id="tab-certs" aria-controls="view-certs" aria-selected="false">AI/資安職能<span class="n" id="tabn-certs"></span></button>
       <button type="button" role="tab" id="tab-videos" aria-controls="view-videos" aria-selected="false">最新影片<span class="n" id="tabn-videos"></span></button>
       <button type="button" role="tab" id="tab-laws" aria-controls="view-laws" aria-selected="false">法規查詢<span class="n" id="tabn-laws"></span></button>
       <button type="button" role="tab" id="tab-alerts" aria-controls="view-alerts" aria-selected="false">資安通報<span class="n" id="tabn-alerts"></span></button>
@@ -319,6 +328,44 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
         <section class="group" aria-labelledby="h-csec"><h2 id="h-csec">資安課程 <span class="count" id="cnt-csec"></span></h2><div class="list" id="list-csec"></div></section>
       </div>
       <p class="srcnote" id="csrc"></p>
+    </main>
+  </div>
+</div>
+
+<!-- ===== AI/資安職能 ===== -->
+<div id="view-certs" role="tabpanel" aria-labelledby="tab-certs" hidden>
+  <div class="filters">
+    <div class="wrap">
+      <form class="frow" id="certForm" autocomplete="off">
+        <div class="field grow"><label for="xq">關鍵字</label><input type="search" id="xq" placeholder="例如：CISSP、ISO 27001、iPAS、AI 治理、恆逸"></div>
+        <div class="field">
+          <span class="lbl" id="xdomLbl">領域</span>
+          <div class="seg" role="group" aria-labelledby="xdomLbl" id="xdoms">
+            <button type="button" data-xdom="all">全部</button>
+            <button type="button" data-xdom="AI">AI</button>
+            <button type="button" data-xdom="資安">資安</button>
+            <button type="button" data-xdom="個資">個資</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="xdated">課程</label>
+          <select id="xdated">
+            <option value="all">全部證照</option>
+            <option value="dated">只看近半年已公布開課日期</option>
+          </select>
+        </div>
+        <button type="button" class="linkbtn" id="xreset">清除篩選</button>
+      </form>
+      <p class="summary" id="xsummary"></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <main>
+      <p class="lawlinks"><b>AI 與資安職能證照</b><span id="xnote">分「國際證照」「數位部（資安署）證照」「業界證照」三類；每張證照列出近半年訓練機構的開課時間，點課程名稱可看詳細資訊與報名。</span></p>
+      <section class="block" aria-labelledby="h-xintl"><h2 id="h-xintl">國際證照 <span class="count" id="cnt-xintl"></span></h2><div class="list" id="list-xintl"></div></section>
+      <section class="block" aria-labelledby="h-xmoda"><h2 id="h-xmoda">數位部（資安署）證照 <span class="count" id="cnt-xmoda"></span></h2><div class="list" id="list-xmoda"></div></section>
+      <section class="block" aria-labelledby="h-xind"><h2 id="h-xind">業界證照 <span class="count" id="cnt-xind"></span></h2><div class="list" id="list-xind"></div></section>
+      <p class="srcnote" id="xsrc"></p>
     </main>
   </div>
 </div>
@@ -528,7 +575,8 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
     laws: [], lawUpdates: [], lawMeta: null, lq: "", lcat: "all", lstatus: "active", lauth: "all",
     alertDays: [], aq: "", apri: "all", arange: "7", asrc: "all",
     workDays: [], wq: "", wpri: "all", wrange: "7", wori: "all",
-    wread: {}, wreadDb: null
+    wread: {}, wreadDb: null,
+    certs: [], certMeta: null, xq: "", xdom: "all", xdated: "all"
   };
   var $ = function(id){ return document.getElementById(id); };
 
@@ -563,7 +611,7 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
   }
 
   /* ---------- tabs ---------- */
-  var VIEWS = ["news","courses","videos","laws","alerts","work"];
+  var VIEWS = ["news","courses","certs","videos","laws","alerts","work"];
   function setView(v, fromHash){
     state.view = VIEWS.indexOf(v) !== -1 ? v : "news";
     VIEWS.forEach(function(k){
@@ -798,6 +846,67 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
     else { note.hidden = true; }
     Array.prototype.forEach.call($("vtypes").querySelectorAll("button"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-vtype") === state.vtype); });
     $("tabn-videos").textContent = state.videos.length ? state.videos.length : "";
+  }
+
+  /* ---------- AI/資安職能 ---------- */
+  function certWindowTo(){ var w = state.certMeta && state.certMeta.window; return (w && w.to) || addDays(todayTPE(), 183); }
+  function certCourses(c){
+    var today = todayTPE(), to = certWindowTo();
+    var arr = (Array.isArray(c.courses) ? c.courses : []).filter(function(k){ return k && (!k.start || (String(k.end || k.start) >= today && k.start <= to)); });
+    var dated = arr.filter(function(k){ return k.start; }).sort(function(a,b){ return a.start < b.start ? -1 : (a.start > b.start ? 1 : 0); });
+    return { dated: dated, undated: arr.filter(function(k){ return !k.start; }) };
+  }
+  function fmtRange(k){
+    var s = String(k.start||""), e = String(k.end||"");
+    if(!s) return "";
+    return (k.approx ? "約 " : "") + s.replace(/-/g,"/") + (e && e !== s ? " ～ " + (e.slice(0,4) === s.slice(0,4) ? e.slice(5) : e).replace(/-/g,"/") : "");
+  }
+  function certCard(c){
+    var h = function(t){ return hlWith(state.xq, t); };
+    var cls = catCls(c.domain), ou = safeUrl(c.officialUrl);
+    var cs = certCourses(c);
+    var row = function(k){
+      var u = safeUrl(k.url);
+      var extra = [k.schedule, k.mode, k.location, k.price].filter(Boolean).map(function(x){ return h(x); }).join("・");
+      return '<div class="crow"><div class="cd' + (k.start ? "" : " none") + '">' + (k.start ? esc(fmtRange(k)) : "日期未公布") + '</div>' +
+        '<div><div class="ct"><span class="pill plain">' + h(k.provider||"") + '</span> ' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + h(k.title) + ' ↗</a>' : h(k.title)) + '</div>' +
+        (extra ? '<div class="cx">' + extra + '</div>' : "") + (k.note ? '<div class="cx">' + h(k.note) + '</div>' : "") + '</div></div>';
+    };
+    var list = cs.dated.concat(cs.undated);
+    var to = certWindowTo();
+    var body = list.length ? list.map(row).join("") : '<div class="cx" style="font-size:13px;color:var(--muted)">' + (c.level === "參考" ? "參考清單，不需上課。" : "目前沒有查到台灣訓練機構的開課資訊，請參考官方網站的自學與考試資源。") + '</div>';
+    return '<article class="item cat-' + cls + '">' +
+      '<div class="srcs"><span class="lbl">官方資訊</span>' + (ou ? '<a class="src" href="' + esc(ou) + '" target="_blank" rel="noopener noreferrer">' + h(c.issuer || "官方網站") + ' ↗</a>' : '<span class="src">' + h(c.issuer||"") + '</span>') + '</div>' +
+      '<h3>' + h(c.name) + '</h3>' +
+      '<div class="meta"><span class="pill ' + cls + '">' + esc(c.domain||"") + '</span>' + (c.level ? '<span class="pill plain">' + esc(c.level) + '</span>' : "") + (cs.dated.length ? '<span class="pill ok">近半年 ' + cs.dated.length + ' 梯次</span>' : "") + '</div>' +
+      '<p>' + h(c.summary) + '</p>' +
+      (c.exam ? '<p class="afield"><b>取得方式</b>' + h(c.exam) + '</p>' : "") +
+      '<div class="clist"><div class="ch">近半年課程（至 ' + esc(to.replace(/-/g,"/")) + '，依開課日排序）</div>' + body + '</div>' +
+    '</article>';
+  }
+  function renderCerts(){
+    var groups = [["國際證照","cert-intl","list-xintl","cnt-xintl","h-xintl"],["數位部(資安署)證照","cert-moda","list-xmoda","cnt-xmoda","h-xmoda"],["業界證照","cert-ind","list-xind","cnt-xind","h-xind"]];
+    var match = state.certs.filter(function(c){
+      if(!c || typeof c !== "object") return false;
+      if(state.xdom !== "all" && c.domain !== state.xdom) return false;
+      if(state.xdated === "dated" && !certCourses(c).dated.length) return false;
+      var hay = [c.name, c.issuer, c.summary, c.exam, c.domain, c.level, c.group].concat((c.courses||[]).map(function(k){ return [k.provider, k.title, k.location, k.note].join(" "); })).join(" ");
+      return matchAll(state.xq, hay);
+    });
+    var lvl = {"入門":0,"中階":1,"進階":2,"參考":3};
+    var nDated = 0;
+    groups.forEach(function(g){
+      var items = match.filter(function(c){ return c.group === g[0]; }).sort(function(a,b){ return (certCourses(b).dated.length ? 1 : 0) - (certCourses(a).dated.length ? 1 : 0) || (lvl[a.level]||9) - (lvl[b.level]||9); });
+      items.forEach(function(c){ nDated += certCourses(c).dated.length; });
+      $(g[3]).textContent = items.length ? items.length + " 張" : "";
+      var el = $(g[2]);
+      el.innerHTML = items.length ? items.map(certCard).join("") : '<div class="empty">' + esc(statusMsg() || (state.certs.length ? "沒有符合條件的證照。" : "目前還沒有證照資料。")) + '</div>';
+    });
+    $("xsummary").innerHTML = state.certs.length ? "符合條件：證照 <b>" + match.length + "</b> 張，近半年已公布開課日期的課程 <b>" + nDated + "</b> 梯次" + (state.xq.trim() ? "，關鍵字「" + esc(state.xq.trim()) + "」" : "") : "";
+    var m = state.certMeta || {};
+    $("xsrc").textContent = state.certs.length ? (m.updatedAt ? "整理時間 " + String(m.updatedAt).slice(0,10) + "。" : "") + (m.note || "") : "";
+    Array.prototype.forEach.call($("xdoms").querySelectorAll("button"), function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-xdom") === state.xdom); });
+    $("tabn-certs").textContent = state.certs.length ? state.certs.length : "";
   }
 
   /* ---------- laws ---------- */
@@ -1142,7 +1251,7 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
     (function loop(ts){ if(t0 === null) t0 = ts; lastAngle = -Math.PI/2 + ((ts - t0)/4200)*Math.PI*2; if(!document.hidden) drawRadar(lastAngle); requestAnimationFrame(loop); })(performance.now());
   } else { drawRadar(lastAngle); }
 
-  function render(){ renderStatus(); renderGauges(); renderNews(); renderCourses(); renderVideos(); renderLaws(); renderAlerts(); renderWork(); }
+  function render(){ renderStatus(); renderGauges(); renderNews(); renderCourses(); renderCerts(); renderVideos(); renderLaws(); renderAlerts(); renderWork(); }
 
   /* ---------- controls ---------- */
   $("newsForm").addEventListener("submit", function(e){ e.preventDefault(); });
@@ -1159,6 +1268,12 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
   $("csort").addEventListener("change", function(){ state.csort = this.value; render(); });
   $("creset").addEventListener("click", function(){ state.cq = ""; $("cq").value = ""; state.celig = "all"; $("celig").value = "all"; state.csort = "rank"; $("csort").value = "rank"; resetExpand("course"); render(); });
   $("videoForm").addEventListener("submit", function(e){ e.preventDefault(); });
+  $("certForm").addEventListener("submit", function(e){ e.preventDefault(); });
+  var xqT = null;
+  $("xq").addEventListener("input", function(){ var v = this.value; clearTimeout(xqT); xqT = setTimeout(function(){ state.xq = v; render(); }, 150); });
+  $("xdoms").addEventListener("click", function(e){ var b = e.target.closest("button[data-xdom]"); if(!b) return; state.xdom = b.getAttribute("data-xdom"); render(); });
+  $("xdated").addEventListener("change", function(){ state.xdated = this.value; render(); });
+  $("xreset").addEventListener("click", function(){ state.xq = ""; $("xq").value = ""; state.xdom = "all"; state.xdated = "all"; $("xdated").value = "all"; render(); });
   $("lawForm").addEventListener("submit", function(e){ e.preventDefault(); });
   var lqT = null;
   $("lq").addEventListener("input", function(){ var v = this.value; clearTimeout(lqT); lqT = setTimeout(function(){ state.lq = v; resetExpand("law"); render(); }, 150); });
@@ -1318,6 +1433,9 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
       }, function(){ gotCourses = true; settle(); render(); });
     } catch(_){ clearTimeout(timer); state.status = "error"; render(); }
   }
+  // AI/資安職能：兩個版本都讀網頁內附的 data/certs.json
+  fetch("data/certs.json?ts=" + Date.now(), { cache: "no-store" }).then(function(r){ if(!r.ok) throw 0; return r.json(); })
+    .then(function(d){ state.certMeta = d || null; state.certs = d && Array.isArray(d.certs) ? d.certs : []; render(); }).catch(function(){});
   // GitHub Pages 讀 data/*.json；claude.ai 上讀網頁資料庫
   if(/github\.io$/i.test(location.hostname)) { loadFromFiles(); }
   else {
