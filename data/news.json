@@ -1,6 +1,383 @@
 {
- "updatedAt": "2026-12-03T08:15:00+08:00",
+ "updatedAt": "2026-12-04T08:25:00+08:00",
  "days": [
+  {
+   "actions": [
+    "盤點署內是否使用 HPE/Aruba Networking Central 地端版，若有請廠商立即更新並限制管理介面僅內網可連。",
+    "透過集中管理推送 Chrome 158 更新，並抽查端點瀏覽器版本。",
+    "鴻海遭攻擊後可能出現冒名釣魚信，提醒同仁留意來自供應商的附件與付款變更要求。",
+    "請委外廠商確認開發環境（如 TeamCity 等 CI/CD 平台）版本與修補情形，並檢查建置主機上的金鑰與憑證保管方式。",
+    "檢視工控、監測站等設備是否有管理介面直接曝露在網際網路，改由 VPN 或白名單存取。"
+   ],
+   "date": "2026-12-04",
+   "items": [
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Deep View",
+       "url": "https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180989"
+      }
+     ],
+     "summary": "OpenAI 將可長時間在背景執行任務的個人助理 Dots 開放給全球 ChatGPT Plus、Pro、Business 與 Enterprise 用戶，並同步改版行動 App；iThome 報導已在歐洲經濟區與英國上線。機關若允許同仁使用，需留意代理型助理可存取信件、行事曆等資料的授權範圍。",
+     "tags": [
+      "OpenAI",
+      "AI代理人",
+      "個人助理"
+     ],
+     "title": "OpenAI 將常駐型個人助理 ChatGPT Dots 擴大開放給全球付費用戶"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180990"
+      }
+     ],
+     "summary": "AWS 宣布企業可透過 AWS AI Factories 與 Amazon Bedrock，在自有資料中心以全代管方式執行 Anthropic 的 Claude 等模型（Claude 為 Anthropic 開發，本則僅轉述報導）。對資料不能出境或須留在機房的機關，未來導入生成式 AI 多一種架構選擇。",
+     "tags": [
+      "AWS",
+      "地端部署",
+      "主權AI"
+     ],
+     "title": "AWS 首度提供 Anthropic 與 OpenAI 模型地端部署選項"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181002"
+      }
+     ],
+     "summary": "AWS 發表 Greenlight 服務，可將企業內部規範轉為 AI 代理人須遵守且可驗證的行為政策，鎖定代理人治理需求。目前資訊依 iThome 標題，細節待原廠文件確認。",
+     "tags": [
+      "AWS",
+      "AI代理人",
+      "AI治理"
+     ],
+     "title": "AWS 推出 Greenlight，把企業規範轉成可驗證的 AI 代理人行為政策"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Berkeley BAIR",
+       "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+      },
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+      }
+     ],
+     "summary": "柏克萊研究團隊移除 48 篇已發表論文的關鍵程式，讓 AI 代理人在 5 小時內嘗試超越原作。報導指出 Claude Opus 5.5 搭配 Claude Code 完成 28 項、Gemini 4 系列各完成 26 項（Claude 為 Anthropic 開發，本則僅轉述評測結果）。",
+     "tags": [
+      "AI評測",
+      "AI代理人",
+      "研究"
+     ],
+     "title": "柏克萊 FrontierCS 2 評測：AI 代理人在 48 篇電腦科學論文任務中最高完成 28 項"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180982"
+      }
+     ],
+     "summary": "Google 發表即時語音模型，並將翻譯版用於 Google Meet，報導指出翻譯延遲可壓到 2 秒內。Google 也擴大免費開放常駐型代理人 Gemini Tasks。",
+     "tags": [
+      "Google",
+      "Gemini",
+      "語音AI"
+     ],
+     "title": "Google 推出即時語音模型 Gemini 4 Live 與 Gemini 4 Live Translate"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hindu BusinessLine",
+       "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
+      }
+     ],
+     "summary": "據 The Hindu BusinessLine 報導，Anthropic 將在印度設立應用型前沿 AI 實驗室，預計 2027 年初開始運作（本則僅轉述報導）。",
+     "tags": [
+      "Anthropic",
+      "印度",
+      "AI研發"
+     ],
+     "title": "Anthropic 宣布在印度設立應用前沿 AI 實驗室，預計 2027 年初運作"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "勒索",
+      "資料外洩"
+     ],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180986"
+      },
+      {
+       "name": "iThome 資安日報",
+       "url": "https://www.ithome.com.tw/news/180997"
+      }
+     ],
+     "summary": "iThome 報導鴻海證實部分資訊系統遭到攻擊，駭客宣稱竊得 55 GB 敏感資料並要求 1,500 萬美元贖金；外洩內容與數量為駭客說法，尚未證實。鴻海是許多機關與企業的供應鏈夥伴，宜留意後續是否波及往來單位與釣魚信件。",
+     "tags": [
+      "鴻海",
+      "勒索軟體",
+      "供應鏈"
+     ],
+     "title": "鴻海證實資訊系統遭攻擊，駭客聲稱竊得 55 GB 資料並索討 1,500 萬美元"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "免認證"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+      }
+     ],
+     "summary": "HPE 修補 Networking Central On-Premises 的 CVE-2026-137285（可免認證以 SSH 取得管理權限）與 CVE-2026-137286（免認證存取敏感資料），另有 CVSS 9.9 的 API 提權漏洞 CVE-2026-137287。目前未見遭利用報告，使用 Aruba Central 地端版的單位應儘速更新。",
+     "tags": [
+      "HPE",
+      "Aruba",
+      "網管平台"
+     ],
+     "title": "HPE Networking Central 地端版修補兩個 CVSS 10.0 寫死帳密漏洞"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/180973"
+      }
+     ],
+     "summary": "Google 釋出 Chrome 158 電腦版與 Android 版，一次修補 229 個漏洞。目前報導未提及遭利用，機關應透過集中管理推送更新並確認版本。",
+     "tags": [
+      "Chrome",
+      "瀏覽器",
+      "修補"
+     ],
+     "title": "Google Chrome 158 更新修補 229 個漏洞"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "免認證"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+      }
+     ],
+     "summary": "地端版 TeamCity 存在 CVSS 9.1 漏洞，未經認證的攻擊者可冒充授權的建置代理，攔截建置流程與機密並竄改產出物。報導未提及遭利用，使用委外 CI/CD 平台的單位應請廠商確認版本。",
+     "tags": [
+      "JetBrains",
+      "CI/CD",
+      "供應鏈"
+     ],
+     "title": "JetBrains TeamCity 重大漏洞 CVE-2026-136858 可冒充建置代理竊取機密"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+      }
+     ],
+     "summary": "微軟分析一起 ISP 入侵事件，攻擊者利用 AI 攻擊平台在 13 分鐘內於 3 台伺服器植入 PHP 後門並查詢用戶資料。顯示 AI 輔助攻擊已縮短從入侵到竊資的時間，偵測與應變需要更即時。",
+     "tags": [
+      "Microsoft",
+      "AI攻擊",
+      "Web Shell"
+     ],
+     "title": "微軟揭露駭客以 AI 平台 CyberStrikeAI 入侵網路服務業者"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+      }
+     ],
+     "summary": "Palo Alto Unit 42 指出代號 TGR-STA-1128（又稱 Cyber Av3ngers）的團體，持續鎖定曝露在網際網路的水務、污水與能源工控設備。擁有遠端監控設備的單位應避免直接對外開放管理介面。",
+     "tags": [
+      "工控",
+      "OT",
+      "國家級駭客"
+     ],
+     "title": "伊朗相關駭客擴大攻擊美英水務與能源控制系統"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-03",
+     "flags": [],
+     "rank": 1,
+     "summary": "鴻海傳出資料外洩，駭客聲稱竊得55 GB敏感資料並索討1,500萬美元贖金。",
+     "tags": [
+      "鴻海",
+      "資料外洩",
+      "勒索"
+     ],
+     "title": "鴻海發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+     "url": "https://www.ithome.com.tw/news/180986"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-03",
+     "flags": [],
+     "rank": 2,
+     "summary": "12月3日資安日報頭條為鴻海證實資訊系統遭攻擊，駭客聲稱竊得55 GB資料並索討贖金。",
+     "tags": [
+      "資安日報",
+      "鴻海",
+      "資料外洩"
+     ],
+     "title": "【資安日報】12月3日，鴻海證實資訊系統遭到攻擊，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+     "url": "https://www.ithome.com.tw/news/180997"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-03",
+     "flags": [],
+     "rank": 3,
+     "summary": "Google發布Chrome 158電腦版與Android版更新，共修補229個漏洞。",
+     "tags": [
+      "Chrome",
+      "漏洞修補",
+      "Google"
+     ],
+     "title": "Google發布Chrome 158電腦版與安卓版更新，修補229個漏洞",
+     "url": "https://www.ithome.com.tw/news/180973"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-03",
+     "flags": [],
+     "rank": 1,
+     "summary": "AWS首度支援將Anthropic與OpenAI模型部署於企業地端環境。",
+     "tags": [
+      "AWS",
+      "地端部署",
+      "大型語言模型"
+     ],
+     "title": "AWS首度支援Anthropic及OpenAI模型地端部署",
+     "url": "https://www.ithome.com.tw/news/180990"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-04",
+     "flags": [],
+     "rank": 2,
+     "summary": "AWS推出Greenlight服務，可將企業規範轉換為可驗證的AI代理人行為政策。",
+     "tags": [
+      "AWS",
+      "AI代理人",
+      "AI治理"
+     ],
+     "title": "AWS推出Greenlight，將企業規範轉為可驗證的AI代理人行為政策",
+     "url": "https://www.ithome.com.tw/news/181002"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-03",
+     "flags": [],
+     "rank": 3,
+     "summary": "Google擴大免費開放Gemini Tasks常駐型AI代理人功能。",
+     "tags": [
+      "Google",
+      "Gemini",
+      "AI代理人"
+     ],
+     "title": "Google Gemini Tasks常駐AI代理人擴大免費開放",
+     "url": "https://www.ithome.com.tw/news/180982"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-03",
+     "flags": [],
+     "rank": 4,
+     "summary": "OpenAI的ChatGPT Dots功能於歐洲經濟區與英國等市場上線。",
+     "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "AI代理人"
+     ],
+     "title": "ChatGPT Dots在歐洲經濟區、英國等市場上線",
+     "url": "https://www.ithome.com.tw/news/180989"
+    }
+   ],
+   "updatedAt": "2026-12-04T08:25:00+08:00"
+  },
   {
    "actions": [
     "使用 Django（特別是 GeoDjango）開發的系統，請廠商升級至 6.1.4／6.0.11／5.2.20，並檢查後台 staff 帳號是否最小化。",
