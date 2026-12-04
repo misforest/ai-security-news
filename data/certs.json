@@ -1,86 +1,1429 @@
 {
- "updatedAt": "2026-12-04T11:00:00+08:00",
- "window": {"from": "2026-12-04", "to": "2027-06-30"},
+ "updatedAt": "2026-12-04T12:00:00+08:00",
+ "window": {
+  "from": "2026-12-04",
+  "to": "2027-06-30"
+ },
  "note": "課程日期只收錄在訓練機構網頁上看得到的場次；標示「日期未公布」的課程請點連結查詢最新梯次。價格與報考條件以各機構官網為準。",
- "groups": ["國際證照", "數位部(資安署)證照", "業界證照"],
+ "groups": [
+  "國際證照",
+  "數位部(資安署)證照",
+  "業界證照"
+ ],
  "certs": [
-  {"id":"security-plus","group":"國際證照","domain":"資安","name":"CompTIA Security+ 資安基礎認證","issuer":"CompTIA","level":"入門","summary":"國際通行的資安入門證照，涵蓋威脅、弱點、架構、維運與治理基礎，適合剛接觸資安業務的機關資訊人員或系統管理者建立共通語言。","exam":"現行版本 SY0-701，單科電腦測驗（選擇題＋實作題）；無強制報考條件，官方建議具約 2 年資安相關經驗。","officialUrl":"https://www.comptia.org/certifications/security","courses":[
-   {"provider":"恆逸教育訓練中心","title":"CompTIA Security+ 國際網路資安認證班","start":"","end":"","schedule":"共 40 小時","mode":"實體","location":"台北","price":"","url":"https://www.uuu.com.tw/Course/Show/1607/1","approx":true,"note":"開課日期未公布，請見課程頁。"}]},
-  {"id":"secai-plus","group":"國際證照","domain":"AI","name":"CompTIA SecAI+ AI 資安認證","issuer":"CompTIA","level":"中階","summary":"CompTIA 新推出的 AI 資安證照，聚焦 AI 系統的威脅、防護與以 AI 輔助資安作業，適合已有資安基礎、負責導入或防護生成式 AI 服務的機關人員。","exam":"CompTIA 單科電腦測驗；報考條件與題型請見官網（建議先具 Security+ 程度）。","officialUrl":"https://www.comptia.org/certifications","courses":[
-   {"provider":"恆逸教育訓練中心","title":"CompTIA SecAI+ 國際AI資安認證班","start":"","end":"","schedule":"","mode":"實體","location":"台北","price":"","url":"https://www.uuu.com.tw/Course/Show/3329/CompTIA-SecAI-%E5%9C%8B%E9%9A%9BAI%E8%B3%87%E5%AE%89%E8%AA%8D%E8%AD%89%E7%8F%AD","approx":true,"note":"開課日期未公布，請見課程頁。"}]},
-  {"id":"ceh","group":"國際證照","domain":"資安","name":"CEH 道德駭客認證","issuer":"EC-Council","level":"中階","summary":"以攻擊者視角學習偵察、弱點利用與防護，新版納入 AI 輔助攻擊手法，適合負責弱點掃描、滲透測試委外驗收或資安事件分析的機關人員。","exam":"選擇題電腦測驗；完成官方授權訓練即可報考，否則需具 2 年資安工作經驗並申請資格審核。","officialUrl":"https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/","courses":[
-   {"provider":"恆逸教育訓練中心","title":"EC-Council CEH 駭客技術專家認證課程（CEH v13 AI）","start":"","end":"","schedule":"官方教材 20 個模組、221 個實驗","mode":"實體","location":"台北","price":"","url":"https://www.uuu.com.tw/Course/Show/3236/CEH13-AI","approx":true,"note":"開課日期未公布，請見課程頁。"}]},
-  {"id":"cissp","group":"國際證照","domain":"資安","name":"CISSP 資訊系統安全專家","issuer":"ISC2","level":"進階","summary":"全球最具代表性的資安管理證照，涵蓋 8 大領域從風險管理到安全架構與維運，適合機關資安長、資安主管或規劃整體資安防護的資深人員。","exam":"電腦適性測驗（CAT）；需 8 大領域中至少 2 個領域合計 5 年全職經驗，未達者可先成為 ISC2 Associate。","officialUrl":"https://www.isc2.org/certifications/cissp","courses":[
-   {"provider":"恆逸教育訓練中心","title":"CISSP 假日進修班（加贈 2 天複習課）","start":"","end":"","schedule":"假日班；另含 2 天 16 小時複習","mode":"實體","location":"台北、新竹、台中、高雄","price":"","url":"https://www.uuu.com.tw/Public/content/BCT/TXTfile/CISSP.pdf","approx":true,"note":"開課日期未公布（課程簡章未載明梯次），請洽恆逸。"}]},
-  {"id":"ccsp","group":"國際證照","domain":"資安","name":"CCSP 雲端安全專家","issuer":"ISC2","level":"進階","summary":"聚焦雲端架構、資料保護、雲端應用與法遵的進階證照，適合推動機關上雲、審查雲端服務委外或負責雲端資安的人員。","exam":"電腦測驗；需 5 年 IT 全職經驗，其中 3 年資安、1 年在 CCSP 六大領域之一（持 CISSP 可抵全部經驗要求）。","officialUrl":"https://www.isc2.org/certifications/ccsp","courses":[
-   {"provider":"恆逸教育訓練中心","title":"ISC2 CCSP 雲端資安專家認證課程","start":"","end":"","schedule":"","mode":"實體","location":"台北","price":"","url":"https://www.uuu.com.tw/Course/Show/1146/CCSP","approx":true,"note":"開課日期未公布，請見課程頁。"}]},
-  {"id":"cism","group":"國際證照","domain":"資安","name":"CISM 資訊安全經理人","issuer":"ISACA","level":"進階","summary":"著重資安治理、風險管理、資安計畫與事件管理的管理型證照，適合資安長、資安主管及負責資通安全維護計畫的人員；也是報考 AAISM 的前提之一。","exam":"選擇題電腦測驗；需 5 年資安工作經驗，其中至少 3 年為資安管理職務。","officialUrl":"https://www.isaca.org/credentialing/cism","courses":[]},
-  {"id":"cisa","group":"國際證照","domain":"資安","name":"CISA 國際電腦稽核師","issuer":"ISACA","level":"進階","summary":"資訊系統稽核、控制與保證的國際標準證照，適合負責資安稽核、內部稽核或委外廠商查核的機關人員；也是報考 AAIA 的前提。","exam":"選擇題電腦測驗；需 5 年資訊系統稽核、控制或資安相關經驗（部分學歷或經歷可抵免）。","officialUrl":"https://www.isaca.org/credentialing/cisa","courses":[]},
-  {"id":"aaism","group":"國際證照","domain":"AI","name":"AAISM AI 資安管理進階認證","issuer":"ISACA","level":"進階","summary":"ISACA 於 2025 年推出的 AI 資安管理證照，涵蓋 AI 治理、AI 風險管理與 AI 技術與控制，適合已具資安管理證照、要負責機關 AI 導入資安把關的主管。","exam":"須持有有效 CISM 或 CISSP 方可報考；每年需 10 小時 AI 相關 CPE。","officialUrl":"https://www.isaca.org/credentialing/aaism","courses":[]},
-  {"id":"aaia","group":"國際證照","domain":"AI","name":"AAIA AI 稽核進階認證","issuer":"ISACA","level":"進階","summary":"ISACA 首張 AI 稽核證照，涵蓋 AI 治理與風險、AI 營運及 AI 稽核工具與技術，適合要查核機關或委外廠商 AI 系統的稽核人員。","exam":"須持有有效 CISA，或 CIA、CPA、ACCA 等指定資格（並以 IT 稽核／顧問為主要職務）。","officialUrl":"https://www.isaca.org/credentialing/aaia","courses":[]},
-  {"id":"iso27001","group":"國際證照","domain":"資安","name":"ISO/IEC 27001 資訊安全管理系統主導稽核員","issuer":"CQI & IRCA（由 BSI、SGS 等驗證機構開課）","level":"中階","summary":"依資通安全管理法，機關須導入並稽核 ISMS；本課程培養依 ISO/IEC 27001:2022 規劃與執行內外部稽核的能力，適合資安稽核小組成員與 ISMS 推動窗口。","exam":"5 天（40 小時）課程，最後一天筆試，通過可申請 CQI & IRCA 登錄；建議先具 ISO 27001 基礎。","officialUrl":"https://www.iso.org/standard/27001","courses":[
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程（PR373）","start":"2027-01-11","end":"2027-01-15","schedule":"5 天，共 40 小時","mode":"實體","location":"未註明","price":"NT$56,000（政府機關 9 折）","url":"https://www.bsigroup.com/zh-TW/training-courses/iso-27001-irca-lead-auditor/","approx":false,"note":"場次表見 BSI 課程簡章 PDF。"},
-   {"provider":"SGS 台灣檢驗科技 管理學院","title":"ISO/IEC 27001:2022 ISMS 稽核員／主導稽核員訓練課程","start":"2027-01-25","end":"","schedule":"共 40 小時","mode":"實體","location":"未註明","price":"NT$53,000（含稅）","url":"https://academy.sgs.com/zh-tw/product/iso-iec-270012022-%e8%b3%87%e8%a8%8a%e5%ae%89%e5%85%a8%e3%80%81%e7%b6%b2%e5%ae%87%e5%ae%89%e5%85%a8%e5%8f%8a%e9%9a%b1%e7%a7%81%e4%bf%9d%e8%ad%b7-%e8%b3%87%e8%a8%8a%e5%ae%89%e5%85%a8%e7%ae%a1-2/","approx":false,"note":"報名前請向 SGS 確認授課語言與地點。"},
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程","start":"2027-02-15","end":"2027-02-19","schedule":"5 天，共 40 小時","mode":"實體","location":"未註明","price":"NT$56,000（政府機關 9 折）","url":"https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf","approx":false,"note":""},
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程","start":"2027-03-08","end":"2027-03-12","schedule":"5 天，共 40 小時","mode":"實體","location":"未註明","price":"NT$56,000（政府機關 9 折）","url":"https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf","approx":false,"note":""},
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程（高雄場）","start":"2027-03-15","end":"2027-03-19","schedule":"5 天，共 40 小時","mode":"實體","location":"高雄","price":"NT$56,000（政府機關 9 折）","url":"https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf","approx":false,"note":""},
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程","start":"2027-04-12","end":"2027-04-16","schedule":"5 天，共 40 小時","mode":"實體","location":"未註明","price":"NT$56,000（政府機關 9 折）","url":"https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf","approx":false,"note":""},
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程","start":"2027-05-03","end":"2027-05-07","schedule":"5 天，共 40 小時","mode":"實體","location":"未註明","price":"NT$56,000（政府機關 9 折）","url":"https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf","approx":false,"note":""},
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程","start":"2027-06-14","end":"2027-06-18","schedule":"5 天，共 40 小時","mode":"實體","location":"未註明","price":"NT$56,000（政府機關 9 折）","url":"https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf","approx":false,"note":""},
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程（台中場）","start":"2027-06-21","end":"2027-06-25","schedule":"5 天，共 40 小時","mode":"實體","location":"台中","price":"NT$56,000（政府機關 9 折）","url":"https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf","approx":false,"note":""}]},
-  {"id":"iso42001","group":"國際證照","domain":"AI","name":"ISO/IEC 42001 人工智慧管理系統主導稽核員","issuer":"ISO/IEC 標準（由 BSI、SGS、DNV 等驗證機構開課）","level":"中階","summary":"ISO/IEC 42001 是第一個 AI 管理系統國際標準，可協助機關建立負責任 AI 的治理與風險控管；適合規劃 AI 導入政策、或要稽核 AI 應用與供應商的人員。","exam":"主導稽核員課程約 5 天並含結業考試；轉換課程需已持有其他管理系統主導稽核員資格。","officialUrl":"https://www.iso.org/standard/42001","courses":[
-   {"provider":"SGS 台灣檢驗科技 管理學院","title":"ISO/IEC 42001:2023 人工智慧管理系統－主導稽核員轉換訓練課程","start":"2026-12-22","end":"","schedule":"","mode":"實體","location":"未註明","price":"NT$34,200（網路優惠價）","url":"https://academy.sgs.com/zh-tw/product/iso-iec-420012023-%e4%ba%ba%e5%b7%a5%e6%99%ba%e6%85%a7%e7%ae%a1%e7%90%86%e7%b3%bb%e7%b5%b1-%e4%b8%bb%e5%b0%8e%e7%a8%bd%e6%a0%b8%e5%93%a1%e8%bd%89%e6%8f%9b%e8%a8%93%e7%b7%b4%e8%aa%b2%e7%a8%8b/","approx":false,"note":"限已持有其他 ISO 管理系統主導稽核員資格者。"},
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 42001:2023 人工智慧管理系統（AIMS）主導稽核員訓練課程","start":"","end":"","schedule":"5 天","mode":"實體","location":"台北","price":"NT$56,000","url":"https://www.bsigroup.com/zh-TW/training-courses/iso-42001-lead-auditor-training-course/","approx":false,"note":"開課日期未公布，請見課程頁。"},
-   {"provider":"DNV 台灣","title":"ISO/IEC 42001 人工智慧管理系統 AIMS 內部稽核員課程（3天）","start":"","end":"","schedule":"3 天","mode":"實體","location":"未註明","price":"NT$30,000（含教材、餐點、證書、稅）","url":"https://www.dnv.com/tw/training/isoiec-42001---artificial-intelligence-management-system-aims-internal-auditor---training/","approx":false,"note":"開課日期未公布，請見課程頁。此為內部稽核員課程。"}]},
-  {"id":"iso27701","group":"國際證照","domain":"個資","name":"ISO/IEC 27701 隱私資訊管理系統主導稽核員","issuer":"ISO/IEC 標準（由 BSI 等驗證機構開課）","level":"中階","summary":"在 ISO 27001 之上延伸個資保護管理（PIMS），2025 年改版為可獨立驗證的標準；適合兼辦個資保護、要稽核個資處理流程的機關人員。","exam":"主導稽核員課程 5 天含結業考試；已持 2019 版主導稽核員者可上 2 天轉版課程。","officialUrl":"https://www.iso.org/standard/27701","courses":[
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27701:2025 隱私資訊管理主導稽核員訓練課程","start":"","end":"","schedule":"5 天","mode":"實體","location":"台北","price":"NT$56,000","url":"https://www.bsigroup.com/zh-TW/training-courses/iso-27701-la/","approx":false,"note":"開課日期未公布，請見課程頁。"},
-   {"provider":"BSI 英國標準協會台灣分公司","title":"ISO/IEC 27701:2025 主導稽核員轉版訓練課程","start":"","end":"","schedule":"2 天","mode":"實體","location":"台北","price":"NT$24,000（含稅）","url":"https://www.bsigroup.com/zh-TW/training-courses/iso-277012025-transition-lead-auditor/","approx":false,"note":"2027 年場次尚未公布，請見課程頁。"}]},
-  {"id":"aigp","group":"國際證照","domain":"AI","name":"AIGP 人工智慧治理專業人員","issuer":"IAPP","level":"中階","summary":"IAPP 的 AI 治理證照，涵蓋 AI 法規（如歐盟 AI 法）、AI 生命週期風險管理與負責任 AI 實務，適合負責機關 AI 政策、個資與法遵的人員。","exam":"電腦測驗（考場或線上監考）；無工作經驗門檻。","officialUrl":"https://iapp.org/certify/aigp","courses":[
-   {"provider":"IAPP（原廠線上培訓）","title":"AIGP 官方培訓（線上自學／線上直播）","start":"","end":"","schedule":"線上自學或線上直播","mode":"線上","location":"線上","price":"","url":"https://iapp.org/train/aigp-training","approx":false,"note":"英文授課；未找到台灣在地中文開班。"}]},
-
-  {"id":"acs-core","group":"數位部(資安署)證照","domain":"資安","name":"資安職能訓練證書－資通安全概論（核心科目）","issuer":"數位發展部資通安全署（委辦國家資通安全研究院）","level":"入門","summary":"公務機關資安專職人員必備的核心職能證書；依資通安全責任等級分級辦法，資安人員須取得資安職能訓練證書並維持有效。","exam":"參加 18 小時（3 天）訓練、出席率達 4/5 後，於資安人才培訓服務網參加首測；未通過可複測（每次 NT$300）。115 年 4 月起本科新增「免訓評量」。證書到期前 6 個月內可參加換證評量。","officialUrl":"https://moda.gov.tw/ACS/operations/training/654","courses":[
-   {"provider":"國家資通安全研究院（資安人才培訓服務網）","title":"資通安全概論訓練班與首測、複測","start":"","end":"","schedule":"3 天，共 18 小時","mode":"實體","location":"","price":"訓練免費；複測每次 NT$300","url":"https://ctts.nics.nat.gov.tw/","approx":false,"note":"116 年梯次尚未在可讀取的官方頁面公布，請至資安人才培訓服務網查詢。"}]},
-  {"id":"acs-pro","group":"數位部(資安署)證照","domain":"資安","name":"資安職能訓練證書－專業科目（策略／管理／技術面）","issuer":"數位發展部資通安全署（委辦國家資通安全研究院）","level":"中階","summary":"取得核心科目後，依業務職掌（資安策略、管理維運、技術防護）選修專業科目，用來證明機關資安人員的專業職能；完整科目以資安署「資安職能訓練證書清單」為準。","exam":"每科需完成 18 小時訓練且出席率達 4/5，才能參加首測，通過後取得該科證書；到期前 6 個月內可換證。","officialUrl":"https://moda.gov.tw/ACS/laws/certificates2/1365","courses":[
-   {"provider":"國家資通安全研究院（資安人才培訓服務網）","title":"專業科目訓練班與評量","start":"","end":"","schedule":"每科 3 天，共 18 小時","mode":"實體","location":"","price":"","url":"https://ctts.nics.nat.gov.tw/","approx":false,"note":"116 年梯次尚未在可讀取的官方頁面公布，請至資安人才培訓服務網查詢。"}]},
-  {"id":"moda-ai-civil","group":"數位部(資安署)證照","domain":"AI","name":"AI 公務人才認定指引／公務 AI 共通核心能力認證","issuer":"數位發展部、行政院人事行政總處","level":"入門","summary":"數位部與人事總處於 115 年 6 月發布 Beta 版指引，將公務 AI 人才分為政策、應用、開發三類，首波採認 25 張證照（含 iPAS、AWS、Microsoft、Google 等），取得後可登錄於人事系統專長欄；其中「公務 AI 共通核心能力認證」由資策會辦理，適合作為 AI 素養入門證明。","exam":"公務 AI 共通核心能力認證：電腦測驗，單選 50 題、60 分鐘、70 分及格，報名費 NT$1,500，效期 2 年。","officialUrl":"https://moda.gov.tw/digital-affairs/digital-service/operations/234","courses":[
-   {"provider":"資策會","title":"公務 AI 共通核心能力認證考試","start":"","end":"","schedule":"電腦測驗 60 分鐘","mode":"實體","location":"","price":"NT$1,500","url":"https://www.iiiedu.org.tw/certifications/exam/13","approx":false,"note":"考試場次頁無法讀取，請點連結查詢。"}]},
-  {"id":"acs-cert-list","group":"數位部(資安署)證照","domain":"資安","name":"資通安全專業證照清單（資安專職人員認可證照）","issuer":"數位發展部資通安全署","level":"參考","summary":"資安署公告可用來符合資安專職人員「資通安全專業證照」要求的證照清單（115 年 5 月 22 日修正，管理類 22 張、技術類 84 張），包括 CISSP、CISA、CISM、ISO 27001 主導稽核員、CEH、Security+、iPAS 資訊安全工程師中級等。規劃考照前可先確認是否在清單內。","exam":"參考清單，不是考試；新證照可依認可審查流程按季申請列入。","officialUrl":"https://moda.gov.tw/ACS/laws/certificates/676","courses":[]},
-
-  {"id":"ipas-ise-basic","group":"業界證照","domain":"資安","name":"iPAS 資訊安全工程師（初級）","issuer":"經濟部產業發展署（iPAS 產業人才能力鑑定）","level":"入門","summary":"國內官方的資安基礎能力鑑定，涵蓋資安管理與技術概論，適合機關資訊人員、承辦或委外窗口建立共同的資安基礎。","exam":"考「資訊安全管理概論」「資訊安全技術概論」兩科，各 75 分鐘；考區台北、台中、高雄。","officialUrl":"https://www.ipas.org.tw/ise","courses":[
-   {"provider":"工研院產業學院","title":"資訊安全工程師初級培訓班","start":"2027-03-16","end":"2027-03-17","schedule":"週二、週三 09:30–16:30，實體 12 小時另加雲端自學 2 小時","mode":"實體＋線上","location":"台北","price":"NT$14,000（早鳥 12,600）","url":"https://college.itri.org.tw/Lesson/LessonData/E9BD0A6C-A748-47D8-8ACE-4465861E3C2E","approx":false,"note":"報名截止 2027/03/11，費用不含考試費。"},
-   {"provider":"工研院產業學院","title":"初級資訊安全工程師數位課程","start":"","end":"","schedule":"雲端自學 12 小時，隨時可上課","mode":"線上","location":"雲端教室","price":"","url":"https://college.itri.org.tw/Lesson/LessonData/9AECCE8E-0AB1-4927-B0AC-D482A81D0609","approx":false,"note":"隨時可上課，無固定開課日。"},
-   {"provider":"巨匠電腦","title":"iPAS 資訊安全工程師初級班（18 小時）","start":"","end":"","schedule":"18 小時","mode":"實體＋線上","location":"","price":"","url":"https://www.pcschool.com.tw/activity/2026/it-certification/i-pas/index.html","approx":true,"note":"開課日期未公布，請見課程頁。"},
-   {"provider":"聯成電腦","title":"iPAS 資安工程師初級課程","start":"","end":"","schedule":"","mode":"實體＋線上","location":"","price":"","url":"https://www.lccnet.com.tw/lccnet/single-class/ipas-ai-security-engineer","approx":true,"note":"開課日期未公布，請見課程頁。"},
-   {"provider":"經濟部產業發展署 iPAS","title":"116 年鑑定考試（初級）","start":"","end":"","schedule":"","mode":"實體","location":"台北、台中、高雄","price":"","url":"https://www.ipas.org.tw/ise","approx":false,"note":"116 年考試日程尚未公告，請以官網為準。"}]},
-  {"id":"ipas-ise-inter","group":"業界證照","domain":"資安","name":"iPAS 資訊安全工程師（中級）","issuer":"經濟部產業發展署（iPAS 產業人才能力鑑定）","level":"中階","summary":"列入資安署資通安全專業證照清單（管理類），可符合機關資安專職人員的證照要求，適合已具實務經驗的資安承辦人。","exam":"筆試兩科，各 90 分鐘；考區台北、台中、高雄。","officialUrl":"https://www.ipas.org.tw/ise","courses":[
-   {"provider":"工研院產業學院","title":"資訊安全工程師中級培訓班","start":"2027-01-21","end":"2027-01-22","schedule":"週四、週五 09:00–17:00，共 14 小時","mode":"實體＋線上","location":"台北","price":"NT$15,000（早鳥 13,500）","url":"https://college.itri.org.tw/Lesson/LessonData/309B2E7A-ECC2-4833-927C-1B2744D5EE68","approx":false,"note":"費用不含考試費。"},
-   {"provider":"經濟部產業發展署 iPAS","title":"116 年鑑定考試（中級）","start":"","end":"","schedule":"","mode":"實體","location":"台北、台中、高雄","price":"","url":"https://www.ipas.org.tw/ise","approx":false,"note":"116 年考試日程尚未公告，請以官網為準。"}]},
-  {"id":"ipas-ai-planner-basic","group":"業界證照","domain":"AI","name":"iPAS AI 應用規劃師（初級）","issuer":"經濟部產業發展署（iPAS 產業人才能力鑑定）","level":"入門","summary":"國內官方的 AI 應用入門鑑定，著重 AI 基礎與生成式 AI 的導入規劃，適合機關推動 AI 應用的資訊人員和業務窗口；也在公務 AI 人才認定指引的採認清單中。","exam":"「人工智慧基礎概論」「生成式AI應用與規劃」兩科，每科 50 題單選、75 分鐘電腦化測驗；115–116 年優惠價每科 400 元。","officialUrl":"https://ipd.nat.gov.tw/ipas/","courses":[
-   {"provider":"工研院產業學院","title":"AI應用規劃師初級能力培訓班","start":"2027-01-08","end":"","schedule":"共 14.5 小時","mode":"實體","location":"台北","price":"","url":"https://college.itri.org.tw/Lesson/LessonData/85C0CBA2-2B52-45D6-B0BE-36DBEF9211B0","approx":false,"note":"結束日與費用請見課程頁。"},
-   {"provider":"工研院產業學院","title":"AI應用規劃師初級培訓班（新竹班－第四梯次）","start":"2027-01-14","end":"","schedule":"共 18 小時","mode":"實體","location":"新竹","price":"","url":"https://college.itri.org.tw/Lesson/LessonData/3F5DF223-018A-4179-BF5E-1A8922036663","approx":false,"note":"結束日與費用請見課程頁。"},
-   {"provider":"工研院產業學院","title":"iPAS AI應用規劃師（初級）實務應用暨考照輔導班","start":"2027-01-18","end":"2027-01-26","schedule":"1/18、1/19、1/20、1/25、1/26 晚上 18:30–21:30，共 15 小時","mode":"實體","location":"台北","price":"NT$15,000（早鳥 13,500）","url":"https://college.itri.org.tw/Lesson/LessonData/B6A92F6B-4AC7-4178-9274-1C0BCB57B364","approx":false,"note":"報名截止 2027/01/11。"},
-   {"provider":"巨匠電腦","title":"iPAS AI應用規劃師初級班（18 小時）","start":"","end":"","schedule":"18 小時","mode":"實體＋線上","location":"","price":"","url":"https://www.pcschool.com.tw/activity/2026/it-certification/i-pas/index.html","approx":true,"note":"開課日期未公布，請見課程頁。"},
-   {"provider":"聯成電腦","title":"iPAS AI應用規劃師課程","start":"","end":"","schedule":"","mode":"實體＋線上","location":"","price":"","url":"https://www.lccnet.com.tw/lccnet/single-class/ipas-ai-application-planner","approx":true,"note":"開課日期未公布，請見課程頁。"},
-   {"provider":"經濟部產業發展署 iPAS","title":"116 年鑑定考試（初級）","start":"","end":"","schedule":"","mode":"實體","location":"","price":"每科 400 元（優惠價）","url":"https://ipd.nat.gov.tw/ipas/","approx":false,"note":"116 年日程尚未公告；參考 115 年初級考試日為 3/21、5/16、8/15、11/7。"}]},
-  {"id":"ipas-ai-planner-inter","group":"業界證照","domain":"AI","name":"iPAS AI 應用規劃師（中級）","issuer":"經濟部產業發展署（iPAS 產業人才能力鑑定）","level":"中階","summary":"進一步驗證 AI 技術導入、數據分析或機器學習的規劃能力，適合要主導機關 AI 專案或審查委外 AI 系統的資訊人員。","exam":"必考「人工智慧技術應用與規劃」，另從「大數據處理分析與應用」「機器學習技術與應用」擇一；每科 50 題、90 分鐘；優惠價每科 500 元。","officialUrl":"https://ipd.nat.gov.tw/ipas/","courses":[
-   {"provider":"工研院產業學院","title":"AI應用規劃師中級能力培訓班","start":"2027-03-24","end":"","schedule":"共 23 小時","mode":"實體","location":"台北","price":"","url":"https://college.itri.org.tw/Lesson/LessonData/2A21DCA9-F8E6-4D6B-A058-DD4E3DA3D673","approx":false,"note":"結束日與費用請見課程頁。"},
-   {"provider":"經濟部產業發展署 iPAS","title":"116 年鑑定考試（中級）","start":"","end":"","schedule":"","mode":"實體","location":"","price":"每科 500 元（優惠價）","url":"https://ipd.nat.gov.tw/ipas/","approx":false,"note":"116 年日程尚未公告；參考 115 年中級考試日為 5/23、11/14。"}]},
-  {"id":"ms-ai-901","group":"業界證照","domain":"AI","name":"Microsoft Azure AI Fundamentals（AI-901）","issuer":"Microsoft","level":"入門","summary":"微軟雲端 AI 入門認證，涵蓋機器學習、電腦視覺、語言與生成式 AI 的基本概念，適合評估 Azure OpenAI 等服務的機關人員（AI-901 取代已退役的 AI-900）。","exam":"Pearson VUE 線上或考場應考，可選繁體中文。","officialUrl":"https://learn.microsoft.com/certifications/azure-ai-fundamentals","courses":[
-   {"provider":"恆逸教育訓練中心","title":"Azure AI簡介","start":"","end":"","schedule":"","mode":"實體＋線上","location":"台北／新竹／台中／高雄","price":"","url":"https://www.uuu.com.tw/Course/Show/3326/Azure-AI%E7%B0%A1%E4%BB%8B","approx":true,"note":"開課日期未公布，請見課程頁；是否對應 AI-901 請向恆逸確認。"}]},
-  {"id":"ms-ai-103","group":"業界證照","domain":"AI","name":"Microsoft Azure AI Apps and Agents Developer Associate（AI-103）","issuer":"Microsoft","level":"中階","summary":"驗證在 Microsoft Foundry 上開發生成式 AI 應用與 AI Agent 的能力，適合負責機關 AI 系統開發或技術審查的人員（AI-103 取代已退役的 AI-102）。","exam":"100 分鐘監考測驗，可選繁體中文；需具備 Python 開發經驗。","officialUrl":"https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/","courses":[
-   {"provider":"恆逸教育訓練中心","title":"在Azure上開發AI應用程式與AI Agent","start":"","end":"","schedule":"","mode":"實體＋線上","location":"台北／新竹／台中／高雄","price":"","url":"https://www.uuu.com.tw/Course/Show/3387/%E5%9C%A8Azure%E4%B8%8A%E9%96%8B%E7%99%BCAI%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%E8%88%87AI-Agent","approx":true,"note":"開課日期未公布，請見課程頁。"}]},
-  {"id":"ms-sc-200","group":"業界證照","domain":"資安","name":"Microsoft Security Operations Analyst Associate（SC-200）","issuer":"Microsoft","level":"中階","summary":"驗證用 Microsoft Sentinel、Defender 做資安監控、事件應變與威脅獵捕的能力，適合機關 SOC 或負責 M365／Defender 告警處理的人員。","exam":"100 分鐘監考測驗，可選繁體中文；每 12 個月可在 Microsoft Learn 免費線上續證。","officialUrl":"https://learn.microsoft.com/certifications/security-operations-analyst/","courses":[
-   {"provider":"恆逸教育訓練中心","title":"Microsoft安全營運分析師（SC200）","start":"","end":"","schedule":"28 小時","mode":"實體＋線上","location":"台北／新竹／台中／高雄","price":"","url":"https://www.uuu.com.tw/Course/Show/1778/Microsoft%E5%AE%89%E5%85%A8%E7%87%9F%E9%81%8B%E5%88%86%E6%9E%90%E5%B8%AB","approx":true,"note":"開課日期未公布，請見課程頁。"}]},
-  {"id":"ms-sc-500","group":"業界證照","domain":"資安","name":"Microsoft Cloud and AI Security Engineer Associate（SC-500）","issuer":"Microsoft","level":"中階","summary":"驗證雲端與 AI 工作負載的身分、網路、運算與資安態勢管理能力，適合負責機關 Azure／雲端資安設定的人員（SC-500 接替已退役的 AZ-500）。","exam":"120 分鐘監考測驗，可選繁體中文。","officialUrl":"https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/","courses":[]},
-  {"id":"aws-aif","group":"業界證照","domain":"AI","name":"AWS Certified AI Practitioner（AIF-C01）","issuer":"Amazon Web Services","level":"入門","summary":"AWS 的 AI／生成式 AI 基礎認證，適合要評估或採購雲端 AI 服務、需要理解負責任 AI 概念的機關人員。","exam":"65 題、90 分鐘，可選繁體中文。","officialUrl":"https://aws.amazon.com/certification/certified-ai-practitioner","courses":[
-   {"provider":"恆逸教育訓練中心","title":"AWS AI Practitioner認證準備及AWS App Studio實作課程","start":"","end":"","schedule":"7 小時","mode":"實體＋線上","location":"台北／新竹／台中／高雄","price":"","url":"https://www.uuu.com.tw/Course/Show/3222/AWS-AI-Practitioner%E8%AA%8D%E8%AD%89%E6%BA%96%E5%82%99%E5%8F%8AAWS-App-Studio%E5%AF%A6%E4%BD%9C%E8%AA%B2%E7%A8%8B","approx":true,"note":"開課日期未公布，請見課程頁。"}]},
-  {"id":"aws-mla","group":"業界證照","domain":"AI","name":"AWS Certified Machine Learning Engineer – Associate（MLA-C01）","issuer":"Amazon Web Services","level":"中階","summary":"驗證在 AWS 上建置、部署與維運機器學習模型（MLOps）的能力，適合負責機關 AI 模型上線與維運的技術人員。","exam":"65 題、130 分鐘；無繁體中文版本。","officialUrl":"https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/","courses":[
-   {"provider":"恆逸教育訓練中心","title":"Machine Learning Engineering on AWS","start":"","end":"","schedule":"21 小時","mode":"實體＋線上","location":"台北／新竹／台中／高雄","price":"","url":"https://www.uuu.com.tw/Course/Show/3257/Machine-Learning-Engineering-on-AWS","approx":true,"note":"開課日期未公布，請見課程頁。"}]},
-  {"id":"aws-scs","group":"業界證照","domain":"資安","name":"AWS Certified Security – Specialty（SCS-C03）","issuer":"Amazon Web Services","level":"進階","summary":"AWS 雲端資安的專家級認證，涵蓋偵測、事件應變、IAM 與資料保護，適合管理機關上雲系統資安的人員。","exam":"65 題，量尺分數 750 分及格；建議具 3–5 年雲端資安經驗。","officialUrl":"https://docs.aws.amazon.com/aws-certification/latest/examguides/security-specialty-03.html","courses":[
-   {"provider":"恆逸教育訓練中心","title":"Security Engineering on AWS","start":"","end":"","schedule":"21 小時","mode":"實體＋線上","location":"台北／新竹／台中／高雄","price":"","url":"https://www.uuu.com.tw/Course/Show/1471/Security-Engineering-on-AWS","approx":true,"note":"開課日期未公布，請見課程頁。"}]},
-  {"id":"fortinet-fcp","group":"業界證照","domain":"資安","name":"Fortinet FCP Network Security／FCSS","issuer":"Fortinet","level":"中階","summary":"本署使用 FortiGate 防火牆，這是最直接相關的原廠證照，驗證 FortiGate、FortiManager、FortiAnalyzer 的部署與管理能力；進階的 FCSS 著重企業防火牆設計與排錯。","exam":"FCP 需通過 FortiGate 管理考試加一門選考；證照效期 2 年。","officialUrl":"https://www.fortinet.com/tw/training-certification","courses":[
-   {"provider":"恆逸教育訓練中心（Fortinet 授權訓練中心）","title":"FCP-NS認證 - Fortinet網路安全專家全修班","start":"","end":"","schedule":"","mode":"實體＋線上","location":"台北／新竹／台中／高雄","price":"","url":"https://www.uuu.com.tw/Course/Show/2056/FCP-NS%E8%AA%8D%E8%AD%89-Fortinet%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8%E5%B0%88%E5%AE%B6%E5%85%A8%E4%BF%AE%E7%8F%AD","approx":true,"note":"開課日期未公布，請見課程頁。"},
-   {"provider":"恆逸教育訓練中心（Fortinet 授權訓練中心）","title":"FCSS-NS認證 - FortiGate Enterprise Firewall認證課程","start":"","end":"","schedule":"21 小時","mode":"實體＋線上","location":"台北／新竹／台中／高雄","price":"","url":"https://www.uuu.com.tw/Course/Show/1857/FCSS-NS%E8%AA%8D%E8%AD%89-FortiGate-Enterprise-Firewall%E8%AA%8D%E8%AD%89%E8%AA%B2%E7%A8%8B","approx":true,"note":"開課日期未公布，請見課程頁。"},
-   {"provider":"恆逸教育訓練中心（Fortinet 授權訓練中心）","title":"FCP-NS認證 - FortiAnalyzer Administrator認證課程","start":"","end":"","schedule":"7 小時","mode":"實體＋線上","location":"","price":"","url":"https://www.uuu.com.tw/Course/Show/1852/FCP-NS%E8%AA%8D%E8%AD%89-FortiAnalyzer-Administrator%E8%AA%8D%E8%AD%89%E8%AA%B2%E7%A8%8B","approx":true,"note":"開課日期未公布，請見課程頁。"}]}
+  {
+   "id": "security-plus",
+   "group": "國際證照",
+   "domain": "資安",
+   "name": "CompTIA Security+ 資安基礎認證",
+   "issuer": "CompTIA",
+   "level": "入門",
+   "summary": "國際通行的資安入門證照，涵蓋威脅、弱點、架構、維運與治理基礎，適合剛接觸資安業務的機關資訊人員或系統管理者建立共通語言。",
+   "exam": "現行版本 SY0-701，單科電腦測驗（選擇題＋實作題）；無強制報考條件，官方建議具約 2 年資安相關經驗。",
+   "officialUrl": "https://www.comptia.org/certifications/security",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "CompTIA Security+ 國際網路資安認證班",
+     "start": "",
+     "end": "",
+     "schedule": "共 40 小時",
+     "mode": "實體",
+     "location": "台北",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/1607/1",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    },
+    {
+     "provider": "資策會 數位教育研究所",
+     "providerId": "iiiedu",
+     "title": "CompTIA Security+ 國際網路資安認證班",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體",
+     "location": "",
+     "price": "",
+     "url": "https://www.iiiedu.org.tw/course/detail/IAI_0212530",
+     "approx": false,
+     "note": "開課日期請見課程頁。"
+    }
+   ]
+  },
+  {
+   "id": "secai-plus",
+   "group": "國際證照",
+   "domain": "AI",
+   "name": "CompTIA SecAI+ AI 資安認證",
+   "issuer": "CompTIA",
+   "level": "中階",
+   "summary": "CompTIA 新推出的 AI 資安證照，聚焦 AI 系統的威脅、防護與以 AI 輔助資安作業，適合已有資安基礎、負責導入或防護生成式 AI 服務的機關人員。",
+   "exam": "CompTIA 單科電腦測驗；報考條件與題型請見官網（建議先具 Security+ 程度）。",
+   "officialUrl": "https://www.comptia.org/certifications",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "CompTIA SecAI+ 國際AI資安認證班",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體",
+     "location": "台北",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/3329/CompTIA-SecAI-%E5%9C%8B%E9%9A%9BAI%E8%B3%87%E5%AE%89%E8%AA%8D%E8%AD%89%E7%8F%AD",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    }
+   ]
+  },
+  {
+   "id": "ceh",
+   "group": "國際證照",
+   "domain": "資安",
+   "name": "CEH 道德駭客認證",
+   "issuer": "EC-Council",
+   "level": "中階",
+   "summary": "以攻擊者視角學習偵察、弱點利用與防護，新版納入 AI 輔助攻擊手法，適合負責弱點掃描、滲透測試委外驗收或資安事件分析的機關人員。",
+   "exam": "選擇題電腦測驗；完成官方授權訓練即可報考，否則需具 2 年資安工作經驗並申請資格審核。",
+   "officialUrl": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "EC-Council CEH 駭客技術專家認證課程（CEH v13 AI）",
+     "start": "",
+     "end": "",
+     "schedule": "官方教材 20 個模組、221 個實驗",
+     "mode": "實體",
+     "location": "台北",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/3236/CEH13-AI",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    }
+   ]
+  },
+  {
+   "id": "cissp",
+   "group": "國際證照",
+   "domain": "資安",
+   "name": "CISSP 資訊系統安全專家",
+   "issuer": "ISC2",
+   "level": "進階",
+   "summary": "全球最具代表性的資安管理證照，涵蓋 8 大領域從風險管理到安全架構與維運，適合機關資安長、資安主管或規劃整體資安防護的資深人員。",
+   "exam": "電腦適性測驗（CAT）；需 8 大領域中至少 2 個領域合計 5 年全職經驗，未達者可先成為 ISC2 Associate。",
+   "officialUrl": "https://www.isc2.org/certifications/cissp",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "CISSP 假日進修班（加贈 2 天複習課）",
+     "start": "",
+     "end": "",
+     "schedule": "假日班；另含 2 天 16 小時複習",
+     "mode": "實體",
+     "location": "台北、新竹、台中、高雄",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Public/content/BCT/TXTfile/CISSP.pdf",
+     "approx": true,
+     "note": "開課日期未公布（課程簡章未載明梯次），請洽恆逸。",
+     "providerId": "uuu"
+    },
+    {
+     "provider": "恆逸教育訓練中心",
+     "providerId": "uuu",
+     "title": "CISSP 資安系統專家認證課程（40 小時）",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "",
+     "location": "",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/47",
+     "approx": false,
+     "note": "開課日期請見課程頁。"
+    }
+   ]
+  },
+  {
+   "id": "ccsp",
+   "group": "國際證照",
+   "domain": "資安",
+   "name": "CCSP 雲端安全專家",
+   "issuer": "ISC2",
+   "level": "進階",
+   "summary": "聚焦雲端架構、資料保護、雲端應用與法遵的進階證照，適合推動機關上雲、審查雲端服務委外或負責雲端資安的人員。",
+   "exam": "電腦測驗；需 5 年 IT 全職經驗，其中 3 年資安、1 年在 CCSP 六大領域之一（持 CISSP 可抵全部經驗要求）。",
+   "officialUrl": "https://www.isc2.org/certifications/ccsp",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "ISC2 CCSP 雲端資安專家認證課程",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體",
+     "location": "台北",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/1146/CCSP",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    }
+   ]
+  },
+  {
+   "id": "cism",
+   "group": "國際證照",
+   "domain": "資安",
+   "name": "CISM 資訊安全經理人",
+   "issuer": "ISACA",
+   "level": "進階",
+   "summary": "著重資安治理、風險管理、資安計畫與事件管理的管理型證照，適合資安長、資安主管及負責資通安全維護計畫的人員；也是報考 AAISM 的前提之一。",
+   "exam": "選擇題電腦測驗；需 5 年資安工作經驗，其中至少 3 年為資安管理職務。",
+   "officialUrl": "https://www.isaca.org/credentialing/cism",
+   "courses": []
+  },
+  {
+   "id": "cisa",
+   "group": "國際證照",
+   "domain": "資安",
+   "name": "CISA 國際電腦稽核師",
+   "issuer": "ISACA",
+   "level": "進階",
+   "summary": "資訊系統稽核、控制與保證的國際標準證照，適合負責資安稽核、內部稽核或委外廠商查核的機關人員；也是報考 AAIA 的前提。",
+   "exam": "選擇題電腦測驗；需 5 年資訊系統稽核、控制或資安相關經驗（部分學歷或經歷可抵免）。",
+   "officialUrl": "https://www.isaca.org/credentialing/cisa",
+   "courses": []
+  },
+  {
+   "id": "aaism",
+   "group": "國際證照",
+   "domain": "AI",
+   "name": "AAISM AI 資安管理進階認證",
+   "issuer": "ISACA",
+   "level": "進階",
+   "summary": "ISACA 於 2025 年推出的 AI 資安管理證照，涵蓋 AI 治理、AI 風險管理與 AI 技術與控制，適合已具資安管理證照、要負責機關 AI 導入資安把關的主管。",
+   "exam": "須持有有效 CISM 或 CISSP 方可報考；每年需 10 小時 AI 相關 CPE。",
+   "officialUrl": "https://www.isaca.org/credentialing/aaism",
+   "courses": []
+  },
+  {
+   "id": "aaia",
+   "group": "國際證照",
+   "domain": "AI",
+   "name": "AAIA AI 稽核進階認證",
+   "issuer": "ISACA",
+   "level": "進階",
+   "summary": "ISACA 首張 AI 稽核證照，涵蓋 AI 治理與風險、AI 營運及 AI 稽核工具與技術，適合要查核機關或委外廠商 AI 系統的稽核人員。",
+   "exam": "須持有有效 CISA，或 CIA、CPA、ACCA 等指定資格（並以 IT 稽核／顧問為主要職務）。",
+   "officialUrl": "https://www.isaca.org/credentialing/aaia",
+   "courses": []
+  },
+  {
+   "id": "iso27001",
+   "group": "國際證照",
+   "domain": "資安",
+   "name": "ISO/IEC 27001 資訊安全管理系統主導稽核員",
+   "issuer": "CQI & IRCA（由 BSI、SGS 等驗證機構開課）",
+   "level": "中階",
+   "summary": "依資通安全管理法，機關須導入並稽核 ISMS；本課程培養依 ISO/IEC 27001:2022 規劃與執行內外部稽核的能力，適合資安稽核小組成員與 ISMS 推動窗口。",
+   "exam": "5 天（40 小時）課程，最後一天筆試，通過可申請 CQI & IRCA 登錄；建議先具 ISO 27001 基礎。",
+   "officialUrl": "https://www.iso.org/standard/27001",
+   "courses": [
+    {
+     "provider": "雲享科技 e-cloud ISO 國際認證訓練中心",
+     "providerId": "ecloud",
+     "title": "ISO 27001:2022 主導稽核員培訓課程（非IRCA）",
+     "start": "2026-12-10",
+     "end": "2026-12-16",
+     "schedule": "12/10、11、14、15、16，共 5 天 40 小時",
+     "mode": "",
+     "location": "",
+     "price": "NT$48,000",
+     "url": "https://www.e-cloud.com.tw/course_info.php?type_id=101",
+     "approx": false,
+     "note": "課程列表顯示尚有名額；上課地點請見課程頁。"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程（PR373）",
+     "start": "2027-01-11",
+     "end": "2027-01-15",
+     "schedule": "5 天，共 40 小時",
+     "mode": "實體",
+     "location": "未註明",
+     "price": "NT$56,000（政府機關 9 折）",
+     "url": "https://www.bsigroup.com/zh-TW/training-courses/iso-27001-irca-lead-auditor/",
+     "approx": false,
+     "note": "場次表見 BSI 課程簡章 PDF。",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "雲享科技 e-cloud ISO 國際認證訓練中心",
+     "providerId": "ecloud",
+     "title": "ISO 27001:2022 主導稽核員訓練課程",
+     "start": "2027-01-19",
+     "end": "2027-01-28",
+     "schedule": "1/19、20、26、27、28，共 5 天 40 小時",
+     "mode": "",
+     "location": "",
+     "price": "NT$48,000～54,000（12/19 前早鳥價）",
+     "url": "https://www.e-cloud.com.tw/course_info.php?type_id=101",
+     "approx": false,
+     "note": "列表與詳細頁價格不一致（非IRCA／IRCA），請向機構確認。"
+    },
+    {
+     "provider": "SGS 台灣檢驗科技 管理學院",
+     "title": "ISO/IEC 27001:2022 ISMS 稽核員／主導稽核員訓練課程",
+     "start": "2027-01-25",
+     "end": "",
+     "schedule": "共 40 小時",
+     "mode": "實體",
+     "location": "未註明",
+     "price": "NT$53,000（含稅）",
+     "url": "https://academy.sgs.com/zh-tw/product/iso-iec-270012022-%e8%b3%87%e8%a8%8a%e5%ae%89%e5%85%a8%e3%80%81%e7%b6%b2%e5%ae%87%e5%ae%89%e5%85%a8%e5%8f%8a%e9%9a%b1%e7%a7%81%e4%bf%9d%e8%ad%b7-%e8%b3%87%e8%a8%8a%e5%ae%89%e5%85%a8%e7%ae%a1-2/",
+     "approx": false,
+     "note": "報名前請向 SGS 確認授課語言與地點。",
+     "providerId": "sgs"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程",
+     "start": "2027-02-15",
+     "end": "2027-02-19",
+     "schedule": "5 天，共 40 小時",
+     "mode": "實體",
+     "location": "未註明",
+     "price": "NT$56,000（政府機關 9 折）",
+     "url": "https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf",
+     "approx": false,
+     "note": "",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程",
+     "start": "2027-03-08",
+     "end": "2027-03-12",
+     "schedule": "5 天，共 40 小時",
+     "mode": "實體",
+     "location": "未註明",
+     "price": "NT$56,000（政府機關 9 折）",
+     "url": "https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf",
+     "approx": false,
+     "note": "",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "雲享科技 e-cloud ISO 國際認證訓練中心",
+     "providerId": "ecloud",
+     "title": "ISO 27001:2022 主導稽核員訓練課程（IRCA）",
+     "start": "2027-03-11",
+     "end": "2027-03-18",
+     "schedule": "3/11、12、16、17、18，共 5 天 40 小時",
+     "mode": "",
+     "location": "",
+     "price": "NT$54,000（2/11 前早鳥 NT$46,000）",
+     "url": "https://www.e-cloud.com.tw/course_info.php?type_id=101",
+     "approx": false,
+     "note": "招生中。"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程（高雄場）",
+     "start": "2027-03-15",
+     "end": "2027-03-19",
+     "schedule": "5 天，共 40 小時",
+     "mode": "實體",
+     "location": "高雄",
+     "price": "NT$56,000（政府機關 9 折）",
+     "url": "https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf",
+     "approx": false,
+     "note": "",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程",
+     "start": "2027-04-12",
+     "end": "2027-04-16",
+     "schedule": "5 天，共 40 小時",
+     "mode": "實體",
+     "location": "未註明",
+     "price": "NT$56,000（政府機關 9 折）",
+     "url": "https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf",
+     "approx": false,
+     "note": "",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程",
+     "start": "2027-05-03",
+     "end": "2027-05-07",
+     "schedule": "5 天，共 40 小時",
+     "mode": "實體",
+     "location": "未註明",
+     "price": "NT$56,000（政府機關 9 折）",
+     "url": "https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf",
+     "approx": false,
+     "note": "",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程",
+     "start": "2027-06-14",
+     "end": "2027-06-18",
+     "schedule": "5 天，共 40 小時",
+     "mode": "實體",
+     "location": "未註明",
+     "price": "NT$56,000（政府機關 9 折）",
+     "url": "https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf",
+     "approx": false,
+     "note": "",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27001:2022 主導稽核員 CQI & IRCA 登錄課程（台中場）",
+     "start": "2027-06-21",
+     "end": "2027-06-25",
+     "schedule": "5 天，共 40 小時",
+     "mode": "實體",
+     "location": "台中",
+     "price": "NT$56,000（政府機關 9 折）",
+     "url": "https://www.bsigroup.com/siteassets/pdf/zh-tw/products-and-services/iso-27001-lead-auditor.pdf",
+     "approx": false,
+     "note": "",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "恆逸教育訓練中心",
+     "providerId": "uuu",
+     "title": "ISO 27001:2022 資訊安全管理系統主導稽核員訓練課程（40 小時）",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "",
+     "location": "",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/1600",
+     "approx": false,
+     "note": "開課日期請見課程頁。"
+    }
+   ]
+  },
+  {
+   "id": "iso42001",
+   "group": "國際證照",
+   "domain": "AI",
+   "name": "ISO/IEC 42001 人工智慧管理系統主導稽核員",
+   "issuer": "ISO/IEC 標準（由 BSI、SGS、DNV 等驗證機構開課）",
+   "level": "中階",
+   "summary": "ISO/IEC 42001 是第一個 AI 管理系統國際標準，可協助機關建立負責任 AI 的治理與風險控管；適合規劃 AI 導入政策、或要稽核 AI 應用與供應商的人員。",
+   "exam": "主導稽核員課程約 5 天並含結業考試；轉換課程需已持有其他管理系統主導稽核員資格。",
+   "officialUrl": "https://www.iso.org/standard/42001",
+   "courses": [
+    {
+     "provider": "SGS 台灣檢驗科技 管理學院",
+     "title": "ISO/IEC 42001:2023 人工智慧管理系統－主導稽核員轉換訓練課程",
+     "start": "2026-12-22",
+     "end": "",
+     "schedule": "",
+     "mode": "實體",
+     "location": "未註明",
+     "price": "NT$34,200（網路優惠價）",
+     "url": "https://academy.sgs.com/zh-tw/product/iso-iec-420012023-%e4%ba%ba%e5%b7%a5%e6%99%ba%e6%85%a7%e7%ae%a1%e7%90%86%e7%b3%bb%e7%b5%b1-%e4%b8%bb%e5%b0%8e%e7%a8%bd%e6%a0%b8%e5%93%a1%e8%bd%89%e6%8f%9b%e8%a8%93%e7%b7%b4%e8%aa%b2%e7%a8%8b/",
+     "approx": false,
+     "note": "限已持有其他 ISO 管理系統主導稽核員資格者。",
+     "providerId": "sgs"
+    },
+    {
+     "provider": "雲享科技 e-cloud ISO 國際認證訓練中心",
+     "providerId": "ecloud",
+     "title": "ISO/IEC 42001:2023 人工智慧概念課程",
+     "start": "2027-03-25",
+     "end": "2027-03-26",
+     "schedule": "共 2 天",
+     "mode": "",
+     "location": "",
+     "price": "NT$16,500（2/25 前早鳥 NT$15,000）",
+     "url": "https://www.e-cloud.com.tw/course_info.php?type_id=501",
+     "approx": false,
+     "note": "概念課程，非主導稽核員課程。"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 42001:2023 人工智慧管理系統（AIMS）主導稽核員訓練課程",
+     "start": "",
+     "end": "",
+     "schedule": "5 天",
+     "mode": "實體",
+     "location": "台北",
+     "price": "NT$56,000",
+     "url": "https://www.bsigroup.com/zh-TW/training-courses/iso-42001-lead-auditor-training-course/",
+     "approx": false,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "DNV 台灣",
+     "title": "ISO/IEC 42001 人工智慧管理系統 AIMS 內部稽核員課程（3天）",
+     "start": "",
+     "end": "",
+     "schedule": "3 天",
+     "mode": "實體",
+     "location": "未註明",
+     "price": "NT$30,000（含教材、餐點、證書、稅）",
+     "url": "https://www.dnv.com/tw/training/isoiec-42001---artificial-intelligence-management-system-aims-internal-auditor---training/",
+     "approx": false,
+     "note": "開課日期未公布，請見課程頁。此為內部稽核員課程。",
+     "providerId": "dnv"
+    },
+    {
+     "provider": "雲享科技 e-cloud ISO 國際認證訓練中心",
+     "providerId": "ecloud",
+     "title": "ISO/IEC 42001:2023 主導稽核員課程（3 天 24 小時，SGS 授權教材）",
+     "start": "",
+     "end": "",
+     "schedule": "3 天 24 小時",
+     "mode": "",
+     "location": "",
+     "price": "NT$30,000（早鳥 NT$26,500）",
+     "url": "https://www.e-cloud.com.tw/course_info.php?type_id=501",
+     "approx": false,
+     "note": "開課日期請見課程頁；須先具 ISO 27001:2022 LA 證書。"
+    }
+   ]
+  },
+  {
+   "id": "iso27701",
+   "group": "國際證照",
+   "domain": "個資",
+   "name": "ISO/IEC 27701 隱私資訊管理系統主導稽核員",
+   "issuer": "ISO/IEC 標準（由 BSI 等驗證機構開課）",
+   "level": "中階",
+   "summary": "在 ISO 27001 之上延伸個資保護管理（PIMS），2025 年改版為可獨立驗證的標準；適合兼辦個資保護、要稽核個資處理流程的機關人員。",
+   "exam": "主導稽核員課程 5 天含結業考試；已持 2019 版主導稽核員者可上 2 天轉版課程。",
+   "officialUrl": "https://www.iso.org/standard/27701",
+   "courses": [
+    {
+     "provider": "雲享科技 e-cloud ISO 國際認證訓練中心",
+     "providerId": "ecloud",
+     "title": "ISO 27701:2025 主導稽核員轉換課程（非IRCA）",
+     "start": "2026-12-21",
+     "end": "2026-12-22",
+     "schedule": "共 2 天",
+     "mode": "",
+     "location": "",
+     "price": "NT$20,500",
+     "url": "https://www.e-cloud.com.tw/course_info.php?type_id=206",
+     "approx": false,
+     "note": "轉換課程，供已具資格者。"
+    },
+    {
+     "provider": "雲享科技 e-cloud ISO 國際認證訓練中心",
+     "providerId": "ecloud",
+     "title": "ISO 27701:2025 主導稽核員轉換課程（非IRCA）",
+     "start": "2027-06-03",
+     "end": "2027-06-04",
+     "schedule": "共 2 天",
+     "mode": "",
+     "location": "",
+     "price": "NT$20,500（5/3 前早鳥 NT$18,500）",
+     "url": "https://www.e-cloud.com.tw/course_info.php?type_id=206",
+     "approx": false,
+     "note": "轉換課程，供已具資格者。"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27701:2025 隱私資訊管理主導稽核員訓練課程",
+     "start": "",
+     "end": "",
+     "schedule": "5 天",
+     "mode": "實體",
+     "location": "台北",
+     "price": "NT$56,000",
+     "url": "https://www.bsigroup.com/zh-TW/training-courses/iso-27701-la/",
+     "approx": false,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "bsi"
+    },
+    {
+     "provider": "BSI 英國標準協會台灣分公司",
+     "title": "ISO/IEC 27701:2025 主導稽核員轉版訓練課程",
+     "start": "",
+     "end": "",
+     "schedule": "2 天",
+     "mode": "實體",
+     "location": "台北",
+     "price": "NT$24,000（含稅）",
+     "url": "https://www.bsigroup.com/zh-TW/training-courses/iso-277012025-transition-lead-auditor/",
+     "approx": false,
+     "note": "2027 年場次尚未公布，請見課程頁。",
+     "providerId": "bsi"
+    }
+   ]
+  },
+  {
+   "id": "aigp",
+   "group": "國際證照",
+   "domain": "AI",
+   "name": "AIGP 人工智慧治理專業人員",
+   "issuer": "IAPP",
+   "level": "中階",
+   "summary": "IAPP 的 AI 治理證照，涵蓋 AI 法規（如歐盟 AI 法）、AI 生命週期風險管理與負責任 AI 實務，適合負責機關 AI 政策、個資與法遵的人員。",
+   "exam": "電腦測驗（考場或線上監考）；無工作經驗門檻。",
+   "officialUrl": "https://iapp.org/certify/aigp",
+   "courses": [
+    {
+     "provider": "IAPP（原廠線上培訓）",
+     "title": "AIGP 官方培訓（線上自學／線上直播）",
+     "start": "",
+     "end": "",
+     "schedule": "線上自學或線上直播",
+     "mode": "線上",
+     "location": "線上",
+     "price": "",
+     "url": "https://iapp.org/train/aigp-training",
+     "approx": false,
+     "note": "英文授課；未找到台灣在地中文開班。",
+     "providerId": "iapp"
+    }
+   ]
+  },
+  {
+   "id": "acs-core",
+   "group": "數位部(資安署)證照",
+   "domain": "資安",
+   "name": "資安職能訓練證書－資通安全概論（核心科目）",
+   "issuer": "數位發展部資通安全署（委辦國家資通安全研究院）",
+   "level": "入門",
+   "summary": "公務機關資安專職人員必備的核心職能證書；依資通安全責任等級分級辦法，資安人員須取得資安職能訓練證書並維持有效。",
+   "exam": "參加 18 小時（3 天）訓練、出席率達 4/5 後，於資安人才培訓服務網參加首測；未通過可複測（每次 NT$300）。115 年 4 月起本科新增「免訓評量」。證書到期前 6 個月內可參加換證評量。",
+   "officialUrl": "https://moda.gov.tw/ACS/operations/training/654",
+   "courses": [
+    {
+     "provider": "國家資通安全研究院（資安人才培訓服務網）",
+     "title": "資通安全概論訓練班與首測、複測",
+     "start": "",
+     "end": "",
+     "schedule": "3 天，共 18 小時",
+     "mode": "實體",
+     "location": "",
+     "price": "訓練免費；複測每次 NT$300",
+     "url": "https://ctts.nics.nat.gov.tw/",
+     "approx": false,
+     "note": "116 年梯次尚未在可讀取的官方頁面公布，請至資安人才培訓服務網查詢。",
+     "providerId": "nics"
+    },
+    {
+     "provider": "數位發展部 政府數位人才訓用平臺",
+     "providerId": "moda-training",
+     "title": "資安職能訓練（資通安全署，核心／專業科目）",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體",
+     "location": "",
+     "price": "",
+     "url": "https://moda.gov.tw/ACS/operations/training/654",
+     "approx": false,
+     "note": "課表由資安人才培訓服務網公告，116 年課表尚未查到。"
+    }
+   ]
+  },
+  {
+   "id": "acs-pro",
+   "group": "數位部(資安署)證照",
+   "domain": "資安",
+   "name": "資安職能訓練證書－專業科目（策略／管理／技術面）",
+   "issuer": "數位發展部資通安全署（委辦國家資通安全研究院）",
+   "level": "中階",
+   "summary": "取得核心科目後，依業務職掌（資安策略、管理維運、技術防護）選修專業科目，用來證明機關資安人員的專業職能；完整科目以資安署「資安職能訓練證書清單」為準。",
+   "exam": "每科需完成 18 小時訓練且出席率達 4/5，才能參加首測，通過後取得該科證書；到期前 6 個月內可換證。",
+   "officialUrl": "https://moda.gov.tw/ACS/laws/certificates2/1365",
+   "courses": [
+    {
+     "provider": "國家資通安全研究院（資安人才培訓服務網）",
+     "title": "專業科目訓練班與評量",
+     "start": "",
+     "end": "",
+     "schedule": "每科 3 天，共 18 小時",
+     "mode": "實體",
+     "location": "",
+     "price": "",
+     "url": "https://ctts.nics.nat.gov.tw/",
+     "approx": false,
+     "note": "116 年梯次尚未在可讀取的官方頁面公布，請至資安人才培訓服務網查詢。",
+     "providerId": "nics"
+    }
+   ]
+  },
+  {
+   "id": "moda-ai-civil",
+   "group": "數位部(資安署)證照",
+   "domain": "AI",
+   "name": "AI 公務人才認定指引／公務 AI 共通核心能力認證",
+   "issuer": "數位發展部、行政院人事行政總處",
+   "level": "入門",
+   "summary": "數位部與人事總處於 115 年 6 月發布 Beta 版指引，將公務 AI 人才分為政策、應用、開發三類，首波採認 25 張證照（含 iPAS、AWS、Microsoft、Google 等），取得後可登錄於人事系統專長欄；其中「公務 AI 共通核心能力認證」由資策會辦理，適合作為 AI 素養入門證明。",
+   "exam": "公務 AI 共通核心能力認證：電腦測驗，單選 50 題、60 分鐘、70 分及格，報名費 NT$1,500，效期 2 年。",
+   "officialUrl": "https://moda.gov.tw/digital-affairs/digital-service/operations/234",
+   "courses": [
+    {
+     "provider": "資策會 數位教育研究所",
+     "title": "公務 AI 共通核心能力認證考試",
+     "start": "",
+     "end": "",
+     "schedule": "電腦測驗 60 分鐘",
+     "mode": "實體",
+     "location": "",
+     "price": "NT$1,500",
+     "url": "https://www.iiiedu.org.tw/certifications/exam/13",
+     "approx": false,
+     "note": "考試場次頁無法讀取，請點連結查詢。",
+     "providerId": "iiiedu"
+    }
+   ]
+  },
+  {
+   "id": "acs-cert-list",
+   "group": "數位部(資安署)證照",
+   "domain": "資安",
+   "name": "資通安全專業證照清單（資安專職人員認可證照）",
+   "issuer": "數位發展部資通安全署",
+   "level": "參考",
+   "summary": "資安署公告可用來符合資安專職人員「資通安全專業證照」要求的證照清單（115 年 5 月 22 日修正，管理類 22 張、技術類 84 張），包括 CISSP、CISA、CISM、ISO 27001 主導稽核員、CEH、Security+、iPAS 資訊安全工程師中級等。規劃考照前可先確認是否在清單內。",
+   "exam": "參考清單，不是考試；新證照可依認可審查流程按季申請列入。",
+   "officialUrl": "https://moda.gov.tw/ACS/laws/certificates/676",
+   "courses": []
+  },
+  {
+   "id": "ipas-ise-basic",
+   "group": "業界證照",
+   "domain": "資安",
+   "name": "iPAS 資訊安全工程師（初級）",
+   "issuer": "經濟部產業發展署（iPAS 產業人才能力鑑定）",
+   "level": "入門",
+   "summary": "國內官方的資安基礎能力鑑定，涵蓋資安管理與技術概論，適合機關資訊人員、承辦或委外窗口建立共同的資安基礎。",
+   "exam": "考「資訊安全管理概論」「資訊安全技術概論」兩科，各 75 分鐘；考區台北、台中、高雄。",
+   "officialUrl": "https://www.ipas.org.tw/ise",
+   "courses": [
+    {
+     "provider": "工研院產業學院",
+     "title": "資訊安全工程師初級培訓班",
+     "start": "2027-03-16",
+     "end": "2027-03-17",
+     "schedule": "週二、週三 09:30–16:30，實體 12 小時另加雲端自學 2 小時",
+     "mode": "實體＋線上",
+     "location": "台北",
+     "price": "NT$14,000（早鳥 12,600）",
+     "url": "https://college.itri.org.tw/Lesson/LessonData/E9BD0A6C-A748-47D8-8ACE-4465861E3C2E",
+     "approx": false,
+     "note": "報名截止 2027/03/11，費用不含考試費。",
+     "providerId": "itri"
+    },
+    {
+     "provider": "工研院產業學院",
+     "title": "初級資訊安全工程師數位課程",
+     "start": "",
+     "end": "",
+     "schedule": "雲端自學 12 小時，隨時可上課",
+     "mode": "線上",
+     "location": "雲端教室",
+     "price": "",
+     "url": "https://college.itri.org.tw/Lesson/LessonData/9AECCE8E-0AB1-4927-B0AC-D482A81D0609",
+     "approx": false,
+     "note": "隨時可上課，無固定開課日。",
+     "providerId": "itri"
+    },
+    {
+     "provider": "巨匠電腦",
+     "title": "iPAS 資訊安全工程師初級班（18 小時）",
+     "start": "",
+     "end": "",
+     "schedule": "18 小時",
+     "mode": "實體＋線上",
+     "location": "",
+     "price": "",
+     "url": "https://www.pcschool.com.tw/activity/2026/it-certification/i-pas/index.html",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "pcschool"
+    },
+    {
+     "provider": "聯成電腦",
+     "title": "iPAS 資安工程師初級課程",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體＋線上",
+     "location": "",
+     "price": "",
+     "url": "https://www.lccnet.com.tw/lccnet/single-class/ipas-ai-security-engineer",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "lccnet"
+    },
+    {
+     "provider": "經濟部產業發展署 iPAS",
+     "title": "116 年鑑定考試（初級）",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體",
+     "location": "台北、台中、高雄",
+     "price": "",
+     "url": "https://www.ipas.org.tw/ise",
+     "approx": false,
+     "note": "116 年考試日程尚未公告，請以官網為準。",
+     "providerId": "ipas"
+    }
+   ]
+  },
+  {
+   "id": "ipas-ise-inter",
+   "group": "業界證照",
+   "domain": "資安",
+   "name": "iPAS 資訊安全工程師（中級）",
+   "issuer": "經濟部產業發展署（iPAS 產業人才能力鑑定）",
+   "level": "中階",
+   "summary": "列入資安署資通安全專業證照清單（管理類），可符合機關資安專職人員的證照要求，適合已具實務經驗的資安承辦人。",
+   "exam": "筆試兩科，各 90 分鐘；考區台北、台中、高雄。",
+   "officialUrl": "https://www.ipas.org.tw/ise",
+   "courses": [
+    {
+     "provider": "工研院產業學院",
+     "title": "資訊安全工程師中級培訓班",
+     "start": "2027-01-21",
+     "end": "2027-01-22",
+     "schedule": "週四、週五 09:00–17:00，共 14 小時",
+     "mode": "實體＋線上",
+     "location": "台北",
+     "price": "NT$15,000（早鳥 13,500）",
+     "url": "https://college.itri.org.tw/Lesson/LessonData/309B2E7A-ECC2-4833-927C-1B2744D5EE68",
+     "approx": false,
+     "note": "費用不含考試費。",
+     "providerId": "itri"
+    },
+    {
+     "provider": "經濟部產業發展署 iPAS",
+     "title": "116 年鑑定考試（中級）",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體",
+     "location": "台北、台中、高雄",
+     "price": "",
+     "url": "https://www.ipas.org.tw/ise",
+     "approx": false,
+     "note": "116 年考試日程尚未公告，請以官網為準。",
+     "providerId": "ipas"
+    }
+   ]
+  },
+  {
+   "id": "ipas-ai-planner-basic",
+   "group": "業界證照",
+   "domain": "AI",
+   "name": "iPAS AI 應用規劃師（初級）",
+   "issuer": "經濟部產業發展署（iPAS 產業人才能力鑑定）",
+   "level": "入門",
+   "summary": "國內官方的 AI 應用入門鑑定，著重 AI 基礎與生成式 AI 的導入規劃，適合機關推動 AI 應用的資訊人員和業務窗口；也在公務 AI 人才認定指引的採認清單中。",
+   "exam": "「人工智慧基礎概論」「生成式AI應用與規劃」兩科，每科 50 題單選、75 分鐘電腦化測驗；115–116 年優惠價每科 400 元。",
+   "officialUrl": "https://ipd.nat.gov.tw/ipas/",
+   "courses": [
+    {
+     "provider": "工研院產業學院",
+     "title": "AI應用規劃師初級能力培訓班",
+     "start": "2027-01-08",
+     "end": "",
+     "schedule": "共 14.5 小時",
+     "mode": "實體",
+     "location": "台北",
+     "price": "",
+     "url": "https://college.itri.org.tw/Lesson/LessonData/85C0CBA2-2B52-45D6-B0BE-36DBEF9211B0",
+     "approx": false,
+     "note": "結束日與費用請見課程頁。",
+     "providerId": "itri"
+    },
+    {
+     "provider": "工研院產業學院",
+     "title": "AI應用規劃師初級培訓班（新竹班－第四梯次）",
+     "start": "2027-01-14",
+     "end": "",
+     "schedule": "共 18 小時",
+     "mode": "實體",
+     "location": "新竹",
+     "price": "",
+     "url": "https://college.itri.org.tw/Lesson/LessonData/3F5DF223-018A-4179-BF5E-1A8922036663",
+     "approx": false,
+     "note": "結束日與費用請見課程頁。",
+     "providerId": "itri"
+    },
+    {
+     "provider": "工研院產業學院",
+     "title": "iPAS AI應用規劃師（初級）實務應用暨考照輔導班",
+     "start": "2027-01-18",
+     "end": "2027-01-26",
+     "schedule": "1/18、1/19、1/20、1/25、1/26 晚上 18:30–21:30，共 15 小時",
+     "mode": "實體",
+     "location": "台北",
+     "price": "NT$15,000（早鳥 13,500）",
+     "url": "https://college.itri.org.tw/Lesson/LessonData/B6A92F6B-4AC7-4178-9274-1C0BCB57B364",
+     "approx": false,
+     "note": "報名截止 2027/01/11。",
+     "providerId": "itri"
+    },
+    {
+     "provider": "巨匠電腦",
+     "title": "iPAS AI應用規劃師初級班（18 小時）",
+     "start": "",
+     "end": "",
+     "schedule": "18 小時",
+     "mode": "實體＋線上",
+     "location": "",
+     "price": "",
+     "url": "https://www.pcschool.com.tw/activity/2026/it-certification/i-pas/index.html",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "pcschool"
+    },
+    {
+     "provider": "聯成電腦",
+     "title": "iPAS AI應用規劃師課程",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體＋線上",
+     "location": "",
+     "price": "",
+     "url": "https://www.lccnet.com.tw/lccnet/single-class/ipas-ai-application-planner",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "lccnet"
+    },
+    {
+     "provider": "經濟部產業發展署 iPAS",
+     "title": "116 年鑑定考試（初級）",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體",
+     "location": "",
+     "price": "每科 400 元（優惠價）",
+     "url": "https://ipd.nat.gov.tw/ipas/",
+     "approx": false,
+     "note": "116 年日程尚未公告；參考 115 年初級考試日為 3/21、5/16、8/15、11/7。",
+     "providerId": "ipas"
+    }
+   ]
+  },
+  {
+   "id": "ipas-ai-planner-inter",
+   "group": "業界證照",
+   "domain": "AI",
+   "name": "iPAS AI 應用規劃師（中級）",
+   "issuer": "經濟部產業發展署（iPAS 產業人才能力鑑定）",
+   "level": "中階",
+   "summary": "進一步驗證 AI 技術導入、數據分析或機器學習的規劃能力，適合要主導機關 AI 專案或審查委外 AI 系統的資訊人員。",
+   "exam": "必考「人工智慧技術應用與規劃」，另從「大數據處理分析與應用」「機器學習技術與應用」擇一；每科 50 題、90 分鐘；優惠價每科 500 元。",
+   "officialUrl": "https://ipd.nat.gov.tw/ipas/",
+   "courses": [
+    {
+     "provider": "工研院產業學院",
+     "title": "AI應用規劃師中級能力培訓班",
+     "start": "2027-03-24",
+     "end": "",
+     "schedule": "共 23 小時",
+     "mode": "實體",
+     "location": "台北",
+     "price": "",
+     "url": "https://college.itri.org.tw/Lesson/LessonData/2A21DCA9-F8E6-4D6B-A058-DD4E3DA3D673",
+     "approx": false,
+     "note": "結束日與費用請見課程頁。",
+     "providerId": "itri"
+    },
+    {
+     "provider": "經濟部產業發展署 iPAS",
+     "title": "116 年鑑定考試（中級）",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體",
+     "location": "",
+     "price": "每科 500 元（優惠價）",
+     "url": "https://ipd.nat.gov.tw/ipas/",
+     "approx": false,
+     "note": "116 年日程尚未公告；參考 115 年中級考試日為 5/23、11/14。",
+     "providerId": "ipas"
+    }
+   ]
+  },
+  {
+   "id": "ms-ai-901",
+   "group": "業界證照",
+   "domain": "AI",
+   "name": "Microsoft Azure AI Fundamentals（AI-901）",
+   "issuer": "Microsoft",
+   "level": "入門",
+   "summary": "微軟雲端 AI 入門認證，涵蓋機器學習、電腦視覺、語言與生成式 AI 的基本概念，適合評估 Azure OpenAI 等服務的機關人員（AI-901 取代已退役的 AI-900）。",
+   "exam": "Pearson VUE 線上或考場應考，可選繁體中文。",
+   "officialUrl": "https://learn.microsoft.com/certifications/azure-ai-fundamentals",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "Azure AI簡介",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體＋線上",
+     "location": "台北／新竹／台中／高雄",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/3326/Azure-AI%E7%B0%A1%E4%BB%8B",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁；是否對應 AI-901 請向恆逸確認。",
+     "providerId": "uuu"
+    }
+   ]
+  },
+  {
+   "id": "ms-ai-103",
+   "group": "業界證照",
+   "domain": "AI",
+   "name": "Microsoft Azure AI Apps and Agents Developer Associate（AI-103）",
+   "issuer": "Microsoft",
+   "level": "中階",
+   "summary": "驗證在 Microsoft Foundry 上開發生成式 AI 應用與 AI Agent 的能力，適合負責機關 AI 系統開發或技術審查的人員（AI-103 取代已退役的 AI-102）。",
+   "exam": "100 分鐘監考測驗，可選繁體中文；需具備 Python 開發經驗。",
+   "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "在Azure上開發AI應用程式與AI Agent",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體＋線上",
+     "location": "台北／新竹／台中／高雄",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/3387/%E5%9C%A8Azure%E4%B8%8A%E9%96%8B%E7%99%BCAI%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%E8%88%87AI-Agent",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    }
+   ]
+  },
+  {
+   "id": "ms-sc-200",
+   "group": "業界證照",
+   "domain": "資安",
+   "name": "Microsoft Security Operations Analyst Associate（SC-200）",
+   "issuer": "Microsoft",
+   "level": "中階",
+   "summary": "驗證用 Microsoft Sentinel、Defender 做資安監控、事件應變與威脅獵捕的能力，適合機關 SOC 或負責 M365／Defender 告警處理的人員。",
+   "exam": "100 分鐘監考測驗，可選繁體中文；每 12 個月可在 Microsoft Learn 免費線上續證。",
+   "officialUrl": "https://learn.microsoft.com/certifications/security-operations-analyst/",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "Microsoft安全營運分析師（SC200）",
+     "start": "",
+     "end": "",
+     "schedule": "28 小時",
+     "mode": "實體＋線上",
+     "location": "台北／新竹／台中／高雄",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/1778/Microsoft%E5%AE%89%E5%85%A8%E7%87%9F%E9%81%8B%E5%88%86%E6%9E%90%E5%B8%AB",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    }
+   ]
+  },
+  {
+   "id": "ms-sc-500",
+   "group": "業界證照",
+   "domain": "資安",
+   "name": "Microsoft Cloud and AI Security Engineer Associate（SC-500）",
+   "issuer": "Microsoft",
+   "level": "中階",
+   "summary": "驗證雲端與 AI 工作負載的身分、網路、運算與資安態勢管理能力，適合負責機關 Azure／雲端資安設定的人員（SC-500 接替已退役的 AZ-500）。",
+   "exam": "120 分鐘監考測驗，可選繁體中文。",
+   "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
+   "courses": []
+  },
+  {
+   "id": "aws-aif",
+   "group": "業界證照",
+   "domain": "AI",
+   "name": "AWS Certified AI Practitioner（AIF-C01）",
+   "issuer": "Amazon Web Services",
+   "level": "入門",
+   "summary": "AWS 的 AI／生成式 AI 基礎認證，適合要評估或採購雲端 AI 服務、需要理解負責任 AI 概念的機關人員。",
+   "exam": "65 題、90 分鐘，可選繁體中文。",
+   "officialUrl": "https://aws.amazon.com/certification/certified-ai-practitioner",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "AWS AI Practitioner認證準備及AWS App Studio實作課程",
+     "start": "",
+     "end": "",
+     "schedule": "7 小時",
+     "mode": "實體＋線上",
+     "location": "台北／新竹／台中／高雄",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/3222/AWS-AI-Practitioner%E8%AA%8D%E8%AD%89%E6%BA%96%E5%82%99%E5%8F%8AAWS-App-Studio%E5%AF%A6%E4%BD%9C%E8%AA%B2%E7%A8%8B",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    }
+   ]
+  },
+  {
+   "id": "aws-mla",
+   "group": "業界證照",
+   "domain": "AI",
+   "name": "AWS Certified Machine Learning Engineer – Associate（MLA-C01）",
+   "issuer": "Amazon Web Services",
+   "level": "中階",
+   "summary": "驗證在 AWS 上建置、部署與維運機器學習模型（MLOps）的能力，適合負責機關 AI 模型上線與維運的技術人員。",
+   "exam": "65 題、130 分鐘；無繁體中文版本。",
+   "officialUrl": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "Machine Learning Engineering on AWS",
+     "start": "",
+     "end": "",
+     "schedule": "21 小時",
+     "mode": "實體＋線上",
+     "location": "台北／新竹／台中／高雄",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/3257/Machine-Learning-Engineering-on-AWS",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    }
+   ]
+  },
+  {
+   "id": "aws-scs",
+   "group": "業界證照",
+   "domain": "資安",
+   "name": "AWS Certified Security – Specialty（SCS-C03）",
+   "issuer": "Amazon Web Services",
+   "level": "進階",
+   "summary": "AWS 雲端資安的專家級認證，涵蓋偵測、事件應變、IAM 與資料保護，適合管理機關上雲系統資安的人員。",
+   "exam": "65 題，量尺分數 750 分及格；建議具 3–5 年雲端資安經驗。",
+   "officialUrl": "https://docs.aws.amazon.com/aws-certification/latest/examguides/security-specialty-03.html",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心",
+     "title": "Security Engineering on AWS",
+     "start": "",
+     "end": "",
+     "schedule": "21 小時",
+     "mode": "實體＋線上",
+     "location": "台北／新竹／台中／高雄",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/1471/Security-Engineering-on-AWS",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    }
+   ]
+  },
+  {
+   "id": "fortinet-fcp",
+   "group": "業界證照",
+   "domain": "資安",
+   "name": "Fortinet FCP Network Security／FCSS",
+   "issuer": "Fortinet",
+   "level": "中階",
+   "summary": "本署使用 FortiGate 防火牆，這是最直接相關的原廠證照，驗證 FortiGate、FortiManager、FortiAnalyzer 的部署與管理能力；進階的 FCSS 著重企業防火牆設計與排錯。",
+   "exam": "FCP 需通過 FortiGate 管理考試加一門選考；證照效期 2 年。",
+   "officialUrl": "https://www.fortinet.com/tw/training-certification",
+   "courses": [
+    {
+     "provider": "恆逸教育訓練中心（Fortinet 授權訓練中心）",
+     "title": "FCP-NS認證 - Fortinet網路安全專家全修班",
+     "start": "",
+     "end": "",
+     "schedule": "",
+     "mode": "實體＋線上",
+     "location": "台北／新竹／台中／高雄",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/2056/FCP-NS%E8%AA%8D%E8%AD%89-Fortinet%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8%E5%B0%88%E5%AE%B6%E5%85%A8%E4%BF%AE%E7%8F%AD",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    },
+    {
+     "provider": "恆逸教育訓練中心（Fortinet 授權訓練中心）",
+     "title": "FCSS-NS認證 - FortiGate Enterprise Firewall認證課程",
+     "start": "",
+     "end": "",
+     "schedule": "21 小時",
+     "mode": "實體＋線上",
+     "location": "台北／新竹／台中／高雄",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/1857/FCSS-NS%E8%AA%8D%E8%AD%89-FortiGate-Enterprise-Firewall%E8%AA%8D%E8%AD%89%E8%AA%B2%E7%A8%8B",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    },
+    {
+     "provider": "恆逸教育訓練中心（Fortinet 授權訓練中心）",
+     "title": "FCP-NS認證 - FortiAnalyzer Administrator認證課程",
+     "start": "",
+     "end": "",
+     "schedule": "7 小時",
+     "mode": "實體＋線上",
+     "location": "",
+     "price": "",
+     "url": "https://www.uuu.com.tw/Course/Show/1852/FCP-NS%E8%AA%8D%E8%AD%89-FortiAnalyzer-Administrator%E8%AA%8D%E8%AD%89%E8%AA%B2%E7%A8%8B",
+     "approx": true,
+     "note": "開課日期未公布，請見課程頁。",
+     "providerId": "uuu"
+    }
+   ]
+  }
+ ],
+ "providers": [
+  {
+   "id": "uuu",
+   "name": "恆逸教育訓練中心",
+   "url": "https://www.uuu.com.tw/",
+   "summary": "國內大型 IT 原廠授權訓練中心，提供 ISC2、EC-Council、CompTIA、Microsoft、AWS、Fortinet 等原廠認證課程，並設有資安課程專區。",
+   "focus": [
+    "資安",
+    "AI",
+    "雲端"
+   ],
+   "dateNote": "課程頁的開課日期由網頁程式載入，本頁無法自動取得，請點連結查看最新梯次。"
+  },
+  {
+   "id": "ecloud",
+   "name": "雲享科技 e-cloud ISO 國際認證訓練中心",
+   "url": "https://www.e-cloud.com.tw/course.php",
+   "summary": "專攻 ISO 管理系統主導稽核員訓練（ISO 27001、27701、42001、27090 等），部分梯次為 IRCA 課程。",
+   "focus": [
+    "資安",
+    "AI治理",
+    "ISO稽核"
+   ],
+   "dateNote": ""
+  },
+  {
+   "id": "aiacademy",
+   "name": "台灣人工智慧學校",
+   "url": "https://aiacademy.tw/",
+   "summary": "由產學界共同推動的 AI 人才培訓機構，強項是經理人 AI PM 班、大型語言模型實作班與董監事 AI 治理課程。",
+   "focus": [
+    "AI",
+    "AI治理"
+   ],
+   "dateNote": ""
+  },
+  {
+   "id": "iiiedu",
+   "name": "資策會 數位教育研究所",
+   "url": "https://www.iiiedu.org.tw/course",
+   "summary": "資策會的人才培訓與認證單位，開設資安與 AI 證照班、產業新尖兵養成班，並辦理公務 AI 共通核心能力認證考試。",
+   "focus": [
+    "AI",
+    "資安",
+    "證照"
+   ],
+   "dateNote": "網站這次無法讀取，課程日期請點連結查詢。"
+  },
+  {
+   "id": "moda-training",
+   "name": "數位發展部 政府數位人才訓用平臺",
+   "url": "https://training.moda.gov.tw/",
+   "summary": "數位發展部為公務機關資訊人員辦理的免費數位職能訓練平臺，課程依半年度公告並採錄取制。",
+   "focus": [
+    "AI",
+    "資安",
+    "數位職能"
+   ],
+   "dateNote": "116 年上半年課表尚未公告。"
+  },
+  {
+   "id": "lccnet",
+   "name": "聯成電腦",
+   "url": "https://www.lccnet.com.tw/lccnet",
+   "summary": "全臺連鎖電腦教育機構，開設 iPAS 等證照輔導與職訓課程。",
+   "focus": [
+    "AI",
+    "資安",
+    "證照"
+   ],
+   "dateNote": "網站這次無法讀取，課程日期請點連結查詢。"
+  }
+ ],
+ "otherCourses": [
+  {
+   "providerId": "aiacademy",
+   "title": "經理人 AI PM 班（台北第 4 期）",
+   "start": "2027-01-23",
+   "end": "2027-03-27",
+   "schedule": "週六 09:00–17:00，共 8 日 48 小時；報名至 1/11",
+   "mode": "實體",
+   "location": "台北（中研院人文社會科學館）",
+   "price": "NT$48,000（團報／校友 NT$45,000）",
+   "url": "https://aiacademy.tw/admission-aipm-tp4/",
+   "approx": false,
+   "note": ""
+  },
+  {
+   "providerId": "aiacademy",
+   "title": "大型語言模型實作初階班（台中第 6 期）",
+   "start": "2027-02-19",
+   "end": "2027-03-05",
+   "schedule": "週五 3 天，共 21 小時；報名至 1/28",
+   "mode": "實體",
+   "location": "台中（逢甲大學）",
+   "price": "NT$17,000（校友／團報 NT$15,300）",
+   "url": "https://aiacademy.tw/admission-llma-tc/",
+   "approx": false,
+   "note": ""
+  },
+  {
+   "providerId": "aiacademy",
+   "title": "經理人 AI PM 班（台中第 2 期）",
+   "start": "2027-03-18",
+   "end": "2027-05-06",
+   "schedule": "週四 09:00–17:00，共 8 日 48 小時；報名至 3/3",
+   "mode": "實體",
+   "location": "台中（中國醫藥大學）",
+   "price": "NT$48,000（團報／校友 NT$45,000）",
+   "url": "https://aiacademy.tw/admission-aipm-tc2/",
+   "approx": false,
+   "note": ""
+  },
+  {
+   "providerId": "aiacademy",
+   "title": "大型語言模型實作初階班（第 12 期）",
+   "start": "2027-06-05",
+   "end": "2027-06-19",
+   "schedule": "週六 3 天，共 21 小時；報名至 5/21",
+   "mode": "實體",
+   "location": "新北板橋（AIA 台北總校）",
+   "price": "NT$17,000（校友／團報 NT$15,300）",
+   "url": "https://aiacademy.tw/admission-llma-tp/",
+   "approx": false,
+   "note": ""
+  },
+  {
+   "providerId": "aiacademy",
+   "title": "董總專班【AI 策略治理與案例分析】",
+   "start": "",
+   "end": "",
+   "schedule": "",
+   "mode": "實體",
+   "location": "",
+   "price": "",
+   "url": "https://aiacademy.tw/class2022/cxo/",
+   "approx": false,
+   "note": "開課日期請見課程頁。"
+  },
+  {
+   "providerId": "moda-training",
+   "title": "生成式 AI 多元工具整合應用實戰（1150132）",
+   "start": "2026-12-30",
+   "end": "2026-12-31",
+   "schedule": "115 年下半年政府資訊人員訓練課程，錄取名單已公告",
+   "mode": "實體",
+   "location": "",
+   "price": "免費（公務機關人員）",
+   "url": "https://training.moda.gov.tw/News/Detail/aqT@5g!!",
+   "approx": false,
+   "note": "地點於錄取後通知。"
+  },
+  {
+   "providerId": "ecloud",
+   "title": "ISO/IEC 27090 Auditor 訓練課程（AI 安全）",
+   "start": "2027-04-01",
+   "end": "2027-04-02",
+   "schedule": "共 2 天",
+   "mode": "",
+   "location": "",
+   "price": "NT$20,500（3/1 前早鳥 NT$18,500）",
+   "url": "https://www.e-cloud.com.tw/course_info.php?type_id=503",
+   "approx": false,
+   "note": "招生中。"
+  },
+  {
+   "providerId": "uuu",
+   "title": "EC-Council COASP AI 資安專家認證課程（AI 紅隊測試，40 小時）",
+   "start": "",
+   "end": "",
+   "schedule": "",
+   "mode": "",
+   "location": "",
+   "price": "",
+   "url": "https://www.uuu.com.tw/Course/Show/3332",
+   "approx": false,
+   "note": ""
+  },
+  {
+   "providerId": "uuu",
+   "title": "一人紫隊：AI Agent 企業 Cyber Range 紅藍隊自動化對抗實戰課程",
+   "start": "",
+   "end": "",
+   "schedule": "",
+   "mode": "",
+   "location": "",
+   "price": "",
+   "url": "https://www.uuu.com.tw/Course/Show/3391/",
+   "approx": false,
+   "note": ""
+  },
+  {
+   "providerId": "uuu",
+   "title": "EC-Council ECIH 藍隊資安事故處理課程（24 小時）",
+   "start": "",
+   "end": "",
+   "schedule": "",
+   "mode": "",
+   "location": "",
+   "price": "",
+   "url": "https://www.uuu.com.tw/Course/Show/698",
+   "approx": false,
+   "note": ""
+  },
+  {
+   "providerId": "uuu",
+   "title": "OSCP+ 認證課程：以 Kali Linux 進行滲透測試（60 小時）",
+   "start": "",
+   "end": "",
+   "schedule": "",
+   "mode": "",
+   "location": "",
+   "price": "",
+   "url": "https://www.uuu.com.tw/Course/Show/2006",
+   "approx": false,
+   "note": ""
+  },
+  {
+   "providerId": "iiiedu",
+   "title": "雲端網路與資安工程師就業養成班（產業新尖兵）",
+   "start": "",
+   "end": "",
+   "schedule": "",
+   "mode": "實體",
+   "location": "",
+   "price": "",
+   "url": "https://www.iiiedu.org.tw/elite/course/ISE_0012606",
+   "approx": false,
+   "note": "適用產業新尖兵計畫補助。"
+  }
  ]
 }

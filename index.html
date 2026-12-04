@@ -186,13 +186,15 @@ section.block h2 .count{font-family:var(--font-tech);font-size:12.5px;color:var(
 .pill.crit{background:#b3261e;color:#fff}
 .afield{margin:0;font-size:14px;max-width:70ch}
 .afield b{color:var(--muted);font-weight:500;margin-right:6px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+@media (max-width:860px){.pgrid{grid-template-columns:1fr}}
 .clist{border-top:1px dashed var(--line);margin-top:4px;padding-top:8px;display:flex;flex-direction:column;gap:8px}
 .clist .ch{font-size:12.5px;color:var(--muted);font-weight:500}
 .crow{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;font-size:14px;align-items:start}
 .crow .cd{font-family:var(--font-mono);font-size:13px;font-variant-numeric:tabular-nums;color:var(--ink)}
 .crow .cd.none{font-family:var(--font-body);color:var(--muted);font-size:12.5px}
 .crow .ct a{font-weight:500}
-.crow .cx{font-size:12.5px;color:var(--muted)}
+.clist .cx{font-size:12.5px;color:var(--muted)}
 @media (max-width:560px){.crow{grid-template-columns:1fr}}
 [hidden]{display:none!important}
 footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px solid var(--line)}
@@ -354,6 +356,10 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
             <option value="dated">只看近半年已公布開課日期</option>
           </select>
         </div>
+        <div class="field">
+          <label for="xprov">訓練機構</label>
+          <select id="xprov"><option value="all">全部機構</option></select>
+        </div>
         <button type="button" class="linkbtn" id="xreset">清除篩選</button>
       </form>
       <p class="summary" id="xsummary"></p>
@@ -361,7 +367,8 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
   </div>
   <div class="wrap">
     <main>
-      <p class="lawlinks"><b>AI 與資安職能證照</b><span id="xnote">分「國際證照」「數位部（資安署）證照」「業界證照」三類；每張證照列出近半年訓練機構的開課時間，點課程名稱可看詳細資訊與報名。</span></p>
+      <p class="lawlinks"><b>AI 與資安職能證照</b><span id="xnote">先列出訓練中心（機構）的近期課程，再依「國際證照」「數位部（資安署）證照」「業界證照」三類列出證照；每張證照列出近半年訓練機構的開課時間，點課程名稱可看詳細資訊與報名。</span></p>
+      <section class="block" aria-labelledby="h-xprov"><h2 id="h-xprov">訓練中心（機構） <span class="count" id="cnt-xprov"></span></h2><p class="srcnote" style="margin:0 0 12px">列出各機構近半年已公布日期的課程與其他 AI／資安職能課程；按「只看這個機構」可篩選下方證照的課程。</p><div class="pgrid" id="list-xprov"></div></section>
       <section class="block" aria-labelledby="h-xintl"><h2 id="h-xintl">國際證照 <span class="count" id="cnt-xintl"></span></h2><div class="list" id="list-xintl"></div></section>
       <section class="block" aria-labelledby="h-xmoda"><h2 id="h-xmoda">數位部（資安署）證照 <span class="count" id="cnt-xmoda"></span></h2><div class="list" id="list-xmoda"></div></section>
       <section class="block" aria-labelledby="h-xind"><h2 id="h-xind">業界證照 <span class="count" id="cnt-xind"></span></h2><div class="list" id="list-xind"></div></section>
@@ -576,7 +583,7 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
     alertDays: [], aq: "", apri: "all", arange: "7", asrc: "all",
     workDays: [], wq: "", wpri: "all", wrange: "7", wori: "all",
     wread: {}, wreadDb: null,
-    certs: [], certMeta: null, xq: "", xdom: "all", xdated: "all"
+    certs: [], certMeta: null, xq: "", xdom: "all", xdated: "all", xprov: "all"
   };
   var $ = function(id){ return document.getElementById(id); };
 
@@ -852,7 +859,7 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
   function certWindowTo(){ var w = state.certMeta && state.certMeta.window; return (w && w.to) || addDays(todayTPE(), 183); }
   function certCourses(c){
     var today = todayTPE(), to = certWindowTo();
-    var arr = (Array.isArray(c.courses) ? c.courses : []).filter(function(k){ return k && (!k.start || (String(k.end || k.start) >= today && k.start <= to)); });
+    var arr = (Array.isArray(c.courses) ? c.courses : []).filter(function(k){ return k && (state.xprov === "all" || k.providerId === state.xprov) && (!k.start || (String(k.end || k.start) >= today && k.start <= to)); });
     var dated = arr.filter(function(k){ return k.start; }).sort(function(a,b){ return a.start < b.start ? -1 : (a.start > b.start ? 1 : 0); });
     return { dated: dated, undated: arr.filter(function(k){ return !k.start; }) };
   }
@@ -884,12 +891,54 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
       '<div class="clist"><div class="ch">近半年課程（至 ' + esc(to.replace(/-/g,"/")) + '，依開課日排序）</div>' + body + '</div>' +
     '</article>';
   }
+  function provName(id){ var p = ((state.certMeta && state.certMeta.providers) || []).filter(function(x){ return x.id === id; })[0]; return p ? p.name : ""; }
+  function provCard(p){
+    var h = function(t){ return hlWith(state.xq, t); };
+    var today = todayTPE(), to = certWindowTo();
+    var inWin = function(k){ return !k.start || (String(k.end || k.start) >= today && k.start <= to); };
+    var linked = [];
+    state.certs.forEach(function(c){ (c.courses || []).forEach(function(k){ if(k && k.providerId === p.id && inWin(k)) linked.push(Object.assign({ certName: c.name }, k)); }); });
+    var other = ((state.certMeta && state.certMeta.otherCourses) || []).filter(function(k){ return k && k.providerId === p.id && inWin(k); });
+    var dated = linked.concat(other).filter(function(k){ return k.start; }).sort(function(a,b){ return a.start < b.start ? -1 : (a.start > b.start ? 1 : 0); });
+    var otherUndated = other.filter(function(k){ return !k.start; });
+    var linkedUndated = linked.filter(function(k){ return !k.start; }).length;
+    var row = function(k){
+      var u = safeUrl(k.url);
+      var extra = [k.schedule, k.mode, k.location, k.price].filter(Boolean).map(function(x){ return h(x); }).join("・");
+      return '<div class="crow"><div class="cd' + (k.start ? "" : " none") + '">' + (k.start ? esc(fmtRange(k)) : "日期未公布") + '</div>' +
+        '<div><div class="ct">' + (k.certName ? '<span class="pill plain">證照：' + h(k.certName.split(/[（(]/)[0]) + '</span> ' : '<span class="pill ok">職能課程</span> ') + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + h(k.title) + ' ↗</a>' : h(k.title)) + '</div>' +
+        (extra ? '<div class="cx">' + extra + '</div>' : "") + (k.note ? '<div class="cx">' + h(k.note) + '</div>' : "") + '</div></div>';
+    };
+    var u = safeUrl(p.url);
+    var focus = (p.focus || []).map(function(f){ return '<span class="pill plain">' + esc(f) + '</span>'; }).join("");
+    var rows = dated.concat(otherUndated);
+    return '<article class="item">' +
+      '<div class="srcs"><span class="lbl">機構網站</span>' + (u ? '<a class="src" href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(u.replace(/^https?:\/\//, "").replace(/\/$/, "")) + ' ↗</a>' : "") + '</div>' +
+      '<h3>' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + h(p.name) + '</a>' : h(p.name)) + '</h3>' +
+      '<div class="meta">' + focus + (dated.length ? '<span class="pill ok">近半年已公布 ' + dated.length + ' 梯次</span>' : '<span class="pill plain">近半年日期未公布</span>') + '</div>' +
+      '<p>' + h(p.summary) + '</p>' +
+      '<div class="clist"><div class="ch">近半年課程（至 ' + esc(to.replace(/-/g,"/")) + '）</div>' + (rows.length ? rows.map(row).join("") : '<div class="cx">目前沒有查到近半年已公布日期的課程。</div>') +
+      (linkedUndated ? '<div class="cx">另有 ' + linkedUndated + ' 門證照課程日期未公布，列在下方各證照，請點連結查詢最新梯次。</div>' : "") +
+      (p.dateNote ? '<div class="cx">' + esc(p.dateNote) + '</div>' : "") + '</div>' +
+      '<div><button type="button" class="more" data-xprov="' + esc(p.id) + '">' + (state.xprov === p.id ? "顯示全部機構" : "只看這個機構的證照課程") + '</button></div>' +
+    '</article>';
+  }
+  function renderProviders(){
+    var ps = ((state.certMeta && state.certMeta.providers) || []).filter(function(p){ return p && p.id && (state.xprov === "all" || p.id === state.xprov); });
+    $("cnt-xprov").textContent = ps.length ? ps.length + " 家" : "";
+    $("list-xprov").innerHTML = ps.length ? ps.map(provCard).join("") : '<div class="empty">' + esc(statusMsg() || "目前還沒有訓練機構資料。") + '</div>';
+    var sel = $("xprov"), all = (state.certMeta && state.certMeta.providers) || [];
+    if(sel.options.length !== all.length + 1){ sel.innerHTML = '<option value="all">全部機構</option>' + all.map(function(p){ return '<option value="' + esc(p.id) + '">' + esc(p.name) + '</option>'; }).join(""); }
+    sel.value = state.xprov;
+  }
   function renderCerts(){
+    renderProviders();
     var groups = [["國際證照","cert-intl","list-xintl","cnt-xintl","h-xintl"],["數位部(資安署)證照","cert-moda","list-xmoda","cnt-xmoda","h-xmoda"],["業界證照","cert-ind","list-xind","cnt-xind","h-xind"]];
     var match = state.certs.filter(function(c){
       if(!c || typeof c !== "object") return false;
       if(state.xdom !== "all" && c.domain !== state.xdom) return false;
       if(state.xdated === "dated" && !certCourses(c).dated.length) return false;
+      if(state.xprov !== "all" && !(certCourses(c).dated.length + certCourses(c).undated.length)) return false;
       var hay = [c.name, c.issuer, c.summary, c.exam, c.domain, c.level, c.group].concat((c.courses||[]).map(function(k){ return [k.provider, k.title, k.location, k.note].join(" "); })).join(" ");
       return matchAll(state.xq, hay);
     });
@@ -1273,7 +1322,9 @@ footer{color:var(--muted);font-size:12.5px;padding:8px 0 32px;border-top:1px sol
   $("xq").addEventListener("input", function(){ var v = this.value; clearTimeout(xqT); xqT = setTimeout(function(){ state.xq = v; render(); }, 150); });
   $("xdoms").addEventListener("click", function(e){ var b = e.target.closest("button[data-xdom]"); if(!b) return; state.xdom = b.getAttribute("data-xdom"); render(); });
   $("xdated").addEventListener("change", function(){ state.xdated = this.value; render(); });
-  $("xreset").addEventListener("click", function(){ state.xq = ""; $("xq").value = ""; state.xdom = "all"; state.xdated = "all"; $("xdated").value = "all"; render(); });
+  $("xreset").addEventListener("click", function(){ state.xq = ""; $("xq").value = ""; state.xdom = "all"; state.xdated = "all"; $("xdated").value = "all"; state.xprov = "all"; render(); });
+  $("xprov").addEventListener("change", function(){ state.xprov = this.value; render(); });
+  $("view-certs").addEventListener("click", function(e){ var b = e.target.closest("button[data-xprov]"); if(!b) return; var id = b.getAttribute("data-xprov"); state.xprov = state.xprov === id ? "all" : id; render(); });
   $("lawForm").addEventListener("submit", function(e){ e.preventDefault(); });
   var lqT = null;
   $("lq").addEventListener("input", function(){ var v = this.value; clearTimeout(lqT); lqT = setTimeout(function(){ state.lq = v; resetExpand("law"); render(); }, 150); });
