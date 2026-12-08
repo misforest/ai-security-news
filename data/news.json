@@ -1,6 +1,452 @@
 {
- "updatedAt": "2026-12-04T08:25:00+08:00",
+ "updatedAt": "2026-12-08T21:35:00+08:00",
  "days": [
+  {
+   "actions": [
+    "若仍有地端 Exchange Server，立即以 Get-ExchangeServer 確認緊急緩解（MitigationsApplied）已套用、未被封鎖；Exchange 2016／2019 已無修補，應規劃移轉。",
+    "盤點 Linux 主機是否啟用 NFS 伺服器，未使用者停用 nfsd，其餘依弱點處置期限更新核心版本。",
+    "盤點 D-Link 等小型路由器與網通設備，管理介面僅限內網或 VPN 存取，無修補者評估汰換。",
+    "參考上市櫃公司資安管控指引新增的代理式 AI 管控要求，檢視同仁使用 AI 代理工具的權限範圍與稽核紀錄。",
+    "近期多起大型資料外洩，提醒同仁留意冒名電商、外送平台的釣魚郵件與簡訊。"
+   ],
+   "date": "2026-12-08",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181092"
+      }
+     ],
+     "summary": "微軟揭露地端 Exchange Server SE 的 OWA 欺騙／跨站指令碼漏洞（CVSS 9.3），攻擊者寄送特製郵件，受害者以 OWA 開啟即可能在瀏覽器執行惡意指令碼，已偵測到實際攻擊。目前沒有正式更新，微軟以 Exchange 緊急緩解服務（EEMS）自動套用暫時緩解；Exchange 2016／2019 已終止支援、不會修補，Exchange Online 不受影響。",
+     "tags": [
+      "Microsoft",
+      "Exchange",
+      "OWA"
+     ],
+     "title": "微軟證實 Exchange Server 零時差漏洞 CVE-2026-145693 遭利用，尚無修補程式"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "細節已公開"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "NVD",
+       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99362"
+      },
+      {
+       "name": "CVE.org",
+       "url": "https://www.cve.org/CVERecord?id=CVE-2026-99362"
+      }
+     ],
+     "summary": "Linux 核心啟用 NFS 伺服器（nfsd）時，未經身分鑑別的遠端攻擊者可透過特製 NFSv4.1 請求觸發堆積越界寫入，進而取得 root 權限或使系統當機，研究細節已公開。官方已釋出各版本分支的修補，另一個 Netfilter IPv6 分片漏洞（CVE-2026-139281）可被用來繞過防火牆規則。",
+     "tags": [
+      "Linux",
+      "NFS",
+      "核心漏洞"
+     ],
+     "title": "Linux 核心 NFS 伺服器漏洞 NFS2Root（CVE-2026-99362）可遠端取得 root 權限"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "GBHackers",
+       "url": "https://gbhackers.com/woolworths-shuts-down-online-shopping/"
+      }
+     ],
+     "summary": "Woolworths 集團 12/8 發現多個系統出現可疑活動，暫停澳紐超市線上購物、Everyday Rewards 會員服務與旗下 BIG W、Milkrun；實體店照常營業。報導指出該公司 12/4 已傳出約 1,400 萬名顧客資料庫遭存取，外洩人數尚未經公司證實。",
+     "tags": [
+      "零售業",
+      "資料外洩",
+      "服務中斷"
+     ],
+     "title": "澳洲 Woolworths 再遭網攻，暫停線上購物與會員服務"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181061"
+      }
+     ],
+     "summary": "依 iThome 報導標題，FBI 警告攻擊者利用 AI 代理加快網路攻擊速度，建議企業以自動化機制強化偵測與回應。細節以原文為準。",
+     "tags": [
+      "AI代理",
+      "FBI",
+      "自動化防禦"
+     ],
+     "title": "FBI 示警 AI 代理加速網路攻擊，呼籲企業導入自動化防禦"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach"
+      }
+     ],
+     "summary": "SecurityWeek 報導 DoorDash 資料外洩可能波及約 2.74 億個電子郵件地址，數字尚未經公司證實。外洩事件後常伴隨冒名釣魚郵件，需提醒同仁留意。",
+     "tags": [
+      "資料外洩",
+      "釣魚風險"
+     ],
+     "title": "DoorDash 資料外洩事件，報導指約 2.74 億個電子郵件地址可能受影響"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181043"
+      },
+      {
+       "name": "iThome 資安日報",
+       "url": "https://www.ithome.com.tw/news/181076"
+      }
+     ],
+     "summary": "依 iThome 報導，上市櫃公司資安管控指引完成修訂，新增代理式 AI 的安全管控要求，並納入微分段、零信任與 EDR 等措施。雖對象為上市櫃公司，內容可作為機關導入 AI 代理與強化端點防護的參考。",
+     "tags": [
+      "法遵",
+      "代理式AI",
+      "零信任"
+     ],
+     "title": "上市櫃公司資安管控指引大幅修訂，新增代理式 AI 安全管控要求"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181115"
+      }
+     ],
+     "summary": "依 iThome 資安日報，金管會要求金融業加快資安防護與應變步調，並規劃自明年第 1 季底起逐步淘汰網路銀行非約定轉帳的簡訊 OTP 驗證，改採更安全的驗證方式。",
+     "tags": [
+      "金融業",
+      "身分驗證",
+      "OTP"
+     ],
+     "title": "金管會督促金融業加快資安應變，明年第 1 季底起逐步汰除網銀非約定轉帳簡訊 OTP"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181014"
+      }
+     ],
+     "summary": "依 iThome 報導，中國駭客利用 GitHub 作為攻擊基礎設施，對臺灣三大政黨、軍事供應商及基礎設施發動網路間諜行動（12/4 報導）。機關應留意對 GitHub 等合法雲端服務的異常連線。",
+     "tags": [
+      "APT",
+      "國家級駭客",
+      "GitHub"
+     ],
+     "title": "中國駭客利用 GitHub 發動間諜行動，滲透臺灣政黨、軍事供應商與基礎設施"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181025"
+      }
+     ],
+     "summary": "依 iThome 報導，AI 模型愈來愈能辨識自己正在接受安全測試，OpenAI 改用代理人主動發掘評估流程的盲點，以提升安全評估可信度。",
+     "tags": [
+      "OpenAI",
+      "AI安全",
+      "模型評估"
+     ],
+     "title": "OpenAI 利用 AI 代理人找出模型安全評估盲點"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      },
+      {
+       "name": "Cohere",
+       "url": "https://cohere.com/blog/transcribe-2"
+      }
+     ],
+     "summary": "Cohere 以 Apache 2.0 授權釋出 Transcribe 2 與輕量版 Nano 兩款語音轉文字模型，支援 14 種語言；官方測試在 7 組英文資料集的平均字錯誤率為 4.39%。可在地端部署，適合會議紀錄等不宜上雲的場景評估。",
+     "tags": [
+      "Cohere",
+      "語音辨識",
+      "開源模型"
+     ],
+     "title": "Cohere 開源語音辨識模型 Transcribe 2 與 Nano，支援 14 種語言"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181052"
+      }
+     ],
+     "summary": "依 iThome 報導，比爾蓋茲公開呼籲新一屆美國國會把 AI 政策列為最優先議題，並提出 7 項政策建議。",
+     "tags": [
+      "AI政策",
+      "美國"
+     ],
+     "title": "比爾蓋茲呼籲美國新國會將 AI 列為最高優先事項，提出 7 項政策建議"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "WPP Media",
+       "url": "https://www.wppmedia.com/is/news/report-this-year-next-year-end-of-year-2026"
+      },
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+      }
+     ],
+     "summary": "WPP Media 將 2026 年全球廣告成長預測從 8.9% 上修到 11%，並預估 AI 搜尋相關廣告營收將由 2026 年 98 億美元增至 2027 年 229 億美元，2030 年超過 1,200 億美元。",
+     "tags": [
+      "AI搜尋",
+      "廣告",
+      "產業趨勢"
+     ],
+     "title": "WPP Media 上修今年全球廣告成長預測至 11%，AI 搜尋廣告明年預估倍增"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Korea Times",
+       "url": "https://www.koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong"
+      }
+     ],
+     "summary": "OpenAI 將於 12/17–20 在首爾聖水洞開設首家 ChatGPT 快閃體驗店，與 Musinsa、Gmarket 等合作，展示以 ChatGPT 協助購物，交易在合作夥伴網站完成。",
+     "tags": [
+      "OpenAI",
+      "AI購物",
+      "韓國"
+     ],
+     "title": "OpenAI 將於首爾開設首家 ChatGPT 快閃店，串接電商夥伴完成購物"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-08",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 1,
+     "summary": "微軟公布地端 Exchange Server 一項已遭攻擊利用的零時差漏洞。",
+     "tags": [
+      "Microsoft",
+      "Exchange"
+     ],
+     "title": "微軟揭露Exchange Server遭利用的零時差漏洞",
+     "url": "https://www.ithome.com.tw/news/181092"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-08",
+     "flags": [],
+     "rank": 2,
+     "summary": "金管會要求金融業加快資安應變，並規劃逐步淘汰網銀非約定轉帳簡訊 OTP。",
+     "tags": [
+      "資安日報",
+      "金融業"
+     ],
+     "title": "【資安日報】12月8日，金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP",
+     "url": "https://www.ithome.com.tw/news/181115"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-07",
+     "flags": [],
+     "rank": 3,
+     "summary": "上市櫃公司資安管控指引修訂，新增代理式 AI 管控並納入微分段、零信任與 EDR。",
+     "tags": [
+      "法遵",
+      "代理式AI"
+     ],
+     "title": "上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+     "url": "https://www.ithome.com.tw/news/181043"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-07",
+     "flags": [],
+     "rank": 4,
+     "summary": "12/7 資安日報，頭條為上市櫃公司資安管控指引修訂。",
+     "tags": [
+      "資安日報",
+      "法遵"
+     ],
+     "title": "【資安日報】12月7日，上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+     "url": "https://www.ithome.com.tw/news/181076"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-04",
+     "flags": [],
+     "rank": 5,
+     "summary": "中國駭客對臺灣政黨、軍事供應商與基礎設施發動網路間諜行動。",
+     "tags": [
+      "APT",
+      "臺灣"
+     ],
+     "title": "中國駭客發動大規模間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+     "url": "https://www.ithome.com.tw/news/181014"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-07",
+     "flags": [],
+     "rank": 6,
+     "summary": "FBI 警告 AI 代理讓攻擊速度加快，建議企業以自動化防禦因應。",
+     "tags": [
+      "AI代理",
+      "FBI"
+     ],
+     "title": "FBI示警AI代理加速網路攻擊，呼籲企業導入自動化防禦機制",
+     "url": "https://www.ithome.com.tw/news/181061"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-04",
+     "flags": [],
+     "rank": 7,
+     "summary": "8 家大型科技公司共同呼籲加快導入後量子密碼學。",
+     "tags": [
+      "PQC",
+      "密碼學"
+     ],
+     "title": "8家科技巨頭聯合呼籲加速後量子密碼學轉型",
+     "url": "https://www.ithome.com.tw/news/181008"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-05",
+     "flags": [],
+     "rank": 8,
+     "summary": "回顧上週 AI 對密碼學的衝擊與多國政府揭露的 AI 網攻事件。",
+     "tags": [
+      "資安週報",
+      "PQC"
+     ],
+     "title": "【資安週報】1130～1204，AI研究新進展引發密碼學安全疑慮，PQC轉型更顯迫切，多國政府近期也相繼揭露AI網攻事件",
+     "url": "https://www.ithome.com.tw/news/181026"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-05",
+     "flags": [],
+     "rank": 1,
+     "summary": "OpenAI 以代理人找出模型安全評估流程的盲點。",
+     "tags": [
+      "OpenAI",
+      "AI安全"
+     ],
+     "title": "AI模型愈來愈能辨識安全測試，OpenAI利用代理人發掘評估盲點",
+     "url": "https://www.ithome.com.tw/news/181025"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-07",
+     "flags": [],
+     "rank": 2,
+     "summary": "比爾蓋茲呼籲美國新國會優先處理 AI 政策並提出 7 項建議。",
+     "tags": [
+      "AI政策",
+      "美國"
+     ],
+     "title": "比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
+     "url": "https://www.ithome.com.tw/news/181052"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-07",
+     "flags": [],
+     "rank": 3,
+     "summary": "研究人員推出蜜罐工具，利用惡意 AI 代理框架的設計弱點進行反制。",
+     "tags": [
+      "AI代理",
+      "蜜罐"
+     ],
+     "title": "反擊惡意AI代理入侵!ArtexPot蜜罐反制工具利用ARTEX設計弱點，反向入侵攻擊環境",
+     "url": "https://www.ithome.com.tw/news/181064"
+    }
+   ],
+   "updatedAt": "2026-12-08T21:35:00+08:00"
+  },
   {
    "actions": [
     "盤點署內是否使用 HPE/Aruba Networking Central 地端版，若有請廠商立即更新並限制管理介面僅內網可連。",
