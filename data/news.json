@@ -1,6 +1,283 @@
 {
- "updatedAt": "2026-12-09T08:45:00+08:00",
+ "updatedAt": "2026-12-10T08:12:00+08:00",
  "days": [
+  {
+   "actions": [
+    "立即盤點在 IIS 上執行傳統 ASP.NET（.NET Framework 3.5～4.8.1）的主機，優先替對外服務套用 12 月 8 日安全性更新並重新開機；修補後檢查 IIS 日誌與 Web 目錄是否有異常請求或新增檔案。",
+    "Exchange OWA 零時差（CVE-2026-145693）仍無正式修補，持續確認緊急緩解措施已啟用。",
+    "使用 SAP Commerce Cloud、BTP Kyma Runtime 或 Adobe ColdFusion 的系統（含委外廠商代管），請廠商說明修補時程。",
+    "確認端點的 Chrome 已更新至 159 版，並檢查瀏覽器自動更新政策沒有被停用。",
+    "對同仁宣導：生成式 AI 服務使用政策持續變動，業務上使用前應確認服務條款與機關規範。"
+   ],
+   "date": "2026-12-10",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CyberScoop",
+       "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited"
+      }
+     ],
+     "summary": "微軟 12 月 8 日修補的 CVE-2026-142748（CVSS 9.8）影響在 IIS 上執行傳統 ASP.NET（.NET Framework）的伺服器，未經驗證的攻擊者只要送出一個特製請求就能執行程式碼，預設設定即可被利用；ASP.NET Core 與 .NET 5 以上不受影響。Huntress 觀察到更新發布後數小時內就有攻擊，至少波及 200 個組織、400 台伺服器，目前多為初步偵察；Coalition 蜜罐 12 月 9 日半天內記錄逾 6 千次嘗試。研究人員提醒，修補不會移除攻擊者已取得的存取權，對外主機修補後仍應檢查入侵跡象。",
+     "tags": [
+      "Microsoft",
+      ".NET Framework",
+      "IIS",
+      "RCE"
+     ],
+     "title": "ASP.NET／IIS 重大漏洞 NemesIIS（CVE-2026-142748）修補後數小時即遭大規模掃描利用"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181120"
+      }
+     ],
+     "summary": "SAP 於 12 月 8 日發布 34 則安全公告與 4 則更新，涵蓋 Commerce Cloud、BTP Kyma Runtime、HANA 與 Web Dispatcher。滿分漏洞包括 Commerce Cloud yForms 元件存取控制缺陷（CVE-2026-120171），以及 BTP Kyma Runtime API Gateway 的 JWT 授權繞過（CVE-2026-120164），可讓未經驗證者存取後端資料；報導未提及已遭利用。",
+     "tags": [
+      "SAP",
+      "安全更新",
+      "滿分漏洞"
+     ],
+     "title": "SAP 12 月例行更新修補 2 個 CVSS 10.0 滿分漏洞"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181143"
+      }
+     ],
+     "summary": "Adobe 12 月例行公告修補 ColdFusion 多個漏洞，其中 1 個 CVSS 評分 10.0；Adobe 表示目前未發現遭實際利用。仍有使用 ColdFusion 的網站應儘速安排更新。",
+     "tags": [
+      "Adobe",
+      "ColdFusion",
+      "安全更新"
+     ],
+     "title": "Adobe 12 月安全更新修補 ColdFusion 滿分漏洞"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181153"
+      }
+     ],
+     "summary": "Google 推出 Chrome 159 穩定版，一次修補 273 個安全漏洞；距離上週 Chrome 158 的大量修補不久，機關應確認瀏覽器自動更新正常運作。",
+     "tags": [
+      "Chrome",
+      "瀏覽器",
+      "安全更新"
+     ],
+     "title": "Google 發布 Chrome 159，修補 273 個漏洞"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181148"
+      },
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/news/discovering-cryptographic-weaknesses"
+      }
+     ],
+     "summary": "Anthropic（Claude 的開發公司）更新使用政策，明文禁止利用 Claude 破解目前廣泛使用的密碼技術；此前該公司於 12 月初揭露其研究發現現行密碼演算法的理論弱點，引發外界對公開金鑰密碼安全的關注。以上僅轉述報導內容。",
+     "tags": [
+      "Anthropic",
+      "使用政策",
+      "密碼學"
+     ],
+     "title": "Anthropic 更新使用政策，明文禁止用 Claude 破解主流密碼技術"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181152"
+      }
+     ],
+     "summary": "Google 發表新一代影像生成與編輯模型 Nano Banana 3，新增圖層分解功能並強化局部精準編輯，鎖定專業影像編輯需求。",
+     "tags": [
+      "Google",
+      "影像生成",
+      "Nano Banana"
+     ],
+     "title": "Google 推出影像模型 Nano Banana 3，主打圖層分解與精準編輯"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181151"
+      }
+     ],
+     "summary": "Meta 推出輕量模型 Muse Ember 1.1，宣稱效率提升，價格比前一版降低 30%，並開放一週免費試用，持續以低價爭取開發者。",
+     "tags": [
+      "Meta",
+      "Muse Ember",
+      "模型價格"
+     ],
+     "title": "Meta 公布 Muse Ember 1.1，降價 30% 並提供一週免費使用"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SCMP",
+       "url": "https://scmp.com/tech/tech-war/article/3374742/us-details-criminal-probe-nvidia-customer-megaspeed-over-potential-chip-diversion"
+      }
+     ],
+     "summary": "美國商務部與司法部發表聯合聲明，說明對 Nvidia 客戶、新加坡雲端業者 Megaspeed 可能違反晶片出口管制的刑事調查；商務部 2024 年即發現可疑跡象，Nvidia 已在 2025 年將其列入禁售名單。",
+     "tags": [
+      "出口管制",
+      "Nvidia",
+      "AI晶片"
+     ],
+     "title": "美國司法部主導調查新加坡雲端業者 Megaspeed 涉嫌轉運 Nvidia AI 晶片"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-09",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 1,
+     "summary": "微軟 12 月更新修補 1,329 個漏洞，4 個零時差中 Exchange 偽冒與 Azure API Management 權限提升已遭利用，Exchange 漏洞僅有緩解措施。",
+     "tags": [
+      "Microsoft",
+      "Patch Tuesday",
+      "Exchange"
+     ],
+     "title": "微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時差漏洞",
+     "url": "https://www.ithome.com.tw/news/181141"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-08",
+     "flags": [],
+     "rank": 2,
+     "summary": "SAP 12 月更新修補 Commerce Cloud 與 BTP Kyma Runtime 兩個 CVSS 10.0 漏洞，可讓未經驗證者存取後端。",
+     "tags": [
+      "SAP",
+      "安全更新"
+     ],
+     "title": "SAP發布12月例行更新，修補兩個滿分重大漏洞",
+     "url": "https://www.ithome.com.tw/news/181120"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-09",
+     "flags": [],
+     "rank": 3,
+     "summary": "Adobe 修補 ColdFusion 一個滿分等級的重大漏洞。",
+     "tags": [
+      "Adobe",
+      "ColdFusion"
+     ],
+     "title": "Adobe修補ColdFusion滿分漏洞",
+     "url": "https://www.ithome.com.tw/news/181143"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-09",
+     "flags": [],
+     "rank": 4,
+     "summary": "Google 發布 Chrome 159，一次修補 273 個漏洞。",
+     "tags": [
+      "Chrome",
+      "瀏覽器"
+     ],
+     "title": "Google發布Chrome 159，修補273個漏洞",
+     "url": "https://www.ithome.com.tw/news/181153"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-09",
+     "flags": [],
+     "rank": 1,
+     "summary": "Anthropic 更新使用政策，明確禁止用 Claude 破解主流密碼技術。",
+     "tags": [
+      "Anthropic",
+      "使用政策",
+      "密碼學"
+     ],
+     "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
+     "url": "https://www.ithome.com.tw/news/181148"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-09",
+     "flags": [],
+     "rank": 2,
+     "summary": "Google 推出影像模型 Nano Banana 3，強調圖層分解與精準編輯。",
+     "tags": [
+      "Google",
+      "影像生成"
+     ],
+     "title": "Google推出Nano Banana 3，主打圖層分解及精準影像編輯",
+     "url": "https://www.ithome.com.tw/news/181152"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-09",
+     "flags": [],
+     "rank": 3,
+     "summary": "Meta 推出 Muse Ember 1.1，價格降低 30% 並開放一週免費使用。",
+     "tags": [
+      "Meta",
+      "模型價格"
+     ],
+     "title": "Meta公布Muse Ember 1.1降價30%，提供一週免費使用",
+     "url": "https://www.ithome.com.tw/news/181151"
+    }
+   ],
+   "updatedAt": "2026-12-10T08:12:00+08:00"
+  },
   {
    "actions": [
     "套用 12 月例行更新：優先修補 Exchange（KB5133455，零點擊 RCE）、SharePoint、Windows OLE／Kerberos／DNS 與 .NET Framework 的 CVSS 9.8 漏洞；Exchange OWA 零時差 CVE-2026-145693 仍無修補，持續確認緊急緩解措施已啟用。",
