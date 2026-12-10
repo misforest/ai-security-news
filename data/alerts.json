@@ -1,17 +1,36 @@
 {
  "note": "公開版只收錄資安院一般警訊；EWA／INT 等機關專屬通報、標示 TLP 的內容，以及 SOC 與安碁通報不放在公開網站。",
- "updatedAt": "2026-12-10T14:25:00+08:00",
+ "updatedAt": "2026-12-10T15:15:56+08:00",
  "days": [
   {
    "date": "2026-12-10",
-   "updatedAt": "2026-12-10T14:25:00+08:00",
+   "updatedAt": "2026-12-10T15:15:56+08:00",
    "period": {
     "from": "2026-12-10T00:00:00+08:00",
-    "to": "2026-12-10T14:25:00+08:00"
+    "to": "2026-12-10T15:15:56+08:00"
    },
-   "alertCount": 1,
-   "note": "資安院 1 則：Zimbra Collaboration Suite 高風險漏洞（NICS-ANA-2026-0001169，影響等級高，未經身分鑑別可遠端執行指令）。",
+   "alertCount": 2,
+   "note": "資安院 2 則：Microsoft Azure API Management 漏洞已遭利用（NICS-ANA-2026-0001168，影響等級高）、Zimbra Collaboration Suite 高風險漏洞（NICS-ANA-2026-0001169，影響等級高）。",
    "items": [
+    {
+     "action": "官方已修復平台，使用 Classic Tiers 者依 Azure Service Health 公告（MZK9-GH0）確認是否曝光並更換已曝光的憑證與機敏資訊；處置期限 3 天。",
+     "dupCount": 1,
+     "eventType": "漏洞預警",
+     "flags": [
+      "已遭利用"
+     ],
+     "id": "NICS-ANA-2026-0001168",
+     "kind": "ANA",
+     "level": "高",
+     "platform": "Microsoft Azure API Management 傳統階層（Developer、Basic、Standard、Premium）執行個體",
+     "priority": "緊急",
+     "public": true,
+     "publishedAt": "2026-12-10T13:43:20+08:00",
+     "receivedAt": "2026-12-10T14:24:49+08:00",
+     "source": "資安院",
+     "title": "Microsoft Azure API Management存在高風險安全漏洞(CVE-2026-139934)，請儘速確認並進行處置",
+     "tlp": ""
+    },
     {
      "action": "更新至官方修補版本 10.1.21；依風險導向弱點處置期限指引，曝露於公眾網路者 3 天內、未曝露者 60 天內完成處置。",
      "dupCount": 1,
