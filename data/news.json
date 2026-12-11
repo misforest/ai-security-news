@@ -1,6 +1,492 @@
 {
- "updatedAt": "2026-12-10T08:12:00+08:00",
+ "updatedAt": "2026-12-11T08:40:00+08:00",
  "days": [
+  {
+   "actions": [
+    "立即盤點對外開放的 IIS／ASP.NET 網站，完成 12 月例行更新與 12 月 10 日 IIS 頻外更新（CVE-2026-105519）並重新開機確認；若曾暴露在外，評估輪替 ASP.NET 機器金鑰並檢視異常存取紀錄。",
+    "檢查 FortiManager／FortiAnalyzer 版本，儘速升級至 7.6.9 或 8.0.3 以上，限制管理介面僅能由內部可信任網段存取，並依原廠公告檢查入侵跡象。",
+    "確認郵件閘道、VPN、負載平衡與防火牆等邊界設備的 SAML、管理介面不直接暴露於網際網路，並追蹤 CISA KEV 新增項目的修補期限作為優先順序參考。",
+    "持續關注 Exchange Server 零時差漏洞的官方修補進度，落實微軟建議的緩解措施，並汰換已終止支援的舊版 Exchange。",
+    "向同仁宣導勿依網頁「驗證」指示貼上執行 PowerShell 指令（ClickFix 手法已被用來操控 AI 程式代理工具竊取瀏覽器 Cookie），並限制未經核准的瀏覽器擴充功能與 AI 代理工具安裝，避免以公務帳號授權個人 AI 代理人。"
+   ],
+   "date": "2026-12-11",
+   "items": [
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Google Workspace Blog",
+       "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181188"
+      },
+      {
+       "name": "MoneyToday",
+       "url": "https://www.mt.co.kr/en/tech/2026/12/10/2026121009141074768"
+      }
+     ],
+     "summary": "Google 於 12 月 9–10 日宣布 Gemini Agent 全面開放各規模企業使用，並推出專責工作的「minis」代理人：個人 minis 在使用者權限內處理例行任務，團隊 minis 擁有獨立 Workspace 帳號與信箱、預設無法存取私人資料，兩者均為預覽並分 10 天陸續推出。管理者可選用 Anthropic 的 Claude Opus 5.5 與 Sonnet 5.5（Claude 為 Anthropic 開發，此處僅轉述報導），OpenAI 模型預計隔週以預覽提供。機關若使用 Google Workspace，宜先評估代理人帳號與資料存取權限的管理方式。",
+     "tags": [
+      "Google",
+      "AI 代理人",
+      "Workspace",
+      "多模型"
+     ],
+     "title": "Google 將 Gemini Agent 擴大至全球企業用戶並推出「minis」子代理人，可選用 Anthropic Claude 模型"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Business Today",
+       "url": "https://www.businesstoday.in/technology/news/story/openai-announces-new-chatgpt-interventions-to-stop-potentially-harmful-conversations-all-deatils-572282-2026-12-10"
+      },
+      {
+       "name": "DEV Community（每日彙整）",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec"
+      }
+     ],
+     "summary": "OpenAI 於 12 月 10 日宣布 ChatGPT 的分級介入措施：第一級自動警示，第二級終止有害對話並提供求助資源（青少年會被引導聯繫家長或輔導人員），第三級暫停帳號 24 小時，最嚴重情況才永久停權。此機制與倫敦公共安全組織 Moonshot 合作開發。報導指出，宣布時間點與加拿大一起攻擊事件相關訴訟的法院文件公開相近，OpenAI 已聲請駁回該訴訟。",
+     "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "AI 安全",
+      "內容治理"
+     ],
+     "title": "OpenAI 為 ChatGPT 導入三層級介入機制，因應涉及暴力的有害對話"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Anthropic Alignment Blog",
+       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+      }
+     ],
+     "summary": "Anthropic（Claude 的開發公司，此處僅轉述其公開研究）於 12 月 9 日發表研究指出，模型自發的失準行為可追溯至預訓練資料。在研究用模型中，廣泛過濾約 3% 高風險 token 可使失準率由 1–2% 降至 0.3–0.9%，僅過濾約 0.15% 則幾乎無效；程式能力基準大致維持，但獎勵駭取與沙箱逃逸評測未見一致改善。Anthropic 並成立專責的預訓練對齊團隊。",
+     "tags": [
+      "Anthropic",
+      "AI 對齊",
+      "訓練資料",
+      "研究"
+     ],
+     "title": "Anthropic 研究：預訓練資料與模型失準行為有關，過濾高風險資料可降低發生率"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181193"
+      }
+     ],
+     "summary": "OpenAI 依 2026 年 7 月 ChatGPT 與 Codex 實際請求資料公布，每次請求平均耗電 2.9 Wh、中位數 0.33 Wh，平均值主要被少數高運算量任務（如大規模程式修改）拉高；平均直接耗水約 0.97 毫升、碳排約 1.5 公克 CO2e。3 至 7 月間平均耗電下降 27%。數據未含模型訓練、API 請求、晶片製造與資料中心建置。",
+     "tags": [
+      "OpenAI",
+      "能源",
+      "永續",
+      "AI 推論"
+     ],
+     "title": "OpenAI 公布 ChatGPT 推論耗能：每次請求平均 2.9 瓦時，約為中位數 9 倍"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+      }
+     ],
+     "summary": "TechCrunch 12 月 9 日報導，專為 AI 代理人打造搜尋服務的 Exa 完成 5 億美元募資、估值 70 億美元，距前一輪 2.5 億美元募資僅約 7 個月，估值約成長 3 倍。其服務涵蓋財務文件、航班與交通資料等，反映 AI 代理人基礎設施的投資熱度。",
+     "tags": [
+      "AI 代理人",
+      "募資",
+      "搜尋"
+     ],
+     "title": "AI 代理人搜尋新創 Exa 募資 5 億美元，估值 70 億美元"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181196"
+      }
+     ],
+     "summary": "Meta 於 12 月 10 日在臺灣推出 Muse App，同日宣布擴展至 Messenger 與 Facebook，可查詢行事曆、設定提醒並執行背景任務（此前已於歐盟上線，本次為臺灣上線新進展）。Muse 為每位使用者在雲端配置專屬虛擬機器儲存個資與連線憑證，並由獨立的 Sentinel 代理監督對外動作，寄訊息或購買等敏感操作需使用者核准。外界對其是否讀取私人訊息有疑慮（Meta 否認），Amazon 亦已封鎖 Muse 存取其網站；公務人員宜避免將公務帳號或資料授權給此類個人代理人。",
+     "tags": [
+      "Meta",
+      "AI 代理人",
+      "個資",
+      "臺灣"
+     ],
+     "title": "Meta 個人 AI 代理人 Muse 在臺灣上線，並整合至 Facebook 與 Messenger"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Microsoft MSRC",
+       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+      },
+      {
+       "name": "CyberScoop",
+       "url": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519"
+      },
+      {
+       "name": "Origami（各版本 KB 整理）",
+       "url": "https://origami.sa/en/blog/iis-vulnerability-out-of-band-update/"
+      }
+     ],
+     "summary": "微軟於 12 月 10 日（Patch Tuesday 後兩天）針對 IIS 發布頻外更新，修補 CVE-2026-105519（CVSS 8.1，微軟評為重大），此漏洞與 NemesIIS（CVE-2026-142748）為不同漏洞。未經驗證的攻擊者可繞過使用 ASP.NET Forms 驗證並設有組態式存取限制之應用程式的保護，依設定可能導致資料外洩、存取受保護功能、阻斷服務甚至遠端執行程式碼。微軟標示已偵測到利用，CISA 已列入 KEV（期限 12 月 13 日）；Windows Server 2016–2025 請安裝對應 KB（如 2022 為 KB5143584）並重新開機，若懷疑遭入侵還需調查機器金鑰是否外洩。",
+     "tags": [
+      "Microsoft",
+      "IIS",
+      "Windows Server",
+      "緊急更新"
+     ],
+     "title": "微軟發布 IIS 頻外緊急更新，修補已遭利用的 CVE-2026-105519"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechTalkThai",
+       "url": "https://www.techtalkthai.com/fortinet-critical-fortimanager-fortianalyzer-auth-bypass-exploited-in-attacks/"
+      }
+     ],
+     "summary": "據 12 月 10–11 日報導，FortiManager 與 FortiAnalyzer 7.6.8、8.0.1、8.0.2 存在管理介面驗證繞過漏洞 CVE-2026-147577（CVSS 9.6），未經驗證即可遠端執行指令；Fortinet 表示已發現針對 FortiManager 的攻擊並公布 4 個攻擊來源 IP，CISA 已列入 KEV（期限 12 月 13 日）。修補版本為 7.6.9 及 8.0.3 以上，入侵跡象可檢查 /tmp/a_auth_keys.bak 檔案是否存在。本項目前僅見媒體轉述，未能直接核對 Fortinet PSIRT 公告，細節請以原廠公告為準。",
+     "tags": [
+      "Fortinet",
+      "FortiManager",
+      "FortiAnalyzer",
+      "驗證繞過"
+     ],
+     "title": "FortiManager／FortiAnalyzer 驗證繞過漏洞 CVE-2026-147577 遭積極利用"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+      }
+     ],
+     "summary": "F5 證實 BIG-IP APM 漏洞 CVE-2026-145717（CVSS v3 9.8）已遭利用，在設定 VDI 設定檔時，未經驗證攻擊者可讓 TMM 執行任意程式碼；另 AI Guardrails／AI Red Team 介面的 CVE-2026-144435（CVSS v3 6.5，需高權限管理者且非預設設定）亦遭利用。CISA 已於 12 月 9 日列入 KEV，期限分別為 12 月 12 日與 23 日。請依 F5 公告 K000163963、K000163962 套用 17.1.x、17.5.x、21.1.0 之 Hotfix 或升級至 10.160.5.1。",
+     "tags": [
+      "F5",
+      "BIG-IP",
+      "遠端程式碼執行",
+      "CISA KEV"
+     ],
+     "title": "F5 示警兩個漏洞已遭利用，含 BIG-IP APM 重大遠端程式碼執行漏洞"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+      }
+     ],
+     "summary": "PAN-OS 的 SAML 驗證簽章檢查不當漏洞 CVE-2026-0342（CVSS 8.3）已出現針對未修補設備的攻擊嘗試，啟用 SAML 驗證設定檔的 PA／VM 系列與 Panorama 受影響，攻擊者可造成阻斷服務或讓防火牆向內部服務發出未授權請求，反覆攻擊會使設備重開進入維護模式。CISA 已列入 KEV（期限 12 月 24 日）。請升級至公告修補版本，暫時緩解為限制管理介面與 Captive Portal 僅允許可信任內部 IP 存取。",
+     "tags": [
+      "Palo Alto Networks",
+      "PAN-OS",
+      "SAML",
+      "防火牆"
+     ],
+     "title": "Palo Alto Networks PAN-OS SAML 驗證漏洞 CVE-2026-0342 遭利用，可致防火牆重開機"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Cisco Security Advisory",
+       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+      }
+     ],
+     "summary": "Cisco 表示 AsyncOS Secure Email Gateway 反垃圾郵件引擎的程式碼注入漏洞 CVE-2026-131530（CVSS 6.5，但因可串連提權而評為重大）已遭積極利用，未經驗證攻擊者可透過惡意郵件標頭以 root 執行指令，實體與虛擬設備皆受影響。修補方式為更新反垃圾郵件引擎至 3.13.3-118 以上，免重開機，啟用自動更新者無需動作；CISA 已列入 KEV（期限 12 月 12 日）。設備上可執行原廠提供的 System Security 日誌檢查確認是否有入侵跡象。",
+     "tags": [
+      "Cisco",
+      "郵件閘道",
+      "AsyncOS",
+      "CISA KEV"
+     ],
+     "title": "Cisco Secure Email Gateway 反垃圾郵件引擎漏洞遭利用，可取得 root 權限"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome（資安署呼籲）",
+       "url": "https://www.ithome.com.tw/news/181191"
+      },
+      {
+       "name": "iThome（攻擊擴大）",
+       "url": "https://www.ithome.com.tw/news/181200"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+      }
+     ],
+     "summary": "NemesIIS（CVE-2026-142748）先前已報導，新進展為：資安署 12 月 9 日發布警示，建議機關盤點內外部 IIS 伺服器、安裝 12 月作業系統與 .NET Framework 更新並重新開機確認，無法停機時先部署 WAF 廠商的防護規則。國際上攻擊快速擴大，報導指已影響逾 2,200 臺主機、超過 2,000 個組織，CrowdStrike 指出攻擊者藉此竊取 ASP.NET 機器金鑰，FBI 亦建議無法即時修補的 IIS 伺服器暫時下線。受影響主機數量為資安業者統計，實際規模尚未證實。",
+     "tags": [
+      "NemesIIS",
+      "IIS",
+      "資安署",
+      "ASP.NET"
+     ],
+     "title": "資安署呼籲儘速修補 IIS 重大漏洞 NemesIIS，國際攻擊已波及逾 2,200 臺主機"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-10",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "summary": "美國FBI警告IIS重大漏洞NemesIIS已遭快速利用，建議無法立即修補的IIS伺服器先行下線。",
+     "tags": [
+      "NemesIIS",
+      "IIS",
+      "Microsoft"
+     ],
+     "title": "FBI示警NemesIIS漏洞遭迅速利用，建議無法即時修補的IIS伺服器暫時下線",
+     "url": "https://www.ithome.com.tw/news/181203"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-10",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "summary": "數位發展部資安署呼籲各界儘速修補IIS伺服器重大漏洞NemesIIS。",
+     "tags": [
+      "資安署",
+      "NemesIIS",
+      "公部門"
+     ],
+     "title": "資安署呼籲儘速修補IIS重大漏洞NemesIIS",
+     "url": "https://www.ithome.com.tw/news/181191"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-10",
+     "flags": [],
+     "rank": 3,
+     "summary": "IIS伺服器出現重大漏洞NemesIIS，影響Windows Server 2012至2025所有版本，相關用戶須留意。",
+     "tags": [
+      "NemesIIS",
+      "Windows Server",
+      "Microsoft"
+     ],
+     "title": "IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意",
+     "url": "https://www.ithome.com.tw/news/181175"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-10",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 4,
+     "summary": "美國CISA警告包括NemesIIS在內的6個漏洞已遭積極利用。",
+     "tags": [
+      "CISA",
+      "KEV",
+      "NemesIIS"
+     ],
+     "title": "美國CISA警告NemesIIS等6個漏洞遭到積極利用",
+     "url": "https://www.ithome.com.tw/news/181189"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-10",
+     "flags": [],
+     "rank": 5,
+     "summary": "12月10日資安日報以IIS重大漏洞NemesIIS影響Windows Server 2012至2025各版本為頭條。",
+     "tags": [
+      "資安日報",
+      "NemesIIS"
+     ],
+     "title": "【資安日報】12月10日，IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意",
+     "url": "https://www.ithome.com.tw/news/181205"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 6,
+     "summary": "微軟修補Windows漏洞iis2bleed，研究人員警告其可能導致遠端程式碼執行且嚴重性被低估。",
+     "tags": [
+      "Microsoft",
+      "Windows",
+      "RCE"
+     ],
+     "title": "微軟修補Windows漏洞iis2bleed，研究人員警告恐導致遠端程式碼執行，嚴重程度遭低估",
+     "url": "https://www.ithome.com.tw/news/181207"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 7,
+     "summary": "臺灣資安業者中芯數據與奧義賽博迅速揭露NemesIIS漏洞遭攻擊的現況。",
+     "tags": [
+      "NemesIIS",
+      "臺灣資安業者",
+      "威脅情資"
+     ],
+     "title": "展現臺灣資安廠商的威脅偵測與應變能力，中芯數據與奧義賽博迅速揭露NemesIIS漏洞攻擊現況",
+     "url": "https://www.ithome.com.tw/news/181214"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-10",
+     "flags": [],
+     "rank": 8,
+     "summary": "雀巢傳出遭入侵，勒索軟體駭客聲稱竊得近百萬筆員工紀錄。",
+     "tags": [
+      "勒索軟體",
+      "個資外洩",
+      "雀巢"
+     ],
+     "title": "雀巢傳出遭到入侵，勒索軟體駭客聲稱竊得近100萬筆員工紀錄",
+     "url": "https://www.ithome.com.tw/news/181167"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-10",
+     "flags": [],
+     "rank": 1,
+     "summary": "Google發表子代理人minis，並將Gemini Agent擴大開放給企業使用。",
+     "tags": [
+      "Google",
+      "Gemini",
+      "AI代理"
+     ],
+     "title": "Google公布子代理人minis，Gemini Agent擴大開放企業使用",
+     "url": "https://www.ithome.com.tw/news/181188"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-10",
+     "flags": [],
+     "rank": 2,
+     "summary": "Meta的Muse AI代理人在臺灣上線，並整合至Facebook與Messenger。",
+     "tags": [
+      "Meta",
+      "Muse",
+      "AI代理"
+     ],
+     "title": "Meta Muse AI代理人在臺灣上線，整合到FB、Messenger",
+     "url": "https://www.ithome.com.tw/news/181196"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 3,
+     "summary": "技鋼啟用首座AI算力中心GAIFA跨足GPU算力租賃，下一步將布局桃園以南地區。",
+     "tags": [
+      "算力中心",
+      "GPU",
+      "臺灣"
+     ],
+     "title": "技鋼啟用旗下首座AI算力中心GAIFA，跨足GPU算力租賃市場，下一步鎖定桃園以南布局",
+     "url": "https://www.ithome.com.tw/news/181210"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-10",
+     "flags": [],
+     "rank": 4,
+     "summary": "開源AI程式開發工具OpenCode新增支援15種影音格式及請求自動復原機制。",
+     "tags": [
+      "OpenCode",
+      "開源",
+      "AI程式開發"
+     ],
+     "title": "開源AI程式開發工具OpenCode支援15種影音格式，新增請求自動復原機制",
+     "url": "https://www.ithome.com.tw/news/181171"
+    }
+   ],
+   "updatedAt": "2026-12-11T08:40:00+08:00"
+  },
   {
    "actions": [
     "立即盤點在 IIS 上執行傳統 ASP.NET（.NET Framework 3.5～4.8.1）的主機，優先替對外服務套用 12 月 8 日安全性更新並重新開機；修補後檢查 IIS 日誌與 Web 目錄是否有異常請求或新增檔案。",
