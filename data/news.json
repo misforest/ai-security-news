@@ -1,6 +1,494 @@
 {
- "updatedAt": "2026-12-11T08:40:00+08:00",
+ "updatedAt": "2026-12-12T08:30:00+08:00",
  "days": [
+  {
+   "actions": [
+    "盤點所有對外 IIS／ASP.NET 主機，確認已安裝 12 月例行更新（含 NemesIIS、iis2bleed）與 12/10 IIS 頻外更新並重新開機；曾對外暴露者評估輪替 ASP.NET machineKey 並檢查 web.config 是否遭讀取。",
+    "地端 SharePoint Server 確認已套用最新安全更新，並檢查是否有異常 Web Shell、排程工作或新增管理帳號。",
+    "邊界設備（Citrix NetScaler、PAN-OS、FortiManager／FortiAnalyzer、F5）依原廠公告完成修補，限制管理介面只能由內部可信任網段存取，並追蹤 CISA KEV 期限（F5 12/12、IIS 12/13）。",
+    "要求委外廠商確認 Vite 等前端開發伺服器、測試機不得直接對外，Linux 主機排定核心更新。",
+    "因應 ARTEX 等 AI 代理攻擊，檢視雲端與 API 金鑰的使用範圍與輪替紀錄，對異常大量、自動化的帳號存取設定告警並強化 MFA。"
+   ],
+   "date": "2026-12-12",
+   "items": [
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+      },
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181232"
+      }
+     ],
+     "summary": "Anthropic 更新 8 月發布的風險報告，將模型失準（misalignment）風險由「很低」調升為「低」，自動化 AI 研發風險由「低」調為「不確定」，並以未發布的內部模型為評估依據。報導指出，該公司因此延後下一個前沿模型的預訓練至少六週，並調派逾百名人員投入對齊與安全工作。（Claude 為 Anthropic 開發，本則僅轉述報導內容。）",
+     "tags": [
+      "AI安全",
+      "Anthropic",
+      "前沿模型"
+     ],
+     "title": "Anthropic 上調災難性風險評估，延後下一代前沿模型訓練至少六週"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/house-blocks-ndaa-224-197-stalling-chip-export-bundle"
+      }
+     ],
+     "summary": "美國眾議院表決否決國防授權法（NDAA）的辯論程序規則，連帶使綁在一起的 MATCH Act、AI Overwatch Act 與 Chip Security Act 暫停推進。這三項法案原本要限制先進 AI 晶片、半導體設備與遠端算力流向中國，後續走向將影響臺灣半導體與伺服器供應鏈。",
+     "tags": [
+      "AI晶片",
+      "出口管制",
+      "美國國會"
+     ],
+     "title": "美國眾議院否決國防授權法程序規則，三項 AI 晶片出口管制法案暫時受阻"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181247"
+      }
+     ],
+     "summary": "Google 透過 AI Studio 與 Gemini API 提供批次語音轉錄模型 Gemini Transcribe 1 與串流版 Transcribe Live 1，可處理最長 8 小時錄音、支援上千個自訂詞彙，並改善電話語音辨識。機關若評估會議紀錄或客服語音轉文字，可留意雲端處理的資料保護要求。",
+     "tags": [
+      "語音轉錄",
+      "Google",
+      "Gemini"
+     ],
+     "title": "Google 推出 Gemini Transcribe 1 與即時版 Live 1 語音轉錄模型"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/time-names-anthropics-dario-amodei-2026-person-of-the-year-after-15t-ipo"
+      }
+     ],
+     "summary": "《時代》雜誌將 Anthropic 執行長 Dario Amodei 選為 2026 年度風雲人物，報導提及他與共同創辦人承諾捐出八成持股。（Claude 為 Anthropic 開發，本則僅轉述報導內容。）",
+     "tags": [
+      "Anthropic",
+      "人物"
+     ],
+     "title": "《時代》雜誌將 Anthropic 執行長 Dario Amodei 選為 2026 年度風雲人物"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/"
+      }
+     ],
+     "summary": "Black Forest Labs 收購瑞士蘇黎世機器人新創 mimic robotics 並成立機器人部門，逾 60 名員工加入，雙方合作的模型已用於 Audi 部署的機器人，顯示生成式模型業者朝實體 AI 延伸。",
+     "tags": [
+      "實體AI",
+      "併購",
+      "機器人"
+     ],
+     "title": "FLUX 影像模型業者 Black Forest Labs 收購機器人新創 mimic robotics"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/latent-labs-unveils-latent-x3-signs-abbvie-antibody-pact"
+      },
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits"
+      }
+     ],
+     "summary": "Latent Labs 表示 Latent-X3 在 24 個高難度蛋白質標的上首次嘗試即全數成功，並與 AbbVie 簽訂涵蓋免疫、神經與腫瘤領域的多項合作；同日 Google DeepMind 也發布 AlphaFold Kinome，公開逾 1.5 億筆激酶作用位點預測。",
+     "tags": [
+      "AI生醫",
+      "藥物研發"
+     ],
+     "title": "Latent Labs 發表抗體設計模型 Latent-X3 並與 AbbVie 合作"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "國家級駭客"
+     ],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181231"
+      }
+     ],
+     "summary": "CrowdStrike 指出代號 Vapor Panda 的中國駭客以 ARTEX AI 代理框架從事間諜活動，已波及約 60 國、近 300 個組織，其中包含臺灣半導體與航運公司。ARTEX 能在取得 API 金鑰或憑證後快速自動化橫向移動，機關應檢視雲端金鑰與異常自動化存取。",
+     "tags": [
+      "ARTEX",
+      "AI攻擊",
+      "臺灣"
+     ],
+     "title": "中國駭客濫用 AI 滲透測試框架 ARTEX，受害擴大至近 300 個組織並包括臺灣半導體與航運業"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+      }
+     ],
+     "summary": "Google GTIG／Mandiant 揭露代號 UNC6851（與微軟追蹤的 Storm-2562 重疊）的中國關聯間諜組織，在微軟修補前約兩個月即利用地端 SharePoint Server 零時差漏洞，長期潛伏北美與歐洲的電信、航太等組織，並使用可抵抗韌體更新的 NetScaler bootkit。微軟已釋出修補。",
+     "tags": [
+      "SharePoint",
+      "微軟",
+      "APT"
+     ],
+     "title": "SharePoint Server 零時差漏洞在修補前已遭中國關聯駭客利用約兩個月"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "PoC 已公開"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181207"
+      }
+     ],
+     "summary": "已在 12 月例行更新修補的 HTTP.sys 越界讀取漏洞 iis2bleed 可洩漏 web.config 內容（含 machineKey），CVSS 7.5；研究人員警告可串接成遠端程式碼執行，蜜罐已記錄到來自多個 IP 的探測。與 NemesIIS、CVE-2026-105519 合併來看，IIS 主機這週面臨多重威脅。",
+     "tags": [
+      "IIS",
+      "HTTP.sys",
+      "微軟"
+     ],
+     "title": "Windows HTTP.sys 漏洞 iis2bleed（CVE-2026-145705）出現攻擊探測"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+      }
+     ],
+     "summary": "Unit 42 發現攻擊者利用 Vite 開發伺服器的跳脫處理漏洞（CVSS 9.1）讀取任意檔案並執行程式，進而植入 Havoc C2 載入器。Vite 已於 11 月修補；對外暴露的開發、測試環境是主要風險。",
+     "tags": [
+      "Vite",
+      "前端開發",
+      "供應鏈"
+     ],
+     "title": "Vite 開發伺服器重大漏洞 CVE-2026-140097 遭利用散布 Havoc C2"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
+      }
+     ],
+     "summary": "SecurityWeek 報導，Linux 核心競態條件漏洞可讓攻擊者以 root 權限執行程式，已被用於借助大型語言模型的攻擊，CISA 已列入 KEV。另有兩個 Linux TCP/IP 釋放後使用漏洞（CVE-2026-143204、143466）可本機提權，主線核心已修補。",
+     "tags": [
+      "Linux",
+      "CISA KEV",
+      "提權"
+     ],
+     "title": "CISA 將 Linux 核心競態條件漏洞 CVE-2026-52910 列入已遭利用清單"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "免認證 RCE"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+      }
+     ],
+     "summary": "Citrix 修補 NetScaler ADC、Gateway 與 Console 的六個重大漏洞，其中 CVE-2026-141110（CVSS 9.4）可免認證繞過驗證存取受限資源，部分漏洞可導致遠端程式碼執行。報導未提及已遭利用，但邊界設備漏洞常在公布後短時間內遭鎖定。",
+     "tags": [
+      "Citrix",
+      "NetScaler",
+      "邊界設備"
+     ],
+     "title": "Citrix NetScaler ADC／Gateway 修補六個重大漏洞"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "個資外洩"
+     ],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181220"
+      }
+     ],
+     "summary": "美國國會議員指出，ShinyHunters 利用 FBI 求職網站逾兩個月未修補的已知漏洞入侵，外洩至少 10 萬人個資，包含白宮人員、聯邦法官與國會職員。事件凸顯公部門對外網站修補時效的重要性。",
+     "tags": [
+      "政府機關",
+      "個資",
+      "ShinyHunters"
+     ],
+     "title": "美國 FBI 求職網站遭駭，至少 10 萬人個資外洩"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [
+      "國家級駭客"
+     ],
+     "rank": 1,
+     "summary": "CrowdStrike 指出中國駭客以 ARTEX 從事間諜活動，受害組織增至近 300 個，臺灣半導體與航運業也在其中。",
+     "tags": [
+      "ARTEX",
+      "AI攻擊",
+      "臺灣"
+     ],
+     "title": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司",
+     "url": "https://www.ithome.com.tw/news/181231"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 2,
+     "summary": "微軟以頻外更新修補已遭利用的 IIS 漏洞，CISA 已列入已遭利用漏洞清單。",
+     "tags": [
+      "IIS",
+      "微軟"
+     ],
+     "title": "微軟發布 IIS 緊急更新，修補已遭利用的零時差漏洞 CVE-2026-105519",
+     "url": "https://www.ithome.com.tw/news/181218"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "summary": "FortiManager 與 FortiAnalyzer 的認證繞過漏洞（CVSS 9.6）已遭利用並列入 KEV。",
+     "tags": [
+      "Fortinet",
+      "管理平台"
+     ],
+     "title": "Fortinet FortiManager／FortiAnalyzer 認證繞過漏洞 CVE-2026-147577 遭利用",
+     "url": "https://www.ithome.com.tw/news/181225"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 4,
+     "summary": "PAN-OS 啟用 SAML 驗證時存在可遭利用的漏洞，已列入 KEV。",
+     "tags": [
+      "Palo Alto",
+      "防火牆"
+     ],
+     "title": "Palo Alto PAN-OS SAML 驗證漏洞 CVE-2026-0342 遭利用",
+     "url": "https://www.ithome.com.tw/news/181223"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 5,
+     "summary": "F5 BIG-IP APM 重大漏洞已遭利用，CISA 要求聯邦機關於 12/12 前修補。",
+     "tags": [
+      "F5",
+      "BIG-IP"
+     ],
+     "title": "F5 BIG-IP APM 重大漏洞 CVE-2026-145717 遭利用",
+     "url": "https://www.ithome.com.tw/news/181227"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 6,
+     "summary": "ShinyHunters 利用 FBI 網站未修補的漏洞入侵，至少 10 萬人個資外洩。",
+     "tags": [
+      "政府機關",
+      "個資外洩"
+     ],
+     "title": "FBI遭議員指責漏洞逾兩個月未修補，導致ShinyHunters駭入網站外洩至少10萬人個資",
+     "url": "https://www.ithome.com.tw/news/181220"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 7,
+     "summary": "台積電分享以四種攻擊路徑對應十項資安管控措施的做法。",
+     "tags": [
+      "台積電",
+      "資安治理"
+     ],
+     "title": "台積電「資安十管」：對應四大攻擊路徑的十項管控措施",
+     "url": "https://www.ithome.com.tw/news/181224"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-11",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 8,
+     "summary": "彙整 12/11 資安動態，包括 ARTEX 攻擊擴大、IIS、PAN-OS、Fortinet 與 F5 漏洞遭利用及 FBI 個資外洩。",
+     "tags": [
+      "資安日報",
+      "漏洞"
+     ],
+     "title": "【資安日報】12月11日，中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大至近300個組織",
+     "url": "https://www.ithome.com.tw/news/181240"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 1,
+     "summary": "Anthropic 表示 AI 已能自主完成部分研發工作，測試結果觸及自動化 AI 研發的安全門檻。",
+     "tags": [
+      "Anthropic",
+      "AI安全"
+     ],
+     "title": "Anthropic揭露AI已能自主完成部分研發工作，實測能力達自動化AI研發安全門檻",
+     "url": "https://www.ithome.com.tw/news/181232"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 2,
+     "summary": "Google 推出新版 Gemini 語音轉錄模型，強化電話語音辨識並支援長達 8 小時的音訊。",
+     "tags": [
+      "Google",
+      "語音轉錄"
+     ],
+     "title": "Google更新Gemini語音轉錄模型，改善電話語音辨識並可處理8小時音訊",
+     "url": "https://www.ithome.com.tw/news/181247"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 3,
+     "summary": "Grafana 釋出開放權重模型，用於系統事故調查並評估 AI 代理人是否完成任務。",
+     "tags": [
+      "Grafana",
+      "開放權重",
+      "維運"
+     ],
+     "title": "Grafana推出開放權重AI模型，協助系統事故調查及評估代理人任務完成度",
+     "url": "https://www.ithome.com.tw/news/181238"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 4,
+     "summary": "ServiceNow 開源 CSP 協定，讓不同 AI 代理人分享解題經驗。",
+     "tags": [
+      "ServiceNow",
+      "AI代理",
+      "開源"
+     ],
+     "title": "ServiceNow推出開源CSP協定，讓AI代理人共享解決問題的經驗",
+     "url": "https://www.ithome.com.tw/news/181215"
+    }
+   ],
+   "updatedAt": "2026-12-12T08:30:00+08:00"
+  },
   {
    "actions": [
     "立即盤點對外開放的 IIS／ASP.NET 網站，完成 12 月例行更新與 12 月 10 日 IIS 頻外更新（CVE-2026-105519）並重新開機確認；若曾暴露在外，評估輪替 ASP.NET 機器金鑰並檢視異常存取紀錄。",
