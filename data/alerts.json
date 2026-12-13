@@ -678,7 +678,7 @@
     "to": "2026-11-18T23:59:59+08:00"
    },
    "alertCount": 7,
-   "note": "資安院 6 則：NICS-ANA-2026-0001049 Barracuda ESG 身分鑑別繞過已遭利用（緊急，3 天內處置）；0001050 Ivanti EPM 免認證 RCE（高）；0001048 Synology DSM SQL 注入（高）；Fortinet 三則（高）：0001052 FortiOS/FortiSASE OSPF 身分鑑別繞過、0001053 FortiAuthenticator 硬刻通行碼、0001051 FortiManager/FortiAnalyzer 跨 VDOM 授權繞過。 晚間新增 NICS-ANA-2026-0001054 Oracle Java SE/GraalVM Java4Shell（CVE-2026-114938，高，3 天內處置）。",
+   "note": "資安院 6 則：NICS-ANA-2026-0001049 Barracuda ESG 身分鑑別繞過已遭利用（緊急，3 天內處置）；0001050 Ivanti EPM 免認證 RCE（高）；0001048 Synology DSM SQL 注入（高）；Fortinet 三則（高）：0001052 FortiOS/FortiSASE OSPF 身分鑑別繞過、0001053 FortiAuthenticator 硬刻通行碼、0001051 FortiManager/FortiAnalyzer 跨 VDOM 授權繞過。晚間新增 NICS-ANA-2026-0001054 Oracle Java SE/GraalVM Java4Shell（CVE-2026-114938，高，3 天內處置）。",
    "items": [
     {
      "action": "依 Synology_SA_26_19 更新 DSM；曝露於公眾網路者 3 天內、未曝露者 60 天內完成處置（未經身分鑑別可經 Auth API 注入 SQL，讀寫任意檔案，被自動化利用）。",
@@ -827,7 +827,7 @@
     "to": "2026-11-16T19:40:00+08:00"
    },
    "alertCount": 7,
-   "note": "資安院 7 則（Oracle PHP、微軟 11 月更新含 Outlook 漏洞已遭利用。",
+   "note": "資安院 7 則（Oracle PHP、微軟 11 月更新含 Outlook 漏洞已遭利用；Apache HTTP/2、Linux Kernel、Linux APT、Veeam、Zyxel GS1900 高風險漏洞）",
    "items": [
     {
      "action": "更新至官方修補版本；曝露於公眾網路者 3 天內、未曝露者 60 天內完成處置，暫時可停用 HTTP/2",
