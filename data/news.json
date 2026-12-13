@@ -1,6 +1,318 @@
 {
- "updatedAt": "2026-12-12T08:30:00+08:00",
+ "updatedAt": "2026-12-13T08:15:00+08:00",
  "days": [
+  {
+   "actions": [
+    "使用 Terraform／HCP Terraform 或 HashiCorp Vault 的單位（含委外廠商），盤點並輪替存放於其中的雲端憑證、API 權杖與 CI 機器人帳號，暫停自動升級直到官方確認安全。",
+    "持續追蹤 IIS／ASP.NET（NemesIIS、iis2bleed、IIS 頻外更新）修補進度，CISA KEV 修補期限為 12/13；無法即時修補的對外主機應先限制存取或暫時下線。",
+    "以群組原則或瀏覽器管理政策限制 Chrome／Edge 只能安裝核准的擴充功能，並檢查 VS Code 等開發工具擴充功能來源。",
+    "檢視 GitHub 企業帳號與個人存取權杖的權限與到期設定，對委外開發廠商要求說明是否受 GitHub、HashiCorp 事件影響。",
+    "評估導入主動式 AI 代理（可自動讀取信件與行事曆）前，先界定可存取的資料範圍、留存紀錄與人工覆核機制，並依 AI 基本法與機關內控要點辦理風險評估。"
+   ],
+   "date": "2026-12-13",
+   "items": [
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements"
+      },
+      {
+       "name": "GitHub Changelog",
+       "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot"
+      }
+     ],
+     "summary": "OpenAI 於 12/11 發表 GPT-6.3 Astra，接替上月評價不佳的 GPT-6.2 Astra，報導指其加入原生影音理解與可連續執行超過一天的長時間模式，API 定價維持不變。OpenAI 自行公布的基準測試成績與第三方評測數字仍有出入，GitHub Copilot 也已開放使用。",
+     "tags": [
+      "OpenAI",
+      "大型語言模型",
+      "Copilot"
+     ],
+     "title": "OpenAI 推出新旗艦模型 GPT-6.3 Astra，GitHub Copilot 同步上線"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Claude 更新紀錄",
+       "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+      }
+     ],
+     "summary": "Claude Duet 可監看使用者連接的電子郵件、行事曆等工具，並在沒有新指令時主動處理工作。官方更新紀錄顯示已結束研究預覽、擴大到更多國家與使用者。這類主動代理需要較廣的資料存取權限，機關導入前應先評估授權範圍。（Claude 為 Anthropic 開發，本則僅轉述報導內容。）",
+     "tags": [
+      "Anthropic",
+      "AI代理人",
+      "生產力工具"
+     ],
+     "title": "Anthropic 主動式工作代理 Claude Duet 結束研究預覽，開放逾 150 個國家使用"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Yahoo News",
+       "url": "https://www.yahoo.com/news/politics/articles/white-house-weighs-industry-backed-204714348.html"
+      }
+     ],
+     "summary": "報導指白宮正評估由科技公司出資、2027 年至少投入 2 億美元，成立多數成員為獨立人士治理的 AI 安全機構，研究結果以保密方式提交董事會。此案延續 9 月的 AI 協議，目前仍在審議、尚未正式宣布。",
+     "tags": [
+      "AI治理",
+      "美國",
+      "AI安全"
+     ],
+     "title": "白宮研議由科技業出資成立獨立 AI 安全研究機構"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+      },
+      {
+       "name": "Tech Times",
+       "url": "https://www.techtimes.com/articles/332501/20261211/nvidia-stock-erases-reinstatement-gains-jensen-huang-says-nvidia-will-own-regional-cloud-ai-systems.htm"
+      }
+     ],
+     "summary": "黃仁勳在 12/10 聽證會表示，Nvidia 將保有供應海外區域雲端整合系統的所有權，引發議員對晶片流向與管控的質疑。Nvidia 股價當日下跌超過 5%，市場也同步擔憂 AI 投資的資金來源。",
+     "tags": [
+      "Nvidia",
+      "AI晶片",
+      "出口管制"
+     ],
+     "title": "黃仁勳在美國眾院情報委員會作證，Nvidia 股價單日跌逾 5%"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11"
+      },
+      {
+       "name": "TechSpot",
+       "url": "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html"
+      }
+     ],
+     "summary": "Character.AI 破產程序中，法院指派的隱私監督人指出，該公司自 2021 年起可能蒐集約 1.9 億名用戶資料，其中逾 1 億人可能未滿 18 歲。報導另指出，多州檢察長正設法阻止其資產（含對話紀錄）被出售。",
+     "tags": [
+      "個資",
+      "AI聊天機器人",
+      "未成年保護"
+     ],
+     "title": "法院指派的隱私監督人：Character.AI 可能持有逾 1 億名未成年用戶的對話資料"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Gizmodo",
+       "url": "https://gizmodo.com/employers-in-california-required-to-announce-ai-based-layoffs-starting-jan-1-2000852008"
+      }
+     ],
+     "summary": "依報導，員工 75 人以上的雇主，若在 30 天內因導入 AI 裁減 50 人以上，須依新法事先通知，2027 年 1 月 1 日起適用。",
+     "tags": [
+      "AI與就業",
+      "法規",
+      "美國"
+     ],
+     "title": "美國加州 SB 951 明年元旦生效，企業因 AI 大量裁員須事先通知"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181248"
+      }
+     ],
+     "summary": "iThome 報導國科會規劃於臺南興建新資料中心，能源使用效率目標訂在 PUE 1.25 以下，預計 2029 年啟用。（依報導標題整理）",
+     "tags": [
+      "資料中心",
+      "國科會",
+      "AI算力"
+     ],
+     "title": "國科會臺南新資料中心以 PUE 1.25 以下為目標，預計 2029 年啟用"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181201"
+      }
+     ],
+     "summary": "HashiCorp（IBM 旗下）證實 HCP Terraform 遭未授權存取，有一小部分客戶受影響，服務自週三起停擺、尚無恢復時程。HCP Terraform 可能存放狀態檔、變數與雲端憑證，使用者應盡快輪替相關金鑰與權杖。此事件延續先前建置流程遭入侵的事故。",
+     "tags": [
+      "供應鏈攻擊",
+      "HashiCorp",
+      "雲端憑證"
+     ],
+     "title": "HashiCorp 證實 HCP Terraform 遭未授權存取，部分客戶受影響、服務仍停擺"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+      }
+     ],
+     "summary": "GitHub 更新調查結果，5 月的供應鏈攻擊外洩約 4,300 個內部儲存庫，比原先多約 500 個，其中包含企業客戶的營運與管理資料，部分紀錄有姓名與商務聯絡資訊。GitHub 表示客戶自行存放的資料未受影響。",
+     "tags": [
+      "GitHub",
+      "供應鏈攻擊",
+      "資料外洩"
+     ],
+     "title": "GitHub 證實 5 月供應鏈事件外洩約 4,300 個內部儲存庫，含企業客戶營運資料"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "國家級駭客"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+      }
+     ],
+     "summary": "微軟將操作者追蹤為 Storm-2453，屬俄羅斯 Secret Blizzard（Turla）的子集團。ShadowWraith 可在記憶體中編譯並執行攻擊者傳來的 C# 程式碼，不易留下檔案痕跡，目標主要在亞洲與中東。",
+     "tags": [
+      "國家級駭客",
+      "後門",
+      "Windows"
+     ],
+     "title": "微軟揭露 Turla 關聯駭客使用新 Windows 後門 ShadowWraith"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+      }
+     ],
+     "summary": "Cleafy 揭露名為 WalletLink 的惡意瀏覽器擴充功能，以瀏覽器中間人手法竄改 14 家義大利與德國銀行的轉帳，讓受害者在通過 MFA 後仍把錢轉到攻擊者帳戶。",
+     "tags": [
+      "瀏覽器擴充功能",
+      "網路銀行",
+      "MFA繞過"
+     ],
+     "title": "惡意 Chrome／Edge 擴充功能 WalletLink 竄改網銀轉帳，可繞過多因素驗證"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "疑遭利用"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+      }
+     ],
+     "summary": "Ledger SDK 簽章隨機數有缺陷，累積足夠簽章後攻擊者可能推算出 Taproot 帳戶私鑰，影響 Bitcoin app 2.6.0 前版本及另外 7 個 app。Ledger 已發現疑似遭利用的交易，外部業者稱的受害規模仍有爭議；復原詞不受影響。",
+     "tags": [
+      "加密貨幣",
+      "硬體錢包",
+      "密碼學漏洞"
+     ],
+     "title": "Ledger 硬體錢包 Taproot 簽章漏洞恐洩漏私鑰，官方呼籲更新後轉移資金"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Cyber Security News",
+       "url": "https://cybersecuritynews.com/ryanair-confirms-data-breach/"
+      }
+     ],
+     "summary": "Ryanair 表示其支付服務供應商 APEXX 發生資料外洩，約 50 萬名旅客受影響，再次凸顯第三方金流業者的供應鏈風險。",
+     "tags": [
+      "資料外洩",
+      "第三方風險",
+      "航空業"
+     ],
+     "title": "Ryanair 證實支付服務商遭駭，約 50 萬名旅客資料外洩"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 1,
+     "summary": "微軟程式模型 MAI Code 2.1 在終端機任務評測成績大幅提升，程式代理綜合表現與 GPT-6.2 Astra 相當。",
+     "tags": [
+      "微軟",
+      "程式代理",
+      "AI模型"
+     ],
+     "title": "微軟MAI Code 2.1模型終端機評測成績翻倍，程式代理綜合指標追平GPT-6.2 Astra",
+     "url": "https://www.ithome.com.tw/news/181250"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-11",
+     "flags": [],
+     "rank": 2,
+     "summary": "國科會規劃的臺南新資料中心以 PUE 1.25 以下為目標，預計 2029 年啟用。",
+     "tags": [
+      "資料中心",
+      "國科會",
+      "AI算力"
+     ],
+     "title": "國科會臺南新資料中心鎖定PUE 1.25以下，預計2029年啟用",
+     "url": "https://www.ithome.com.tw/news/181248"
+    }
+   ],
+   "updatedAt": "2026-12-13T08:15:00+08:00"
+  },
   {
    "actions": [
     "盤點所有對外 IIS／ASP.NET 主機，確認已安裝 12 月例行更新（含 NemesIIS、iis2bleed）與 12/10 IIS 頻外更新並重新開機；曾對外暴露者評估輪替 ASP.NET machineKey 並檢查 web.config 是否遭讀取。",
