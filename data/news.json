@@ -1,6 +1,252 @@
 {
- "updatedAt": "2026-12-13T08:15:00+08:00",
+ "updatedAt": "2026-12-14T08:40:00+08:00",
  "days": [
+  {
+   "actions": [
+    "持續追蹤對外 Windows IIS／ASP.NET 伺服器的 12 月 .NET Framework 與 IIS 頻外更新是否全數完成；疑似遭入侵的主機應更換 ASP.NET Machine Key，並檢查網站目錄有無新增可疑檔案。",
+    "依 CISA KEV 與資安院警訊，逐項確認防火牆、VPN、設備集中管理平台等邊界與管理設備已更新到修補版本，管理介面僅限內部可信任來源存取。",
+    "民眾服務系統中涉及帳戶、聯絡方式、匯款資料變更的功能，應加強多因子驗證、異常變更告警與流量限制，防範 AI 輔助的大量冒用與帳號竄改。",
+    "檢視委外廠商與供應鏈的資安事件通報機制，確認合約明定通報時限、鑑識配合與資料隔離責任，並預先備妥系統下線時的替代服務流程。",
+    "配合行政院資安會報決議，提前盤點密碼演算法、憑證資產與對外曝露的系統（EASM），為 2027 年稽核與後量子密碼遷移做準備。"
+   ],
+   "date": "2026-12-14",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "尚未證實"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AP/OPB：Maryland becomes first state to declare emergency over cyberattacks",
+       "url": "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
+      },
+      {
+       "name": "Route Fifty：State unemployment websites hit by AI-driven cyberattacks",
+       "url": "https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/"
+      }
+     ],
+     "summary": "自 12/4 起多州失業保險入口網站遭大量冒領申請，並有申請人的電子郵件與銀行帳戶資料遭竄改，多州暫停服務，代管多州付款處理的 CGI 系統也一併下線。馬里蘭州長 12/11 宣布緊急狀態並動員國民兵資安人員，美國勞動部主導刑事調查。官方稱攻擊「被認為」有 AI 工具輔助，但遭利用的漏洞與 AI 的實際角色尚未公布，受影響人數仍可能變動。",
+     "tags": [
+      "政府服務",
+      "AI輔助攻擊",
+      "帳號竄改"
+     ],
+     "title": "美國至少 17 州失業給付系統疑遭 AI 輔助攻擊，馬里蘭州首度因網攻宣布緊急狀態"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "尚未證實"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SmartCompany：Live update on cybersecurity incidents, December 14",
+       "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+      },
+      {
+       "name": "Woolworths Group：Cyber incident",
+       "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+      }
+     ],
+     "summary": "Woolworths 再遭入侵後電商服務持續關閉，物流與門市受影響，據 SmartCompany 轉述，12/8 至 12/13 營業損失約 1.8 億澳元，尚無復原時程。Origin Energy 旗下 1Bill 發現客戶系統遭未授權存取並已下線通報 ACSC；房貸平台 AFG BrokerEngine 自 12/12 起停機。Monash IVF 拒付贖金後遭竊資料被公開，受害人數為攻擊者說法，尚未證實。",
+     "tags": [
+      "勒索",
+      "營運中斷",
+      "澳洲"
+     ],
+     "title": "澳洲企業網攻潮延燒：Woolworths 電商停擺約一週，Origin、AFG 相繼通報"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "BleepingComputer：Czech government shuts down IT systems to contain cyberattack",
+       "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+      }
+     ],
+     "summary": "捷克內政部 12/11 為圍堵網路攻擊而關閉整個 IT 網路，eDoklady 數位身分 App 與公民入口網站等民眾服務因此停擺。這是攻擊事件而非單純系統故障，攻擊者與手法尚未公布。",
+     "tags": [
+      "政府機關",
+      "事件應變",
+      "數位身分"
+     ],
+     "title": "捷克內政部遭嚴重網攻，關閉 IT 系統致數位身分 App 與公民入口網停擺"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome：政府擴大資安警訊分享、導入 AI 健檢",
+       "url": "https://www.ithome.com.tw/news/181241"
+      }
+     ],
+     "summary": "行政院資安會報決議 2027 年 1 月起重要資安警訊先送產業公協會再轉給會員企業；數發部取得多家國際業者的 AI 資安檢測工具（報導列出 Anthropic 等，Claude 是 Anthropic 的產品，此處僅轉述報導），將先掃描關鍵基礎設施等機關的對外系統。2027 年稽核將納入外部攻擊面管理（EASM），各機關須盤點密碼資產，數發部預計年底前公布後量子密碼遷移策略。",
+     "tags": [
+      "資安政策",
+      "稽核",
+      "後量子密碼"
+     ],
+     "title": "行政院資安會報：明年起資安警訊經產業公協會轉發，引進 AI 資安檢測並要求盤點密碼資產"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "尚未證實"
+     ],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome：國科會系統遭駭後重建",
+       "url": "https://www.ithome.com.tw/news/181236"
+      }
+     ],
+     "summary": "國科會 11/28 偵測對外應用系統遭攻擊，主要影響專題研究計畫管理系統，已隔離主機並依資安法通報；學術研發服務網 12/3 恢復，其他系統仍在重建。復原期間曾因網路設定錯誤讓部分研究人員看到他人資料，目前已修正；國科會稱無資料遭竊，但未說明判斷依據與攻擊手法。",
+     "tags": [
+      "政府機關",
+      "事件應變",
+      "系統重建"
+     ],
+     "title": "國科會對外系統遭駭後重建，復原期間曾因設定錯誤讓研究人員看見他人資料"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome：康和證券遭未授權存取",
+       "url": "https://www.ithome.com.tw/news/181246"
+      },
+      {
+       "name": "iThome：好樂迪部分系統遭駭",
+       "url": "https://www.ithome.com.tw/news/181244"
+      }
+     ],
+     "summary": "康和證券 12/10 公告有客戶收到釣魚郵件，調查發現內部系統遭未授權存取，已啟動鑑識並通報主管機關，初評對營運無重大影響。好樂迪 12/9 公告例行維護時發現部分內部系統遭駭並已隔離，門市營運正常，初步未發現會員個資外洩，鑑識仍在進行。",
+     "tags": [
+      "金融業",
+      "釣魚郵件",
+      "上市櫃重訊"
+     ],
+     "title": "上市櫃公司接連發布資安重訊：康和證券遭未授權存取，好樂迪部分系統遭入侵"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "ABC News：Federal politics live, Albanese OpenAI meeting",
+       "url": "https://abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226"
+      }
+     ],
+     "summary": "澳洲總理艾班尼斯 12/14 表示已與 AI 公司高層討論澳洲取得前沿模型，並請業者與澳洲信號局（ASD）合作保護企業；他強調 AI 須由人類掌控，政府將於明年立法訂定 AI 標準。OpenAI 表示未發現其模型與澳洲近期資安事件有關。",
+     "tags": [
+      "AI治理",
+      "國家資安",
+      "前沿模型"
+     ],
+     "title": "澳洲總理稱已與 AI 業者洽談取得前沿模型，協助國家資安防護"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "GOV.UK：CMA launches investigation into Meta",
+       "url": "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+      },
+      {
+       "name": "Euronews：UK investigation into Meta AI dominance on WhatsApp",
+       "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
+      }
+     ],
+     "summary": "英國競爭及市場管理局（CMA）12/9 立案調查 Meta 是否濫用市場地位，限制競爭對手的 AI 助理與代理透過 WhatsApp 提供服務，並考慮採取臨時措施。若機關或委外廠商以 WhatsApp 串接 AI 客服，應留意平台政策變動。",
+     "tags": [
+      "平台競爭",
+      "AI代理",
+      "監管"
+     ],
+     "title": "英國競爭局調查 Meta 是否阻擋第三方 AI 助理使用 WhatsApp"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "Taipei Times：Lai unveils action plan to boost Taiwan tech",
+       "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334"
+      }
+     ],
+     "summary": "賴總統 12/11 在台南沙崙動土典禮公布行動計畫，三大支柱為主權 AI 基礎設施（10 年吸引 1,000 億美元投資、建置至少 2GW 算力，涵蓋主權模型、資料治理、能源與資安）、無人機與機器人及量子等核心技術，以及中小企業 AI 轉型與公共服務數位化。",
+     "tags": [
+      "主權AI",
+      "算力",
+      "國家政策"
+     ],
+     "title": "賴總統公布科技行動計畫：10 年吸引千億美元投資，建置至少 2GW 主權 AI 算力"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "中央社：美加強管制輝達晶片 專家籲台灣AI供應鏈正視地緣政治風險",
+       "url": "https://www.cna.com.tw/news/afe/202612120035.aspx"
+      },
+      {
+       "name": "風傳媒：輝達點名台灣單一客戶",
+       "url": "https://www.storm.mg/article/11189505"
+      }
+     ],
+     "summary": "輝達 12/9 向 SEC 提交的 10-Q 揭露，正審查部分交付在台灣、與單一客戶相關的受管制產品出貨是否違反美國出口管制，可能面臨罰款但未點名客戶。中央社 12/12 報導專家認為管制將延伸至 AI 資料中心軟硬體，台灣伺服器與散熱供應商面臨壓力。",
+     "tags": [
+      "出口管制",
+      "AI供應鏈",
+      "輝達"
+     ],
+     "title": "美加強輝達晶片出口管制，輝達揭露台灣「單一客戶」出貨受審查，AI 供應鏈風險升高"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-13",
+     "flags": [],
+     "rank": 1,
+     "summary": "安碁資訊推出兩項新服務：以多項測試檢查企業 AI 應用的提示注入與資料外洩風險，以及由 AI 代理協助偵察、再由顧問判斷執行的進階紅隊演練。",
+     "tags": [
+      "AI紅隊",
+      "資安檢測",
+      "安碁資訊"
+     ],
+     "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
+     "url": "https://www.ithome.com.tw/news/181251"
+    }
+   ],
+   "updatedAt": "2026-12-14T08:40:00+08:00"
+  },
   {
    "actions": [
     "使用 Terraform／HCP Terraform 或 HashiCorp Vault 的單位（含委外廠商），盤點並輪替存放於其中的雲端憑證、API 權杖與 CI 機器人帳號，暫停自動升級直到官方確認安全。",

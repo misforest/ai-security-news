@@ -1,6 +1,6 @@
 {
  "note": "公開版只收錄資安院一般警訊；EWA／INT 等機關專屬通報、標示 TLP 的內容，以及 SOC 與安碁通報不放在公開網站。",
- "updatedAt": "2026-12-13T08:15:00+08:00",
+ "updatedAt": "2026-12-14T08:40:00+08:00",
  "days": [
   {
    "date": "2026-12-11",
@@ -10,7 +10,7 @@
     "to": "2026-12-11T23:59:59+08:00"
    },
    "alertCount": 1,
-   "note": "資安院 1 則：Microsoft IIS 高風險漏洞已遭利用（NICS-ANA-2026-0001178，影響等級高，免認證 RCE）。",
+   "note": "資安院 1 則：Microsoft IIS 高風險漏洞已遭利用（NICS-ANA-2026-0001178，影響等級高，免認證 RCE）。SOC 10 則（已知中繼站網域連線（通過）1、帳號密碼錯誤登入失敗 5、帳號鎖定（User Locked）1、ANCHOR 非上班時間登入 2、病毒紀錄）；ACSI 14 則（Citrix NetScaler 嚴重漏洞、CISA 揭露 IIS CVE-2026-105519 遭利用、IIS HTTP.sys、Exchange Server、Windows DNS、Windows App 遠端桌面用戶端、Windows 版 OpenSSH、FortiWeb、FortiAuthenticator、特權帳號管理系統、Apache HTTP Server、SolarWinds Web Help Desk、OpenSSL ECH、NVIDIA CUDA-Quantum）；其他資安信件 5 則（Entra Connect 同步錯誤、檜谷山莊憑證私鑰密碼明文寄送、M365 密碼重設請求、共用 Google 帳戶新登入警示、MxDR IIS 漏洞預警）；WebItr 每日查核已移至 12/12。",
    "items": [
     {
      "action": "安裝微軟 12/10 針對 CVE-2026-105519 發布之修補（12/10 前已裝 12 月更新者仍須加裝）；處置期限曝露公網 3 天、未曝露 14 天。",
@@ -42,7 +42,7 @@
     "to": "2026-12-10T23:59:59+08:00"
    },
    "alertCount": 2,
-   "note": "資安院 2 則：Microsoft Azure API Management 漏洞已遭利用（NICS-ANA-2026-0001168，影響等級高）、Zimbra Collaboration Suite 高風險漏洞（NICS-ANA-2026-0001169，影響等級高）。",
+   "note": "資安院 2 則：Microsoft Azure API Management 漏洞已遭利用（NICS-ANA-2026-0001168，影響等級高）、Zimbra Collaboration Suite 高風險漏洞（NICS-ANA-2026-0001169，影響等級高）。 晚間另有 SOC 雲端 DNS 帳號登入／登出 6 張與 ANCHOR 非上班時間登入 1 張；入口網廠商回報 17:09–17:28 EIP 向 AD 驗證大量失敗。",
    "items": [
     {
      "action": "官方已修復平台，使用 Classic Tiers 者依 Azure Service Health 公告（MZK9-GH0）確認是否曝光並更換已曝光的憑證與機敏資訊；處置期限 3 天。",
@@ -92,7 +92,7 @@
     "to": "2026-12-09T23:59:59+08:00"
    },
    "alertCount": 1,
-   "note": "資安院 1 則（NICS-ANA-2026-0001158 .NET Framework NemesIIS 漏洞已遭利用，緊急）。",
+   "note": "資安院 1 則（NICS-ANA-2026-0001158 .NET Framework NemesIIS 漏洞已遭利用，緊急）；SOC 6、安碁訊息 10、其他資安信件 3",
    "items": [
     {
      "action": "盤點內外部 IIS／ASP.NET 伺服器，優先對外主機；備份後套用 115 年 12 月安全性更新並重啟，確認版本已達修補基準，相關第三方 ASP.NET 應用程式同步更新。",
@@ -153,7 +153,7 @@
     "to": "2026-12-07T23:59:59+08:00"
    },
    "alertCount": 4,
-   "note": "資安院 4 則",
+   "note": "資安院4則（均為高風險）：D-Link R32路由器指令注入（PoC已公開、尚無修補）、Linux Kernel NFS2Root（CVE-2026-99362）、德瑞智能入口網與昌佳財產管理系統漏洞",
    "items": [
     {
      "action": "官方尚未釋出修補，持續關注D-Link安全公告；曝露公網者3天內處置（限制管理介面存取或下線）",
@@ -365,10 +365,10 @@
     "to": "2026-12-01T08:30:00+08:00"
    },
    "alertCount": 3,
-   "note": "資安院 3 則：10月資安聯防監控月報（低）、VMware 4 項高風險漏洞（高，含免認證 RCE）、Apache Tomcat CVE-2026-133325（高，尚無修補）。",
+   "note": "資安院 3 則：10月資安聯防監控月報（低）、VMware 4 項高風險漏洞（高，含免認證 RCE）、Apache Tomcat CVE-2026-133325（高，尚無修補）；SOC 8 則（WAF未阻擋可疑連線、多筆WAF事件、帳號鎖定 2 則、密碼錯誤登入失敗 4 則）、ACSI 漏洞通知 5 則、M365 密碼重設請求、EIP Plus 12/2 安全性更新、安碁月追蹤議題（MailGates 下架通知）；WebItr 每日查核移至 12/1",
    "items": [
     {
-     "action": "登入通報應變網站聯防監控專區下載月報與威脅指標清單，比對本署防火牆與資安監控規則",
+     "action": "登入通報應變網站聯防監控專區下載月報與威脅指標清單，比對本署防火牆與 SOC 監控規則",
      "dupCount": 1,
      "eventType": "其他",
      "flags": [],
@@ -678,7 +678,7 @@
     "to": "2026-11-18T23:59:59+08:00"
    },
    "alertCount": 7,
-   "note": "資安院 6 則：NICS-ANA-2026-0001049 Barracuda ESG 身分鑑別繞過已遭利用（緊急，3 天內處置）；0001050 Ivanti EPM 免認證 RCE（高）；0001048 Synology DSM SQL 注入（高）；Fortinet 三則（高）：0001052 FortiOS/FortiSASE OSPF 身分鑑別繞過、0001053 FortiAuthenticator 硬刻通行碼、0001051 FortiManager/FortiAnalyzer 跨 VDOM 授權繞過。晚間新增 NICS-ANA-2026-0001054 Oracle Java SE/GraalVM Java4Shell（CVE-2026-114938，高，3 天內處置）。",
+   "note": "資安院 6 則：NICS-ANA-2026-0001049 Barracuda ESG 身分鑑別繞過已遭利用（緊急，3 天內處置）；0001050 Ivanti EPM 免認證 RCE（高）；0001048 Synology DSM SQL 注入（高）；Fortinet 三則（高）：0001052 FortiOS/FortiSASE OSPF 身分鑑別繞過、0001053 FortiAuthenticator 硬刻通行碼、0001051 FortiManager/FortiAnalyzer 跨 VDOM 授權繞過。 晚間新增 NICS-ANA-2026-0001054 Oracle Java SE/GraalVM Java4Shell（CVE-2026-114938，高，3 天內處置）。",
    "items": [
     {
      "action": "依 Synology_SA_26_19 更新 DSM；曝露於公眾網路者 3 天內、未曝露者 60 天內完成處置（未經身分鑑別可經 Auth API 注入 SQL，讀寫任意檔案，被自動化利用）。",
