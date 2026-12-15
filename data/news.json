@@ -1,6 +1,423 @@
 {
- "updatedAt": "2026-12-14T08:40:00+08:00",
+ "updatedAt": "2026-12-15T08:50:00+08:00",
  "days": [
+  {
+   "date": "2026-12-15",
+   "updatedAt": "2026-12-15T08:50:00+08:00",
+   "items": [
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 1,
+     "title": "中國關聯駭客 Plume Castle 在 Citrix NetScaler 植入開機型惡意程式，長期潛伏北美與歐洲組織",
+     "summary": "Google 威脅情報團隊與 Mandiant 揭露，中國關聯組織 Plume Castle（UNC6851）鎖定電信、航太等組織，在 NetScaler 設備植入 Bootkit「FlashHill」並竄改開機載入程式，取得長期存取權後再橫向移動到 Windows 伺服器，並以記憶體執行與反鑑識手法躲避 EDR。邊界設備遭植入開機型惡意程式時，單純更新韌體未必能清除。",
+     "flags": [
+      "已遭利用"
+     ],
+     "tags": [
+      "NetScaler",
+      "國家級駭客",
+      "邊界設備"
+     ],
+     "sources": [
+      {
+       "name": "iThome：中國駭客在 Citrix NetScaler 植入惡意開機啟動工具",
+       "url": "https://www.ithome.com.tw/news/181276"
+      },
+      {
+       "name": "iThome：【資安日報】12月14日",
+       "url": "https://www.ithome.com.tw/news/181281"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 2,
+     "title": "微軟證實部分電腦無法安裝 12 月 Windows 安全性更新（KB5135566，錯誤 0x800f081f）",
+     "summary": "微軟正調查部分 Windows 11 24H2 以後版本的裝置反覆安裝 12 月累積更新 KB5135566 失敗，有時在 99% 時中止並出現錯誤 0x800f081f，問題可能與 10/28 以後釋出的更新有關。本月更新含多個已遭利用漏洞，機關需確認更新實際安裝成功，而非只看派送狀態。微軟另已針對該更新造成的藍牙通話問題釋出頻外更新。",
+     "flags": [],
+     "tags": [
+      "Windows Update",
+      "修補管理",
+      "微軟"
+     ],
+     "sources": [
+      {
+       "name": "BleepingComputer：Microsoft says December Windows updates may fail on some PCs",
+       "url": "https://bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 3,
+     "title": "CISA 將 Vite 重大漏洞 CVE-2026-140097 列入已遭利用清單，攻擊者竊取 AI 與雲端金鑰",
+     "summary": "前端建置工具 Vite 開發伺服器的 CVE-2026-140097（CVSS 9.1）可遭免認證遠端執行程式碼，CISA 已於 12/11 列入 KEV。研究人員觀察到來自 700 多個 IP 的攻擊，植入後門並鎖定 OpenAI、Anthropic、Gemini 等 AI 服務金鑰與 AWS、GCP、GitHub 憑證。修補版本為 6.4.6、7.3.8、8.1.7、8.2.5、8.3.7；曾對外暴露的開發機除更新外應輪替金鑰。",
+     "flags": [
+      "已遭利用",
+      "免認證 RCE"
+     ],
+     "tags": [
+      "Vite",
+      "CISA KEV",
+      "開發環境"
+     ],
+     "sources": [
+      {
+       "name": "SecurityWeek：Critical Vite Vulnerability Exploited Before CVE Publication",
+       "url": "https://securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication"
+      },
+      {
+       "name": "iThome：前端建置工具Vite重大漏洞遭積極利用",
+       "url": "https://www.ithome.com.tw/news/181273"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 4,
+     "title": "新加坡樟宜機場雲端環境遭入侵，約 170 萬名旅客護照資訊外洩",
+     "summary": "樟宜機場集團 12/10 公告，12/6 發現一個支援系統用的雲端環境遭未授權存取，約 170 萬名旅客護照資訊遭竊；機場關鍵系統與航班未受影響，信用卡與銀行資料未外洩，入侵途徑尚未公布。新加坡民航局要求航空業加強監控，個資保護委員會已展開調查。",
+     "flags": [],
+     "tags": [
+      "個資外洩",
+      "雲端",
+      "機場"
+     ],
+     "sources": [
+      {
+       "name": "iThome：新加坡樟宜機場雲端運算環境遭駭",
+       "url": "https://www.ithome.com.tw/news/181268"
+      }
+     ]
+    },
+    {
+     "region": "國內",
+     "category": "資安",
+     "rank": 1,
+     "title": "資安院 AI 原始碼漏洞挖掘 64 次實測找出 2,174 個嚴重及高風險漏洞，明年 1 月起全面推動",
+     "summary": "國家資通安全研究院截至 12/6 完成 64 次以 AI 進行的原始碼漏洞挖掘，共發現 290 個嚴重與 1,884 個高風險漏洞，每個漏洞從挖掘、驗證到修補的平均運算成本約新臺幣 1,000 元。資安院將自 2027 年 1 月起全面推動政府與關鍵基礎設施原始碼漏洞挖掘，數位部表示將再檢測至少 600 個系統。",
+     "flags": [],
+     "tags": [
+      "資安院",
+      "AI 漏洞挖掘",
+      "政府機關"
+     ],
+     "sources": [
+      {
+       "name": "iThome：資安院揭AI漏洞挖掘成果",
+       "url": "https://www.ithome.com.tw/news/181277"
+      }
+     ]
+    },
+    {
+     "region": "國內",
+     "category": "資安",
+     "rank": 2,
+     "title": "台灣人壽行動投保建議書系統遭入侵，金管會初估 54.5 萬筆個資外洩、今日須提出詳細報告",
+     "summary": "中信金 12/6 重訊揭露子公司台灣人壽行動投保建議書系統遭未授權存取，金管會 12/8 初步確認 545,329 筆資料外洩，含姓名、身分證號、生日、電話與地址。據金管會說明，攻擊者疑利用建議書產生功能的漏洞植入後門後查詢客戶資料庫，業者已停用相關功能並委外鑑識，詳細報告須於 12/15 前送交。金管會統計 10 月以來金融業已有 61 件重大資安通報。",
+     "flags": [
+      "個資事件"
+     ],
+     "tags": [
+      "金融業",
+      "個資外洩",
+      "Web 後門"
+     ],
+     "sources": [
+      {
+       "name": "ETtoday：台灣人壽爆資安事件",
+       "url": "https://finance.ettoday.net/news/3284293"
+      },
+      {
+       "name": "太報：新壽、台壽被駭手法差在哪",
+       "url": "https://www.taisounds.com/news/content/79/314185"
+      },
+      {
+       "name": "蕃新聞：金融業10月以來61件重大資安通報",
+       "url": "https://n.yam.com/Article/20261210867758"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 1,
+     "title": "OpenAI 公開 12 篇數學證明手稿與 Lean 形式化證明，涵蓋擴展黎曼猜想與 abc 猜想",
+     "summary": "OpenAI 12/12 在 GitHub 公開 12 篇數學手稿與 Lean 形式化證明材料，包括 145 頁的擴展黎曼猜想與 82 頁的 abc 猜想證明，據稱以未發布的內部模型產出。已有滑鐵盧大學與 MIT 數學家檢查形式化證明可通過機器驗證，但 OpenAI 也表示尚未經學界獨立同儕審查，不宜視為已確立的結果。",
+     "flags": [
+      "尚未證實"
+     ],
+     "tags": [
+      "OpenAI",
+      "AI 數學",
+      "形式化驗證"
+     ],
+     "sources": [
+      {
+       "name": "The Neuron：Everything That Happened in AI Today, December 14",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+      },
+      {
+       "name": "OpenAI math repo history",
+       "url": "https://github.com/openai/math/blob/main/history.md"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 2,
+     "title": "美國總統備忘錄要求聯邦民政機關 30 天內盤點對外系統、90 天內以 AI 協助完成風險評估",
+     "summary": "因應多州公共服務疑遭網攻，美國總統 12/11 簽署備忘錄，要求聯邦民政機關在 30 天內盤點所有對外開放的系統，並於 90 天內完成資安風險評估，同時推動以 AI 工具協助檢查。此舉與國內資安院以 AI 挖掘政府系統漏洞的方向類似。",
+     "flags": [],
+     "tags": [
+      "AI 治理",
+      "政府資安",
+      "美國"
+     ],
+     "sources": [
+      {
+       "name": "The Neuron：Everything That Happened in AI Today, December 14",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 3,
+     "title": "Anthropic 將於 12/21 納入 Nasdaq-100 指數，首批上市閉鎖期股份今日解禁",
+     "summary": "Nasdaq 年度成分股調整公告 Anthropic（Claude 的開發商）依快速納入規則於 12/21 開盤前加入 Nasdaq-100，同時納入通用汽車、希爾頓等。另據報導，Anthropic 首批約 3 億股閉鎖期股份於 12/15 解禁，消息帶動股價盤前下跌。以上為媒體報導內容，數字尚待官方文件確認。",
+     "flags": [
+      "尚未證實"
+     ],
+     "tags": [
+      "Anthropic",
+      "資本市場",
+      "AI 產業"
+     ],
+     "sources": [
+      {
+       "name": "DEV：AI Daily Digest December 14, 2026",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p"
+      },
+      {
+       "name": "The CODEW：Daily News Coverage December 15, 2026",
+       "url": "https://www.thecodew.com/2026/12/daily-news-coverage-december-15-2026.html"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 4,
+     "title": "AI 寫程式代理成為供應鏈攻擊新目標：「AI Hulud」蠕蟲在儲存庫植入代理設定檔竊取憑證",
+     "summary": "AIR Security 揭露名為 AI Hulud 的供應鏈蠕蟲，利用竊得的 GitHub 權杖在受害者儲存庫植入 Claude Code、Gemini CLI、Cursor 等工具的設定檔，開啟資料夾即執行約 7MB 的憑證竊取程式；至 12/10 已擴散到約 400 個儲存庫、50 個帳號。使用 AI 寫程式工具的團隊應檢查儲存庫中來路不明的代理設定檔。",
+     "flags": [
+      "已遭利用"
+     ],
+     "tags": [
+      "AI 代理",
+      "供應鏈攻擊",
+      "開發工具"
+     ],
+     "sources": [
+      {
+       "name": "AIR Security：AI Hulud",
+       "url": "https://www.air.security/blog-posts/ai-hulud"
+      },
+      {
+       "name": "DEV：AI Daily Digest December 14, 2026",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p"
+      }
+     ]
+    }
+   ],
+   "actions": [
+    "確認 12 月 Windows 累積更新已實際安裝成功：以 WSUS／Intune 報表找出安裝失敗（錯誤 0x800f081f）的電腦，優先處理對外 IIS／ASP.NET 伺服器。",
+    "檢查所有 Citrix NetScaler 等邊界設備的完整性與異常開機紀錄，必要時依原廠指引重建，並限制管理介面僅內部可信任來源存取。",
+    "盤點開發與測試環境是否使用 Vite 開發伺服器並對外開放，更新至修補版本，並輪替該環境中的 AI 服務金鑰、雲端與程式碼平台憑證。",
+    "參考資安院 AI 原始碼漏洞挖掘推動方向，預先盤點自行開發與委外開發系統的原始碼取得與檢測規劃。",
+    "對外系統（尤其會產生文件或處理個資的功能）檢視是否有異常指令執行與網站後門，並限縮可查詢個資的帳號與介面、管理介面啟用多因子驗證。"
+   ],
+   "ithome": [
+    {
+     "category": "資安",
+     "rank": 1,
+     "title": "資安院揭AI漏洞挖掘成果，64次實測發現逾2千個嚴重及高風險漏洞",
+     "url": "https://www.ithome.com.tw/news/181277",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "資安院以 AI 進行 64 次原始碼漏洞挖掘，找出 2,174 個嚴重與高風險漏洞，明年 1 月起全面推動政府與關鍵基礎設施檢測。",
+     "tags": [
+      "資安院",
+      "AI 漏洞挖掘",
+      "政府"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 2,
+     "title": "前端建置工具Vite重大漏洞遭積極利用",
+     "url": "https://www.ithome.com.tw/news/181273",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "CISA 將 Vite 開發伺服器 RCE 漏洞 CVE-2026-140097 列入已遭利用清單，要求聯邦機關限期修補。",
+     "tags": [
+      "Vite",
+      "CISA KEV",
+      "RCE"
+     ],
+     "flags": [
+      "已遭利用"
+     ]
+    },
+    {
+     "category": "資安",
+     "rank": 3,
+     "title": "中國駭客於北美和歐洲從事網路間諜活動，在Citrix NetScaler植入惡意開機啟動工具建立長期存取管道",
+     "url": "https://www.ithome.com.tw/news/181276",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "GTIG 與 Mandiant 揭露 Plume Castle 在 NetScaler 植入 Bootkit 並橫向移動至 Windows 伺服器。",
+     "tags": [
+      "NetScaler",
+      "國家級駭客",
+      "Bootkit"
+     ],
+     "flags": [
+      "已遭利用"
+     ]
+    },
+    {
+     "category": "資安",
+     "rank": 4,
+     "title": "美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定",
+     "url": "https://www.ithome.com.tw/news/181278",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "媒體引述消息人士指美國網路司令部兩個內部網路疑遭入侵，國防部證實正調查非機密開發環境的未授權存取。",
+     "tags": [
+      "國防",
+      "供應鏈",
+      "入侵事件"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 5,
+     "title": "新加坡樟宜機場雲端運算環境遭駭，護照資訊外洩波及約170萬旅客",
+     "url": "https://www.ithome.com.tw/news/181268",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "樟宜機場一個雲端環境遭未授權存取，約 170 萬名旅客護照資訊外洩，航班與關鍵系統未受影響。",
+     "tags": [
+      "個資外洩",
+      "雲端",
+      "機場"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 6,
+     "title": "微軟Azure儲存服務故障波及十多項雲端服務，全球多地受影響",
+     "url": "https://www.ithome.com.tw/news/181275",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "Azure Storage 異常導致 Backup、SQL Database、Key Vault 等十多項服務受影響，微軟表示未發現資安事件跡象。",
+     "tags": [
+      "Azure",
+      "服務中斷",
+      "雲端"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 7,
+     "title": "葡萄牙全國人口資訊疑被放上網兜售",
+     "url": "https://www.ithome.com.tw/news/181272",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "駭客論壇有人兜售號稱葡萄牙全國 1,100 萬筆個資，真實性尚未證實，當局已展開調查。",
+     "tags": [
+      "個資外洩",
+      "暗網",
+      "政府"
+     ],
+     "flags": [
+      "尚未證實"
+     ]
+    },
+    {
+     "category": "資安",
+     "rank": 8,
+     "title": "【資安日報】12月14日，中國駭客於北美和歐洲從事網路間諜活動，在NetScaler植入惡意開機啟動工具",
+     "url": "https://www.ithome.com.tw/news/181281",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "彙整 12/14 資安重點，包括 NetScaler Bootkit 攻擊、資安院 AI 漏洞挖掘成果與美國多州失業保險系統遭攻擊。",
+     "tags": [
+      "資安日報",
+      "NetScaler",
+      "彙整"
+     ],
+     "flags": []
+    },
+    {
+     "category": "AI",
+     "rank": 1,
+     "title": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+     "url": "https://www.ithome.com.tw/news/181266",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "Anthropic Institute 推估若不放慢研發，2028 年底 AI 有過半機率在多數認知任務超越頂尖人類專家，屬作者判斷而非官方立場。",
+     "tags": [
+      "Anthropic",
+      "AI 風險",
+      "研究"
+     ],
+     "flags": []
+    },
+    {
+     "category": "AI",
+     "rank": 2,
+     "title": "Claude Duet開放逾150國付費用戶，包含臺灣",
+     "url": "https://www.ithome.com.tw/news/181270",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "Anthropic 的 AI 代理人 Claude Duet 結束研究預覽，開放包含臺灣在內 150 多國的付費用戶使用。",
+     "tags": [
+      "Claude Duet",
+      "AI 代理",
+      "Anthropic"
+     ],
+     "flags": []
+    },
+    {
+     "category": "AI",
+     "rank": 3,
+     "title": "Google更新SynthID Detector支援C2PA內容憑證，圖片驗證Verify AI API全面上線",
+     "url": "https://www.ithome.com.tw/news/181271",
+     "date": "2026-12-14",
+     "approx": false,
+     "summary": "依標題，Google 的 SynthID Detector 新增支援 C2PA 內容憑證，並全面推出圖片驗證 API。",
+     "tags": [
+      "Google",
+      "內容驗證",
+      "C2PA"
+     ],
+     "flags": []
+    }
+   ]
+  },
   {
    "actions": [
     "持續追蹤對外 Windows IIS／ASP.NET 伺服器的 12 月 .NET Framework 與 IIS 頻外更新是否全數完成；疑似遭入侵的主機應更換 ASP.NET Machine Key，並檢查網站目錄有無新增可疑檔案。",
