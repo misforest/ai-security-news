@@ -1,6 +1,411 @@
 {
- "updatedAt": "2026-12-16T08:50:00+08:00",
+ "updatedAt": "2026-12-17T08:15:00+08:00",
  "days": [
+  {
+   "actions": [
+    "盤點機關 Oracle Database 19／21／23 版本，曝露於公網者 3 天內套用 12 月 CSPU（19.33、23.26.4），並限制資料庫連接埠與 XML DB HTTP 服務只對必要來源開放。",
+    "使用 FortiWeb 的單位立即更新至最新版本，檢查是否出現不明管理員帳號；若有入侵跡象，更換 TLS 憑證私鑰與設備內儲存的帳密。",
+    "持續確認所有 IIS 主機已修補 NemesIIS；曾使用趨勢科技合作夥伴入口網站的人員更換密碼，並留意冒名釣魚信。",
+    "ONLYOFFICE Workspace 升級至 12.9.0；SAP NetWeaver、VMware vCenter 依原廠公告修補並檢查異常登入。",
+    "訂定或更新 Copilot 等生成式 AI 產出文件的標示與使用規範，提醒同仁 AI 標記可能被移除，不能單獨作為判斷依據。"
+   ],
+   "date": "2026-12-17",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "免認證 RCE",
+      "可自動化利用"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181391"
+      },
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
+      },
+      {
+       "name": "Oracle 12 月 CSPU",
+       "url": "https://www.oracle.com/security-alerts/cspudec2026.html"
+      }
+     ],
+     "summary": "Oracle 12 月 CSPU 共 305 項修補，其中 XML DB 處理 HTTP 驗證標頭的整數下溢漏洞可讓未經驗證的遠端攻擊者經預設連接埠執行作業系統指令。受影響版本含 19.3–19.32、21.3–21.24、23.4.0–23.26.3，修補版本為 19.33 與 23.26.4；目前報導未提及已遭利用，但可被自動化利用。",
+     "tags": [
+      "Oracle",
+      "資料庫",
+      "修補"
+     ],
+     "title": "Oracle 修補資料庫重大漏洞 Oracle24Shell（CVE-2026-127507，CVSS 9.8），影響 24 年來所有版本"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181371"
+      },
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+      }
+     ],
+     "summary": "趨勢科技 12 月 15 日公告，攻擊者利用微軟 IIS 漏洞 NemesIIS（CVE-2026-142748）入侵其一台位於日本的 IIS 伺服器，外洩合作夥伴入口網站的姓名、公司、Email 與帳密。受影響密碼已全數重設，目前未發現未授權登入；臺灣等地夥伴是否受影響仍待確認。",
+     "tags": [
+      "Trend Micro",
+      "NemesIIS",
+      "IIS",
+      "資料外洩"
+     ],
+     "title": "趨勢科技證實遭 NemesIIS 漏洞入侵，合作夥伴入口網站帳密外洩"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+      },
+      {
+       "name": "stack.watch",
+       "url": "https://stack.watch/vuln/CVE-2026-142383/"
+      }
+     ],
+     "summary": "資安業者觀察到攻擊者利用 FortiWeb 路徑穿越驗證繞過漏洞（影響 8.0.5 以前版本）建立管理員帳號、竊取 TLS 私鑰與儲存的帳密，再橫向移動到內部網路。Fortinet 已釋出修補，使用 FortiWeb 的單位應立即更新並檢查異常帳號。",
+     "tags": [
+      "Fortinet",
+      "FortiWeb",
+      "WAF"
+     ],
+     "title": "剛修補的 FortiWeb 漏洞 CVE-2026-142383 已遭利用，攻擊者建立管理員帳號並竊取 TLS 金鑰"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "零時差",
+      "免認證 RCE"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
+      }
+     ],
+     "summary": "ONLYOFFICE Workspace 1.0 至 12.8.0（Linux Mono 環境）存在 ViewState 驗證漏洞，CVSS 9.8，可讓未經驗證者遠端執行指令，修補前已遭利用。CISA 已列入 KEV，要求聯邦機關 12 月 18 日前更新至 12.9.0。",
+     "tags": [
+      "ONLYOFFICE",
+      "CISA KEV"
+     ],
+     "title": "CISA 要求立即修補已遭零時差利用的 ONLYOFFICE Workspace 漏洞（CVE-2026-142119）"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "PoC 已公開"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+      },
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+      }
+     ],
+     "summary": "SAP NetWeaver 缺少身分驗證的漏洞 CVE-2026-120017 已出現攻擊，可讓未經驗證者完全控制系統；另有攻擊者在 vCenter 重大漏洞公開 5 天後即複製公開 PoC 發動攻擊，報導指出攻擊過程有 AI 輔助。",
+     "tags": [
+      "SAP",
+      "VMware",
+      "vCenter"
+     ],
+     "title": "SAP NetWeaver 滿分漏洞與 VMware vCenter 重大漏洞相繼遭利用"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "零時差",
+      "細節已公開"
+     ],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181381"
+      }
+     ],
+     "summary": "研究人員 7 月通報蘋果後未獲修補，12 月 11 日在 GitHub 公開漏洞鏈，可透過捷徑與照片檔案元件讀取、修改其他 App 的本機資料與媒體（不含鑰匙圈與健康資料），影響 iOS 15.0 至 27.3。目前未見已遭利用的報告。",
+     "tags": [
+      "Apple",
+      "iOS",
+      "行動裝置"
+     ],
+     "title": "研究人員公開 iOS 沙箱逃逸零時差漏洞鏈 hotd0g，蘋果 5 個月未修補"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 7,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+      }
+     ],
+     "summary": "三家美國大型保險公司同週揭露入侵事件，MetLife 與 Athene 涉及資料外洩；Allstate 在 SEC 申報中表示感恩節前後的服務中斷可能與 AI 驅動的攻擊有關。",
+     "tags": [
+      "保險業",
+      "資料外洩",
+      "SEC"
+     ],
+     "title": "美國保險業接連揭露資安事件：MetLife、Athene、Allstate 同週公告"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181369"
+      }
+     ],
+     "summary": "台灣國際造船 12 月 15 日發布重訊，SOC 偵測到 API 網站遭未經授權存取，已暫停對外連線並啟動防禦與系統檢查，初步評估對營運及財務無重大影響。公告未說明入侵手法與資料影響範圍。",
+     "tags": [
+      "上市櫃重訊",
+      "API 安全"
+     ],
+     "title": "台船 API 網站遭未經授權存取，緊急暫停對外連線"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      },
+      {
+       "name": "Semafor",
+       "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
+      }
+     ],
+     "summary": "三家公司揭露一家莫斯科註冊軟體公司以 AI 輔助工具與社群帳號，以非戰鬥工作為誘餌招募外籍求職者；Anthropic 表示紀錄顯示受招募者實際被送往前線，並已停用至少 12 個 Claude 帳號（Claude 為 Anthropic 開發，此處僅轉述報導）。",
+     "tags": [
+      "Anthropic",
+      "OpenAI",
+      "Meta",
+      "AI 濫用"
+     ],
+     "title": "Anthropic、OpenAI、Meta 聯合揭露俄國利用 AI 工具的欺騙性招募行動"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "OpenAI",
+       "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+      },
+      {
+       "name": "The Register",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
+      }
+     ],
+     "summary": "OpenAI 安全研究顯示其資安模型能在漏洞利用程式執行過程中即時改寫攻擊方式，使原本被認為難以利用的漏洞也可能被成功攻擊，等於縮短防守方的修補時間。",
+     "tags": [
+      "OpenAI",
+      "AI 資安",
+      "漏洞利用"
+     ],
+     "title": "OpenAI 研究：GPT-6 Cyber 可在漏洞利用執行中動態調整攻擊"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181386"
+      }
+     ],
+     "summary": "為符合歐盟 AI 法透明度要求，微軟自 11 月中起預設在 Copilot 產生的 Word、Excel、PowerPoint 檔加入中繼資料、C2PA 憑證與隱形文字浮水印，目前沒有關閉選項；標記可能被移除，因此沒有標記不代表一定是人工撰寫。",
+     "tags": [
+      "Microsoft 365",
+      "Copilot",
+      "AI 標示"
+     ],
+     "title": "微軟為 Copilot 產生或編輯的 Office 檔案加入 AI 生成標記"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/"
+      }
+     ],
+     "summary": "《華盛頓郵報》報導，美國國防部申請約 500 億美元，用於機密運算基礎設施與取得商用 AI 服務。",
+     "tags": [
+      "政府",
+      "AI 算力"
+     ],
+     "title": "美國國防部申請約 500 億美元擴充 AI 算力"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Semafor",
+       "url": "https://www.semafor.com/article/12/15/2026/trump-rejects-calls-for-global-ai-regulatory-body"
+      },
+      {
+       "name": "Gizmodo",
+       "url": "https://gizmodo.com/trump-rejects-global-ai-overregulation-but-joint-ai-guardrails-with-china-still-on-table-2000853115"
+      }
+     ],
+     "summary": "川普表示反對國際間的 AI 過度監管與全球監管機構，但與中國就特定 AI 安全防護措施的對話仍可能在川習會前進行。",
+     "tags": [
+      "AI 監管",
+      "國際"
+     ],
+     "title": "川普在 G20 反對成立全球 AI 監管機構，美中較窄範圍的 AI 安全協議仍在討論"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+      }
+     ],
+     "summary": "Anthropic 12 月報告估計自 2025 年以來 AI 每年為美國勞動生產力成長增加約 0.3 至 1 個百分點，目前未看到對薪資或失業率的明確影響（Claude 為 Anthropic 開發，此處僅轉述報告）。",
+     "tags": [
+      "Anthropic",
+      "勞動市場"
+     ],
+     "title": "Anthropic 經濟指數：AI 帶動美國勞動生產力成長，但尚未反映在薪資"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-16",
+     "flags": [
+      "免認證 RCE"
+     ],
+     "rank": 1,
+     "summary": "Oracle 12 月更新修補 XML DB 免認證遠端執行程式碼漏洞，影響 2002 年以來所有資料庫版本。",
+     "tags": [
+      "Oracle",
+      "資料庫"
+     ],
+     "title": "Oracle修補資料庫重大漏洞Oracle24Shell，影響24年前至今的所有版本",
+     "url": "https://www.ithome.com.tw/news/181391"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-16",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "summary": "趨勢科技一台日本 IIS 伺服器遭 NemesIIS 入侵，合作夥伴入口網站帳密外洩並已全面重設。",
+     "tags": [
+      "Trend Micro",
+      "IIS",
+      "資料外洩"
+     ],
+     "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
+     "url": "https://www.ithome.com.tw/news/181371"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-16",
+     "flags": [
+      "零時差"
+     ],
+     "rank": 3,
+     "summary": "研究人員公開可讀寫其他 App 資料的 iOS 沙箱逃逸漏洞鏈，影響 iOS 15 至 27.3。",
+     "tags": [
+      "Apple",
+      "iOS"
+     ],
+     "title": "蘋果遲未修補，研究人員公開iOS沙箱逃逸零時差漏洞",
+     "url": "https://www.ithome.com.tw/news/181381"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-16",
+     "flags": [],
+     "rank": 4,
+     "summary": "台船發布重訊，API 網站遭未授權存取後暫停對外連線，初估對營運無重大影響。",
+     "tags": [
+      "上市櫃重訊",
+      "API 安全"
+     ],
+     "title": "台船API網站遭駭客未經授權存取，緊急暫停對外連線",
+     "url": "https://www.ithome.com.tw/news/181369"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-16",
+     "flags": [],
+     "rank": 1,
+     "summary": "微軟為符合歐盟 AI 法，預設在 Copilot 產生的 Office 檔案加入中繼資料、C2PA 與隱形浮水印。",
+     "tags": [
+      "Microsoft 365",
+      "Copilot",
+      "AI 標示"
+     ],
+     "title": "微軟為Office檔案加入Copilot AI生成識別標記",
+     "url": "https://www.ithome.com.tw/news/181386"
+    }
+   ],
+   "updatedAt": "2026-12-17T08:15:00+08:00"
+  },
   {
    "actions": [
     "對外 IIS／ASP.NET 主機確認已安裝 12 月安全性更新（NemesIIS CVE-2026-142748、IIS CVE-2026-105519），更新後輪替 machineKey 並檢查是否有 Web Shell 或異常 aspx 檔。",
