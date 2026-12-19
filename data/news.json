@@ -1,45 +1,521 @@
 {
- "updatedAt": "2026-12-18T08:20:00+08:00",
+ "updatedAt": "2026-12-19T08:35:00+08:00",
  "days": [
   {
-   "date": "2026-12-18",
-   "updatedAt": "2026-12-18T08:20:00+08:00",
+   "actions": [
+    "比對 CISA 12/16 新增的 22 個 KEV 項目：優先確認 FortiWeb（CVE-2026-142383）與 Windows（CVE-2026-145705）已修補，其餘產品（思科、Veeam、SAP 等）依資產清冊逐一確認。",
+    "使用 Drupal、PingAM、SAP NetWeaver 的系統立即套用原廠修補，並檢查是否有異常管理者登入或新增帳號。",
+    "檢視委外廠商代管的系統（人資、報名、售票、會員等）之存取控管、廠商帳號與日誌保存，並確認個資外洩通報流程與聯絡窗口。",
+    "針對 AD 進行設定健檢（特權群組、委派、服務帳號），並盤點 IT 服務商與電信業者的遠端存取權限，落實最小權限與多因子驗證。",
+    "導入 AI 代理工具時，技能與套件固定版本並先在隔離環境測試；Node.js 與 PHP 對外服務排定更新。"
+   ],
+   "date": "2026-12-19",
    "items": [
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 1,
-     "title": "Cisco ASA 與 FTD 防火牆重大漏洞已遭積極利用，美國 CISA 示警",
-     "summary": "思科修補一個影響 ASA 與 Firepower Threat Defense（FTD）系列防火牆的重大漏洞，並證實已有攻擊者實際利用；美國 CISA 也已將其列為已遭利用漏洞。邊界防火牆一旦失守可能成為入侵內網的跳板，使用相關設備的單位應優先確認版本並套用修補。",
      "flags": [
       "已遭利用"
      ],
-     "tags": [
-      "Cisco",
-      "防火牆",
-      "邊界設備"
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181468"
+      }
      ],
+     "summary": "美國 CISA 於 12 月 16 日把 22 個已遭實際利用的漏洞列入已知遭利用漏洞（KEV）目錄，涵蓋思科、Fortinet、Veeam、SAP 等廠商產品，其中包括 FortiWeb 路徑遍歷漏洞 CVE-2026-142383 與 Windows 漏洞 CVE-2026-145705。多數項目要求聯邦機關在 12 月 19 日前修補，使用 Fortinet 與 Windows 的機關應優先比對清單。",
+     "tags": [
+      "CISA KEV",
+      "Fortinet",
+      "Microsoft"
+     ],
+     "title": "CISA 一次將 22 個已遭利用漏洞列入 KEV，含 Fortinet FortiWeb 與 Windows 漏洞"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "免認證"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+      }
+     ],
+     "summary": "SAP 11 月修補的 NetWeaver AS ABAP 驗證繞過漏洞（CVSS 10.0）可透過偽造 SAML 回應以高權限帳號登入。資安業者 Onapsis 觀察到 12 月第二週起出現自動化利用，CISA 已列入 KEV；使用 SAP 系統的單位應確認 11 月修補已套用。",
+     "tags": [
+      "SAP",
+      "驗證繞過"
+     ],
+     "title": "SAP NetWeaver 滿分漏洞 CVE-2026-120017 修補一個月後遭自動化攻擊"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181471"
+      }
+     ],
+     "summary": "CISA 12 月 17 日將 Drupal 核心漏洞 CVE-2026-154269 與 PingAM 漏洞 CVE-2026-133146 列為已遭利用，要求聯邦機關限期修補。以 Drupal 架設網站或使用 PingAM 做身分驗證的單位應盡速更新。",
+     "tags": [
+      "Drupal",
+      "PingAM",
+      "CISA KEV"
+     ],
+     "title": "Drupal 核心與 Ping Identity PingAM 漏洞遭利用，CISA 列入 KEV"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+      }
+     ],
+     "summary": "Bloom Security 搶註 AI 代理技能中已失效的套件名稱並放上無害測試套件，結果多家大型企業的代理在 48 小時內下載超過 20 萬次。研究指出上萬個技能引用失效套件，建議固定版本並先在隔離環境測試；本次為研究測試，未見惡意利用。",
+     "tags": [
+      "AI代理",
+      "供應鏈攻擊"
+     ],
+     "title": "AI 代理技能套件出現「rotsquatting」供應鏈風險，研究者 48 小時內被下載逾 20 萬次"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+      }
+     ],
+     "summary": "Keenadu 後門內建在部分低價平板的韌體與預裝 App 中，防毒與回復原廠設定都無法清除。德國 BSI 接管其控制伺服器並透過惡意程式本身推送警告，建議受影響裝置停止使用，直到更新乾淨韌體或更換設備。",
+     "tags": [
+      "Android",
+      "後門",
+      "IoT"
+     ],
+     "title": "德國 BSI 接管 Keenadu 安卓後門的中繼站，直接向受害平板推送警告"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181462"
+      }
+     ],
+     "summary": "Node.js 26 的 JSON.parse() 存在重大漏洞，遠端攻擊者不需登入就能讓應用程式中斷，官方已釋出修補版本。以 Node.js 開發對外 API 的系統應盡快升級。",
+     "tags": [
+      "Node.js",
+      "DoS"
+     ],
+     "title": "Node.js 26 JSON 解析重大漏洞，遠端免登入即可使服務當機"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "個資外洩"
+     ],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181460"
+      }
+     ],
+     "summary": "四家上市公司 12 月 17 日晚間發布重大訊息，事件涉及委外人資系統、活動平臺與委外營運的售票系統遭未授權存取；和泰約 3,117 筆車主姓名、手機與車牌可能受影響。凸顯委外廠商系統的存取控管與個資保護需一併納管。",
+     "tags": [
+      "個資外洩",
+      "委外資安"
+     ],
+     "title": "大同、和泰、寬宏藝術、台智雲同日揭露資安事故，多起涉及委外系統"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181485"
+      }
+     ],
+     "summary": "TeamT5 統計 2026 年 88 國共 474 起攻擊行動，臺灣以 193 起最多，政府是最常被鎖定的組織類別；攻擊者常利用 IT 服務商與電信業者的權限入侵下游，該公司對數十個臺灣機關與企業做 AD 檢測也全數發現設定問題。",
+     "tags": [
+      "TeamT5",
+      "APT",
+      "AD安全"
+     ],
+     "title": "TeamT5 亞太威脅報告：臺灣遭鎖定 193 起居首，政府為最常見目標"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+      }
+     ],
+     "summary": "Microsoft 與 Amazon 加入 9 月由 Google、Anthropic、OpenAI 等業者簽署的非約束性 AI 安全協議，內容包括設置內部安全團隊、獨立稽核與董事會監督。原簽署業者須在年底前公布內控計畫。",
+     "tags": [
+      "AI治理",
+      "美國"
+     ],
+     "title": "Microsoft 與 Amazon 加入白宮自願性 AI 安全承諾"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Mistral AI",
+       "url": "https://mistral.ai/news/mistral-5/"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+      }
+     ],
+     "summary": "法國 Mistral 推出兩款開放權重模型，表示是與 Nvidia 合作從頭預訓練，其中較小的 Nano 可在單張 H100 上執行，Flash 鎖定與中國開源模型競爭。各媒體報導的參數規模說法不一，實際規格以官方文件為準。",
+     "tags": [
+      "開放權重",
+      "Mistral",
+      "LLM"
+     ],
+     "title": "Mistral 發表新一代開放權重模型 Mistral 5 Flash 與 Nano"
+    },
+    {
+     "category": "AI",
+     "flags": [
+      "尚未證實"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261216/1f8fc6d3e30642b1bacd2bdd45ca2200/c.html"
+      },
+      {
+       "name": "AP via Millennium Post",
+       "url": "https://www.millenniumpost.in/world/trump-tells-xi-us-is-willing-to-export-more-chips-to-china-687209"
+      }
+     ],
+     "summary": "根據中方新聞稿，美國總統川普在 G20 期間向習近平表示美國願意出口更多運算晶片給中國；白宮未回應，具體晶片種類與出口管制是否調整都未說明。此事可能影響 AI 晶片供應鏈，後續仍待官方說明。",
+     "tags": [
+      "AI晶片",
+      "出口管制"
+     ],
+     "title": "美方據報向中方表示願出口更多運算晶片，細節未公布"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+      }
+     ],
+     "summary": "Anthropic（Claude 的開發公司）推出測試版 Quick Write，可在多數桌面 App 與網站以語音輸入文字並草擬回覆，語音模式也能在對話中同時執行建立簡報等任務。據報導，目前尚未開放 Team 與 Enterprise 方案。",
+     "tags": [
+      "Anthropic",
+      "語音AI"
+     ],
+     "title": "Anthropic 推出 Claude Quick Write 語音輸入，語音模式可同步執行任務"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181478"
+      }
+     ],
+     "summary": "Apple 開發工具 Xcode 正式整合 GitHub Copilot，開發者可在 Xcode 中選用多家 AI 程式助理。",
+     "tags": [
+      "AI程式開發",
+      "GitHub Copilot"
+     ],
+     "title": "Apple Xcode 繼 Claude 與 Codex 後正式整合 GitHub Copilot"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Google Blog",
+       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      }
+     ],
+     "summary": "Google 發表可在本機執行的醫療 AI 檢索模型，涵蓋醫學影像、臨床紀錄與細胞資料，小型版本可離線運作，適合資料不能外送的醫療場域。",
+     "tags": [
+      "醫療AI",
+      "開放模型"
+     ],
+     "title": "Google 推出醫療用開放嵌入模型 EmbeddingGemma for Biomedicine"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181456"
+      }
+     ],
+     "summary": "臺北榮總啟用 B300 GPU 二號雲專供大型模型訓練，原 A100 一號雲負責日常臨床 AI 應用，並與中華電信合作發展心臟衰竭多模態醫療 AI，為公部門自建 AI 算力的案例。",
+     "tags": [
+      "醫療AI",
+      "公部門",
+      "GPU"
+     ],
+     "title": "臺北榮總以 16 張 B300 GPU 建置二號雲，雙雲分工 AI 研發與臨床應用"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-18",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "summary": "CISA 把 22 個已遭利用漏洞列入 KEV，包括 FortiWeb 與 Windows 漏洞，多數要求聯邦機關 12 月 19 日前修補。",
+     "tags": [
+      "CISA KEV",
+      "Fortinet",
+      "微軟"
+     ],
+     "title": "美國CISA警告22個漏洞遭積極利用，涵蓋思科、Fortinet、Veeam、SAP等廠商的產品",
+     "url": "https://www.ithome.com.tw/news/181468"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-18",
+     "flags": [],
+     "rank": 2,
+     "summary": "TeamT5 統計臺灣遭鎖定 193 起居亞太之首，政府為最常見目標，攻擊者常經由 IT 服務商與電信業者入侵。",
+     "tags": [
+      "TeamT5",
+      "臺灣",
+      "供應鏈攻擊"
+     ],
+     "title": "TeamT5解析2026亞太資安威脅，AI加快攻擊，IT與電信供應鏈成跳板",
+     "url": "https://www.ithome.com.tw/news/181485"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-18",
+     "flags": [
+      "個資外洩"
+     ],
+     "rank": 3,
+     "summary": "四家上市公司同日公告資安事故，涉及委外人資系統、活動平臺與售票系統遭未授權存取。",
+     "tags": [
+      "個資外洩",
+      "委外資安"
+     ],
+     "title": "大同、和泰、寬宏藝術、台智雲揭露資安事故",
+     "url": "https://www.ithome.com.tw/news/181460"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-18",
+     "flags": [],
+     "rank": 4,
+     "summary": "PHP 8.2 到 8.6 各分支更新修補 15 個漏洞，其中 mod_php 兩個重大漏洞只影響以 Apache 模組執行 PHP 的環境。",
+     "tags": [
+      "PHP",
+      "Apache"
+     ],
+     "title": "PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
+     "url": "https://www.ithome.com.tw/news/181465"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-18",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 5,
+     "summary": "CISA 將 Drupal 核心、Barracuda ESG 與 PingAM 的漏洞列為已遭利用並要求限期修補。",
+     "tags": [
+      "Drupal",
+      "Barracuda",
+      "CISA KEV"
+     ],
+     "title": "Drupal核心、Barracuda郵件安全閘道與PingAM漏洞遭利用，CISA列入KEV目錄",
+     "url": "https://www.ithome.com.tw/news/181471"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-18",
+     "flags": [],
+     "rank": 6,
+     "summary": "Node.js 26 的 JSON.parse() 有重大漏洞，遠端免登入即可造成服務中斷，已有修補版本。",
+     "tags": [
+      "Node.js",
+      "JavaScript"
+     ],
+     "title": "Node.js 26解析JSON有重大漏洞，遠端攻擊者無須登入就能使應用程式當機",
+     "url": "https://www.ithome.com.tw/news/181462"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-18",
+     "flags": [],
+     "rank": 7,
+     "summary": "MITRE 首度將 KEV 與 EPSS 納入 CWE Top 25 評分，XSS 仍居第一。",
+     "tags": [
+      "CWE Top 25",
+      "安全開發"
+     ],
+     "title": "MITRE公布2026年CWE Top 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算",
+     "url": "https://www.ithome.com.tw/news/181487"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-18",
+     "flags": [],
+     "rank": 8,
+     "summary": "1Password 自動填入功能被發現漏洞，惡意網頁可在使用者未點擊下推算個資。",
+     "tags": [
+      "1Password",
+      "密碼管理"
+     ],
+     "title": "密碼管理工具1Password自動填入功能藏漏洞，惡意網頁無須使用者點擊即可推算個資",
+     "url": "https://www.ithome.com.tw/news/181479"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-18",
+     "flags": [],
+     "rank": 1,
+     "summary": "本期介紹華納兄弟探索以共用架構加速 AI 代理開發，並整理國內外 AI 政策與模型動態。",
+     "tags": [
+      "AI代理",
+      "AI趨勢周報"
+     ],
+     "title": "AI趨勢周報第296期：從100天縮短至數天！華納兄弟集團靠共用架構加速AI代理開發",
+     "url": "https://www.ithome.com.tw/news/181480"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-18",
+     "flags": [],
+     "rank": 2,
+     "summary": "Apple Xcode 繼 Claude 與 Codex 後正式整合 GitHub Copilot。",
+     "tags": [
+      "Xcode",
+      "AI程式開發"
+     ],
+     "title": "繼Claude與Codex之後，Apple Xcode正式整合GitHub Copilot",
+     "url": "https://www.ithome.com.tw/news/181478"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-18",
+     "flags": [],
+     "rank": 3,
+     "summary": "新的 AI 用水足跡算法指出，AI 任務耗水約七成來自發電，冷卻僅約兩成。",
+     "tags": [
+      "AI永續",
+      "資料中心"
+     ],
+     "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
+     "url": "https://www.ithome.com.tw/news/181483"
+    }
+   ],
+   "updatedAt": "2026-12-19T08:35:00+08:00"
+  },
+  {
+   "actions": [
+    "使用 Cisco ASA／FTD 防火牆的單位立即確認版本並套用原廠修補，檢查管理介面是否對外曝露及有無異常設定或帳號。",
+    "Linux 伺服器與容器主機排定核心更新（優先處理對外服務與多租戶容器環境），更新後重新開機使新核心生效。",
+    "Microsoft 365 管理者：檢視 DMARC 彙總報告、為外寄網域啟用 DKIM，並在確認合法來源後逐步將 DMARC 調為 quarantine／reject；另在 2027/1/21 前於系統管理中心明確設定 Copilot「AI 供應商」可用範圍。",
+    "持續確認所有 IIS／ASP.NET 主機已修補 NemesIIS，並檢查是否殘留 Web Shell；老舊或非必要的對外主機考慮下線。",
+    "使用 PHP、Barracuda ESG 或 Redis 相關套件的系統：套用 12/17 PHP 安全更新、確認 ESG 修補已套用，Redis 套件與映像暫時固定在 12/14 以前版本。"
+   ],
+   "date": "2026-12-18",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181412"
       }
-     ]
+     ],
+     "summary": "思科修補一個影響 ASA 與 Firepower Threat Defense（FTD）系列防火牆的重大漏洞，並證實已有攻擊者實際利用；美國 CISA 也已將其列為已遭利用漏洞。邊界防火牆一旦失守可能成為入侵內網的跳板，使用相關設備的單位應優先確認版本並套用修補。",
+     "tags": [
+      "Cisco",
+      "防火牆",
+      "邊界設備"
+     ],
+     "title": "Cisco ASA 與 FTD 防火牆重大漏洞已遭積極利用，美國 CISA 示警"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 2,
-     "title": "Linux 核心漏洞遭攻擊者鎖定，CISA 要求聯邦機關 3 天內修補並完成鑑識；另揭露存在近 8 年的提權漏洞 Dirty Wrap",
-     "summary": "美國 CISA 指出一個 Linux 核心漏洞已成為攻擊目標，要求聯邦機關 3 天內修補並進行鑑識檢查。同日研究人員也揭露存在近 8 年的 Linux 核心權限提升漏洞 Dirty Wrap，可能讓攻擊者突破 Docker 容器。兩者細節以原廠與發行版公告為準。",
      "flags": [
       "已遭利用"
      ],
-     "tags": [
-      "Linux",
-      "核心漏洞",
-      "容器"
-     ],
+     "rank": 2,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome：CISA 要求 3 天內修補",
@@ -49,22 +525,22 @@
        "name": "iThome：Dirty Wrap",
        "url": "https://www.ithome.com.tw/news/181417"
       }
-     ]
+     ],
+     "summary": "美國 CISA 指出一個 Linux 核心漏洞已成為攻擊目標，要求聯邦機關 3 天內修補並進行鑑識檢查。同日研究人員也揭露存在近 8 年的 Linux 核心權限提升漏洞 Dirty Wrap，可能讓攻擊者突破 Docker 容器。兩者細節以原廠與發行版公告為準。",
+     "tags": [
+      "Linux",
+      "核心漏洞",
+      "容器"
+     ],
+     "title": "Linux 核心漏洞遭攻擊者鎖定，CISA 要求聯邦機關 3 天內修補並完成鑑識；另揭露存在近 8 年的提權漏洞 Dirty Wrap"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 3,
-     "title": "微軟漏洞攻擊持續擴散：法國財政部國庫總署遭入侵，美國司法部老舊警報伺服器傳經 NemesIIS 遭駭",
-     "summary": "法國財政部國庫總署證實遭攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線。另據 Forbes 引述研究人員，美國司法部一台部署在 AWS GovCloud 的老舊緊急警報伺服器疑遭利用 IIS 漏洞 NemesIIS（CVE-2026-142748）入侵，可能外洩員工電話與簡訊資料；司法部尚未證實外洩範圍。",
      "flags": [
       "已遭利用"
      ],
-     "tags": [
-      "IIS",
-      "NemesIIS",
-      "政府機關"
-     ],
+     "rank": 3,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome：法國國庫總署遭駭",
@@ -74,505 +550,506 @@
        "name": "GBHackers",
        "url": "https://gbhackers.com/ai-powered-hackers-breach-u-s-justice-department/"
       }
-     ]
+     ],
+     "summary": "法國財政部國庫總署證實遭攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線。另據 Forbes 引述研究人員，美國司法部一台部署在 AWS GovCloud 的老舊緊急警報伺服器疑遭利用 IIS 漏洞 NemesIIS（CVE-2026-142748）入侵，可能外洩員工電話與簡訊資料；司法部尚未證實外洩範圍。",
+     "tags": [
+      "IIS",
+      "NemesIIS",
+      "政府機關"
+     ],
+     "title": "微軟漏洞攻擊持續擴散：法國財政部國庫總署遭入侵，美國司法部老舊警報伺服器傳經 NemesIIS 遭駭"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 4,
-     "title": "Microsoft 365 郵件驗證漏洞 SoftSeal 遭濫用，釣魚信通過 SPF／DMARC 冒用逾百個品牌",
-     "summary": "Guardio 揭露攻擊者利用 Microsoft 365 郵件驗證缺陷 SoftSeal，以真實企業網域寄出可通過 SPF 與 DMARC 檢查的釣魚郵件，約兩個月內觀測到逾 5 萬封、冒用 101 個品牌。微軟已於 12 月 6 日在服務端部署緩解（公告 ADV260002），用戶不需自行修補，但建議檢視 DMARC 報告、外寄郵件加上 DKIM，並逐步把 DMARC 政策調為隔離或拒收。",
      "flags": [],
-     "tags": [
-      "Microsoft 365",
-      "郵件安全",
-      "釣魚"
-     ],
+     "rank": 4,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181364"
       }
-     ]
+     ],
+     "summary": "Guardio 揭露攻擊者利用 Microsoft 365 郵件驗證缺陷 SoftSeal，以真實企業網域寄出可通過 SPF 與 DMARC 檢查的釣魚郵件，約兩個月內觀測到逾 5 萬封、冒用 101 個品牌。微軟已於 12 月 6 日在服務端部署緩解（公告 ADV260002），用戶不需自行修補，但建議檢視 DMARC 報告、外寄郵件加上 DKIM，並逐步把 DMARC 政策調為隔離或拒收。",
+     "tags": [
+      "Microsoft 365",
+      "郵件安全",
+      "釣魚"
+     ],
+     "title": "Microsoft 365 郵件驗證漏洞 SoftSeal 遭濫用，釣魚信通過 SPF／DMARC 冒用逾百個品牌"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 5,
-     "title": "Redis 工程師 GitHub 帳號遭盜用，9 個儲存庫被植入竊密工作流程，簽章私鑰恐外洩",
-     "summary": "攻擊者先入侵 Redis 測試結果服務取得憑證，再盜用兩名工程師的 GitHub 帳號，在 RediSearch、RedisJSON 等至少 9 個公開儲存庫植入竊取 CI/CD 機密的 GitHub Actions；Redis 也證實 26 個入門級資料庫的備份遭竊。目前未發現遭竄改的發行版本，但 Redis 建議暫停自動更新，將套件、容器映像與 Helm Chart 固定在 12 月 14 日以前的版本。",
      "flags": [],
-     "tags": [
-      "供應鏈攻擊",
-      "GitHub",
-      "Redis"
-     ],
+     "rank": 5,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181450"
       }
-     ]
+     ],
+     "summary": "攻擊者先入侵 Redis 測試結果服務取得憑證，再盜用兩名工程師的 GitHub 帳號，在 RediSearch、RedisJSON 等至少 9 個公開儲存庫植入竊取 CI/CD 機密的 GitHub Actions；Redis 也證實 26 個入門級資料庫的備份遭竊。目前未發現遭竄改的發行版本，但 Redis 建議暫停自動更新，將套件、容器映像與 Helm Chart 固定在 12 月 14 日以前的版本。",
+     "tags": [
+      "供應鏈攻擊",
+      "GitHub",
+      "Redis"
+     ],
+     "title": "Redis 工程師 GitHub 帳號遭盜用，9 個儲存庫被植入竊密工作流程，簽章私鑰恐外洩"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 6,
-     "title": "Barracuda Email Security Gateway 指令注入零時差漏洞遭利用",
-     "summary": "資安媒體報導 Barracuda 郵件安全閘道器存在指令注入漏洞（CVE-2026-151754），攻擊者可取得 root 權限遠端執行程式，已有實際利用。原廠已釋出修補（BNSF-40690，或升級至 9.4.0.033），使用者應確認設備已自動套用並檢查入侵跡象。",
      "flags": [
       "已遭利用",
       "零時差"
      ],
-     "tags": [
-      "Barracuda",
-      "郵件閘道",
-      "邊界設備"
-     ],
+     "rank": 6,
+     "region": "國外",
      "sources": [
       {
        "name": "SecurityOnline",
        "url": "https://securityonline.info/barracuda-esg-command-injection-cve-2026-151754/"
       }
-     ]
+     ],
+     "summary": "資安媒體報導 Barracuda 郵件安全閘道器存在指令注入漏洞（CVE-2026-151754），攻擊者可取得 root 權限遠端執行程式，已有實際利用。原廠已釋出修補（BNSF-40690，或升級至 9.4.0.033），使用者應確認設備已自動套用並檢查入侵跡象。",
+     "tags": [
+      "Barracuda",
+      "郵件閘道",
+      "邊界設備"
+     ],
+     "title": "Barracuda Email Security Gateway 指令注入零時差漏洞遭利用"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 7,
-     "title": "PHP 於 12 月 17 日晚間發布所有支援版本的重大安全更新",
-     "summary": "PHP 團隊預告並於台灣時間 12 月 17 日晚間發布安全更新，涵蓋所有仍受支援的版本，其中最嚴重的漏洞屬重大等級，但僅影響非預設或較少見的部署方式。考量先前 PHP2Shell 揭露後迅速出現大規模掃描，建議盡快更新。",
      "flags": [],
-     "tags": [
-      "PHP",
-      "網站",
-      "修補"
-     ],
+     "rank": 7,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181432"
       }
-     ]
+     ],
+     "summary": "PHP 團隊預告並於台灣時間 12 月 17 日晚間發布安全更新，涵蓋所有仍受支援的版本，其中最嚴重的漏洞屬重大等級，但僅影響非預設或較少見的部署方式。考量先前 PHP2Shell 揭露後迅速出現大規模掃描，建議盡快更新。",
+     "tags": [
+      "PHP",
+      "網站",
+      "修補"
+     ],
+     "title": "PHP 於 12 月 17 日晚間發布所有支援版本的重大安全更新"
     },
     {
-     "region": "國內",
      "category": "資安",
-     "rank": 1,
-     "title": "宏碁資訊代管售票系統確認會員個資外洩；科科科技子公司瑞奧後臺遭攻擊",
-     "summary": "宏碁資訊（6811）發布重訊，客戶售票平臺遭攻擊者利用近期公開的微軟漏洞入侵，會員姓名、身分證字號、電子郵件、地址、生日等資料外洩，未涉及信用卡資料。科科科技-KY（6950）也公告子公司瑞奧後臺 12 月 16 日遭攻擊，部分使用者資料遭未授權存取；兩家公司均表示對財務業務無重大影響。",
      "flags": [
       "個資外洩"
      ],
-     "tags": [
-      "上市櫃重訊",
-      "個資",
-      "微軟漏洞"
-     ],
+     "rank": 1,
+     "region": "國內",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181423"
       }
-     ]
+     ],
+     "summary": "宏碁資訊（6811）發布重訊，客戶售票平臺遭攻擊者利用近期公開的微軟漏洞入侵，會員姓名、身分證字號、電子郵件、地址、生日等資料外洩，未涉及信用卡資料。科科科技-KY（6950）也公告子公司瑞奧後臺 12 月 16 日遭攻擊，部分使用者資料遭未授權存取；兩家公司均表示對財務業務無重大影響。",
+     "tags": [
+      "上市櫃重訊",
+      "個資",
+      "微軟漏洞"
+     ],
+     "title": "宏碁資訊代管售票系統確認會員個資外洩；科科科技子公司瑞奧後臺遭攻擊"
     },
     {
-     "region": "國內",
      "category": "資安",
-     "rank": 2,
-     "title": "臺灣期交所修訂期貨商資安檢查機制，強化三項防護要求",
-     "summary": "臺灣期貨交易所修訂期貨商的資安檢查機制，新增或強化三項資安防護要求，金融周邊單位的資安查核標準持續提高。",
      "flags": [],
-     "tags": [
-      "金融業",
-      "資安查核"
-     ],
+     "rank": 2,
+     "region": "國內",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181395"
       }
-     ]
+     ],
+     "summary": "臺灣期貨交易所修訂期貨商的資安檢查機制，新增或強化三項資安防護要求，金融周邊單位的資安查核標準持續提高。",
+     "tags": [
+      "金融業",
+      "資安查核"
+     ],
+     "title": "臺灣期交所修訂期貨商資安檢查機制，強化三項防護要求"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 1,
-     "title": "Google 推出前沿資安模型 Gemini Titanium，初期只開放審核過的合作夥伴",
-     "summary": "Google 發表專攻資安工作的前沿模型 Gemini Titanium，能協助找漏洞、寫利用程式、滲透測試與產生修補，初期透過「Fairwind Beacon」層級只開放給經審核的夥伴。Google 稱 5 名外部研究人員 48 小時內找到逾百個零時差漏洞，正進行負責任揭露，與 Anthropic、OpenAI 的資安模型正面競爭。",
      "flags": [],
-     "tags": [
-      "Google",
-      "資安模型",
-      "AI 資安"
-     ],
+     "rank": 1,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181406"
       }
-     ]
+     ],
+     "summary": "Google 發表專攻資安工作的前沿模型 Gemini Titanium，能協助找漏洞、寫利用程式、滲透測試與產生修補，初期透過「Fairwind Beacon」層級只開放給經審核的夥伴。Google 稱 5 名外部研究人員 48 小時內找到逾百個零時差漏洞，正進行負責任揭露，與 Anthropic、OpenAI 的資安模型正面競爭。",
+     "tags": [
+      "Google",
+      "資安模型",
+      "AI 資安"
+     ],
+     "title": "Google 推出前沿資安模型 Gemini Titanium，初期只開放審核過的合作夥伴"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 2,
-     "title": "Microsoft 365 Copilot 將於 2027 年 1 月 21 日預設開放 Grok 等外部模型，管理者需事先設定",
-     "summary": "依微軟訊息中心公告，未設定「AI 供應商」選項的組織，將於 2027 年 1 月 21 日自動改為「所有使用者」可用，Grok 需按用量計費，歐盟與 EFTA 租戶不適用。Copilot Cowork 也新增外寄郵件需逐封核准或封鎖對外寄送的設定。",
      "flags": [],
-     "tags": [
-      "Microsoft 365",
-      "Copilot",
-      "AI 治理"
-     ],
+     "rank": 2,
+     "region": "國外",
      "sources": [
       {
        "name": "Hello Growth（整理微軟訊息中心公告）",
        "url": "https://hellogrowth.ai/en/blog/ai-news-december-2026"
       }
-     ]
+     ],
+     "summary": "依微軟訊息中心公告，未設定「AI 供應商」選項的組織，將於 2027 年 1 月 21 日自動改為「所有使用者」可用，Grok 需按用量計費，歐盟與 EFTA 租戶不適用。Copilot Cowork 也新增外寄郵件需逐封核准或封鎖對外寄送的設定。",
+     "tags": [
+      "Microsoft 365",
+      "Copilot",
+      "AI 治理"
+     ],
+     "title": "Microsoft 365 Copilot 將於 2027 年 1 月 21 日預設開放 Grok 等外部模型，管理者需事先設定"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 3,
-     "title": "Anthropic 推出 Claude Conjectures，公開 AI 產生的生物學假說目錄並提供最高 1 億美元研究補助",
-     "summary": "據報導，Anthropic 公開由 Claude 代理產生、尚未經同儕審查的生物學候選發現目錄，並提供最高 1 億美元補助讓科學家實驗驗證。Claude 為 Anthropic 開發，此處僅轉述報導內容。",
      "flags": [],
-     "tags": [
-      "Anthropic",
-      "AI 科研",
-      "生物"
-     ],
+     "rank": 3,
+     "region": "國外",
      "sources": [
       {
        "name": "AI News Brief",
        "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-17-anthropic-conjectures-grok-lawsuit-openai-speaker-delay/"
       }
-     ]
+     ],
+     "summary": "據報導，Anthropic 公開由 Claude 代理產生、尚未經同儕審查的生物學候選發現目錄，並提供最高 1 億美元補助讓科學家實驗驗證。Claude 為 Anthropic 開發，此處僅轉述報導內容。",
+     "tags": [
+      "Anthropic",
+      "AI 科研",
+      "生物"
+     ],
+     "title": "Anthropic 推出 Claude Conjectures，公開 AI 產生的生物學假說目錄並提供最高 1 億美元研究補助"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 4,
-     "title": "美國 4 州聯手控告美中 AI 業者，要求引進獨立安全監督機制",
-     "summary": "美國 4 個州聯合對美國與中國的 AI 大型業者提起訴訟，要求導入獨立的安全監督機制。各州訴求與被告細節以後續報導與法院文件為準。",
      "flags": [],
-     "tags": [
-      "AI 監管",
-      "訴訟",
-      "美國"
-     ],
+     "rank": 4,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181421"
       }
-     ]
+     ],
+     "summary": "美國 4 個州聯合對美國與中國的 AI 大型業者提起訴訟，要求導入獨立的安全監督機制。各州訴求與被告細節以後續報導與法院文件為準。",
+     "tags": [
+      "AI 監管",
+      "訴訟",
+      "美國"
+     ],
+     "title": "美國 4 州聯手控告美中 AI 業者，要求引進獨立安全監督機制"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 5,
-     "title": "Anthropic 與 Arm 合作擴展 AI 代理人硬體標準 MHS",
-     "summary": "Anthropic 與 Arm 宣布擴展模型硬體標準（MHS），加入網路功能並整合物聯網與智慧裝置，讓 AI 代理人可操作更多感測器、醫療器材與機器人；Infineon、NXP、AWS、Oracle 等參與，目前為研究預覽並預計開源。Claude 為 Anthropic 開發，此處僅轉述報導內容。",
      "flags": [],
-     "tags": [
-      "Anthropic",
-      "AI 代理",
-      "硬體標準"
-     ],
+     "rank": 5,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181407"
       }
-     ]
+     ],
+     "summary": "Anthropic 與 Arm 宣布擴展模型硬體標準（MHS），加入網路功能並整合物聯網與智慧裝置，讓 AI 代理人可操作更多感測器、醫療器材與機器人；Infineon、NXP、AWS、Oracle 等參與，目前為研究預覽並預計開源。Claude 為 Anthropic 開發，此處僅轉述報導內容。",
+     "tags": [
+      "Anthropic",
+      "AI 代理",
+      "硬體標準"
+     ],
+     "title": "Anthropic 與 Arm 合作擴展 AI 代理人硬體標準 MHS"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 6,
-     "title": "Meta 傳明年 1 月起依員工職能控管 AI token 用量",
-     "summary": "據 The Information 報導，Meta 將自 2027 年 1 月起依工程、產品、硬體、研究與一般業務等職能，分配每月 AI token 使用額度以控制成本；Meta 未予評論。",
      "flags": [],
-     "tags": [
-      "Meta",
-      "AI 成本",
-      "企業導入"
-     ],
+     "rank": 6,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181410"
       }
-     ]
+     ],
+     "summary": "據 The Information 報導，Meta 將自 2027 年 1 月起依工程、產品、硬體、研究與一般業務等職能，分配每月 AI token 使用額度以控制成本；Meta 未予評論。",
+     "tags": [
+      "Meta",
+      "AI 成本",
+      "企業導入"
+     ],
+     "title": "Meta 傳明年 1 月起依員工職能控管 AI token 用量"
     },
     {
-     "region": "國內",
      "category": "AI",
-     "rank": 1,
-     "title": "台積電：部署 AI Agent 須先經跨部門委員會審查，預設封鎖對外連線",
-     "summary": "台積電資安主管在 BSI 年會分享，2026 年成立跨部門 AI 治理委員會，各單位未經許可不得自行部署 AI 代理，審查時須說明使用的模型、可讀取的資料與可操作的工具。防護上透過 MCP 閘道與模型閘道管控，預設封鎖對外連線，上線前做紅隊測試、上線後以日誌稽核。",
      "flags": [],
-     "tags": [
-      "AI 治理",
-      "AI 代理",
-      "台積電"
-     ],
+     "rank": 1,
+     "region": "國內",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181403"
       }
-     ]
+     ],
+     "summary": "台積電資安主管在 BSI 年會分享，2026 年成立跨部門 AI 治理委員會，各單位未經許可不得自行部署 AI 代理，審查時須說明使用的模型、可讀取的資料與可操作的工具。防護上透過 MCP 閘道與模型閘道管控，預設封鎖對外連線，上線前做紅隊測試、上線後以日誌稽核。",
+     "tags": [
+      "AI 治理",
+      "AI 代理",
+      "台積電"
+     ],
+     "title": "台積電：部署 AI Agent 須先經跨部門委員會審查，預設封鎖對外連線"
     },
     {
-     "region": "國內",
      "category": "AI",
-     "rank": 2,
-     "title": "數發部揭露智慧政府五年計畫，AI 應用將從客服延伸到申辦引導與主動服務",
-     "summary": "數位發展部說明我國智慧政府五年計畫，政府 AI 應用將由客服逐步擴展到申辦引導與主動服務。",
      "flags": [],
-     "tags": [
-      "智慧政府",
-      "數位發展部",
-      "公部門 AI"
-     ],
+     "rank": 2,
+     "region": "國內",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181400"
       }
-     ]
+     ],
+     "summary": "數位發展部說明我國智慧政府五年計畫，政府 AI 應用將由客服逐步擴展到申辦引導與主動服務。",
+     "tags": [
+      "智慧政府",
+      "數位發展部",
+      "公部門 AI"
+     ],
+     "title": "數發部揭露智慧政府五年計畫，AI 應用將從客服延伸到申辦引導與主動服務"
     }
-   ],
-   "actions": [
-    "使用 Cisco ASA／FTD 防火牆的單位立即確認版本並套用原廠修補，檢查管理介面是否對外曝露及有無異常設定或帳號。",
-    "Linux 伺服器與容器主機排定核心更新（優先處理對外服務與多租戶容器環境），更新後重新開機使新核心生效。",
-    "Microsoft 365 管理者：檢視 DMARC 彙總報告、為外寄網域啟用 DKIM，並在確認合法來源後逐步將 DMARC 調為 quarantine／reject；另在 2027/1/21 前於系統管理中心明確設定 Copilot「AI 供應商」可用範圍。",
-    "持續確認所有 IIS／ASP.NET 主機已修補 NemesIIS，並檢查是否殘留 Web Shell；老舊或非必要的對外主機考慮下線。",
-    "使用 PHP、Barracuda ESG 或 Redis 相關套件的系統：套用 12/17 PHP 安全更新、確認 ESG 修補已套用，Redis 套件與映像暫時固定在 12/14 以前版本。"
    ],
    "ithome": [
     {
-     "category": "資安",
-     "rank": 1,
-     "title": "思科修補已遭積極利用的重大漏洞，影響ASA與FTD系列防火牆",
-     "url": "https://www.ithome.com.tw/news/181412",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-17",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
      "summary": "思科修補 ASA 與 FTD 防火牆的重大漏洞，該漏洞已遭攻擊者實際利用。",
      "tags": [
       "Cisco",
       "防火牆"
      ],
-     "flags": [
-      "已遭利用"
-     ]
+     "title": "思科修補已遭積極利用的重大漏洞，影響ASA與FTD系列防火牆",
+     "url": "https://www.ithome.com.tw/news/181412"
     },
     {
-     "category": "資安",
-     "rank": 2,
-     "title": "Linux核心漏洞已成為攻擊者目標，CISA要求美國聯邦機關3天內修補並鑑識",
-     "url": "https://www.ithome.com.tw/news/181413",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-17",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
      "summary": "CISA 指出 Linux 核心漏洞已遭鎖定，要求聯邦機關 3 天內修補並完成鑑識。",
      "tags": [
       "Linux",
       "CISA"
      ],
-     "flags": [
-      "已遭利用"
-     ]
+     "title": "Linux核心漏洞已成為攻擊者目標，CISA要求美國聯邦機關3天內修補並鑑識",
+     "url": "https://www.ithome.com.tw/news/181413"
     },
     {
-     "category": "資安",
-     "rank": 3,
-     "title": "法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
-     "url": "https://www.ithome.com.tw/news/181411",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-17",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
      "summary": "法國國庫總署遭攻擊者利用微軟重大漏洞入侵，部分服務先行下線。",
      "tags": [
       "政府機關",
       "微軟漏洞"
      ],
-     "flags": [
-      "已遭利用"
-     ]
+     "title": "法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
+     "url": "https://www.ithome.com.tw/news/181411"
     },
     {
-     "category": "資安",
-     "rank": 4,
-     "title": "Microsoft 365郵件驗證漏洞遭濫用，攻擊者繞過寄件者身分驗證並冒用逾百個品牌",
-     "url": "https://www.ithome.com.tw/news/181364",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 4,
      "summary": "SoftSeal 缺陷讓釣魚信通過 SPF／DMARC，冒用 101 個品牌；微軟已在服務端緩解。",
      "tags": [
       "Microsoft 365",
       "郵件安全"
      ],
-     "flags": []
+     "title": "Microsoft 365郵件驗證漏洞遭濫用，攻擊者繞過寄件者身分驗證並冒用逾百個品牌",
+     "url": "https://www.ithome.com.tw/news/181364"
     },
     {
-     "category": "資安",
-     "rank": 5,
-     "title": "Redis工程師GitHub帳號遭盜用，9個儲存庫遭植入竊密工作流程，套件簽章私鑰恐暴露",
-     "url": "https://www.ithome.com.tw/news/181450",
-     "date": "2026-12-17",
      "approx": true,
+     "category": "資安",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 5,
      "summary": "攻擊者盜用 Redis 工程師 GitHub 帳號，在 9 個儲存庫植入竊取 CI/CD 機密的工作流程。",
      "tags": [
       "供應鏈攻擊",
       "GitHub"
      ],
-     "flags": []
+     "title": "Redis工程師GitHub帳號遭盜用，9個儲存庫遭植入竊密工作流程，套件簽章私鑰恐暴露",
+     "url": "https://www.ithome.com.tw/news/181450"
     },
     {
-     "category": "資安",
-     "rank": 6,
-     "title": "宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊",
-     "url": "https://www.ithome.com.tw/news/181423",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 6,
      "summary": "宏碁資訊代管售票平臺遭利用微軟漏洞入侵致會員個資外洩，瑞奧後臺也遭攻擊。",
      "tags": [
       "個資外洩",
       "上市櫃重訊"
      ],
-     "flags": []
+     "title": "宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊",
+     "url": "https://www.ithome.com.tw/news/181423"
     },
     {
-     "category": "資安",
-     "rank": 7,
-     "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破",
-     "url": "https://www.ithome.com.tw/news/181417",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 7,
      "summary": "研究人員揭露存在近 8 年的 Linux 核心提權漏洞，可能讓攻擊者突破容器隔離。",
      "tags": [
       "Linux",
       "容器"
      ],
-     "flags": []
+     "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破",
+     "url": "https://www.ithome.com.tw/news/181417"
     },
     {
-     "category": "資安",
-     "rank": 8,
-     "title": "PHP預告將於12月17日夜間發布重大安全更新",
-     "url": "https://www.ithome.com.tw/news/181432",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 8,
      "summary": "PHP 於 12/17 晚間發布所有支援版本的安全更新，最嚴重漏洞為重大等級。",
      "tags": [
       "PHP",
       "修補"
      ],
-     "flags": []
+     "title": "PHP預告將於12月17日夜間發布重大安全更新",
+     "url": "https://www.ithome.com.tw/news/181432"
     },
     {
-     "category": "AI",
-     "rank": 1,
-     "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
-     "url": "https://www.ithome.com.tw/news/181406",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 1,
      "summary": "Google 推出專攻漏洞挖掘與修補的資安模型，初期只開放審核過的夥伴。",
      "tags": [
       "Google",
       "AI 資安"
      ],
-     "flags": []
+     "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
+     "url": "https://www.ithome.com.tw/news/181406"
     },
     {
-     "category": "AI",
-     "rank": 2,
-     "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
-     "url": "https://www.ithome.com.tw/news/181421",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 2,
      "summary": "美國 4 州聯合控告美中 AI 業者，訴求引進獨立安全監督。",
      "tags": [
       "AI 監管",
       "訴訟"
      ],
-     "flags": []
+     "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
+     "url": "https://www.ithome.com.tw/news/181421"
     },
     {
-     "category": "AI",
-     "rank": 3,
-     "title": "部署AI Agent先審查，台積電如何把關資料與權限？",
-     "url": "https://www.ithome.com.tw/news/181403",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 3,
      "summary": "台積電設跨部門委員會審查 AI 代理的模型、資料與工具權限，並以閘道管控。",
      "tags": [
       "AI 治理",
       "AI 代理"
      ],
-     "flags": []
+     "title": "部署AI Agent先審查，台積電如何把關資料與權限？",
+     "url": "https://www.ithome.com.tw/news/181403"
     },
     {
-     "category": "AI",
-     "rank": 4,
-     "title": "Anthropic、Arm合作擴展AI代理人硬體標準MHS",
-     "url": "https://www.ithome.com.tw/news/181407",
-     "date": "2026-12-17",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 4,
      "summary": "Anthropic 與 Arm 擴展 MHS 標準，讓 AI 代理可操作更多物聯網與機器人裝置。",
      "tags": [
       "Anthropic",
       "硬體標準"
      ],
-     "flags": []
+     "title": "Anthropic、Arm合作擴展AI代理人硬體標準MHS",
+     "url": "https://www.ithome.com.tw/news/181407"
     },
     {
-     "category": "AI",
-     "rank": 5,
-     "title": "數發部揭露我國智慧政府五年計畫，AI應用將從客服延伸至申辦引導、主動服務",
-     "url": "https://www.ithome.com.tw/news/181400",
-     "date": "2026-12-16",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-16",
+     "flags": [],
+     "rank": 5,
      "summary": "數發部公布智慧政府五年計畫，政府 AI 應用將擴展到申辦引導與主動服務。",
      "tags": [
       "智慧政府",
       "公部門 AI"
      ],
-     "flags": []
+     "title": "數發部揭露我國智慧政府五年計畫，AI應用將從客服延伸至申辦引導、主動服務",
+     "url": "https://www.ithome.com.tw/news/181400"
     },
     {
-     "category": "AI",
-     "rank": 6,
-     "title": "Meta傳自2027年1月依員工職能實施AI token使用額度控管",
-     "url": "https://www.ithome.com.tw/news/181410",
-     "date": "2026-12-17",
      "approx": true,
+     "category": "AI",
+     "date": "2026-12-17",
+     "flags": [],
+     "rank": 6,
      "summary": "Meta 傳明年起依職能分配員工每月 AI token 額度以控管成本。",
      "tags": [
       "Meta",
       "AI 成本"
      ],
-     "flags": []
+     "title": "Meta傳自2027年1月依員工職能實施AI token使用額度控管",
+     "url": "https://www.ithome.com.tw/news/181410"
     },
     {
-     "category": "AI",
-     "rank": 7,
-     "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
-     "url": "https://www.ithome.com.tw/news/181402",
-     "date": "2026-12-16",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-16",
+     "flags": [],
+     "rank": 7,
      "summary": "歐盟研議讓 AI 代理人使用政府數位服務的共通身分驗證機制。",
      "tags": [
       "歐盟",
       "AI 代理",
       "數位身分"
      ],
-     "flags": []
+     "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
+     "url": "https://www.ithome.com.tw/news/181402"
     }
-   ]
+   ],
+   "updatedAt": "2026-12-18T08:20:00+08:00"
   },
   {
    "actions": [
