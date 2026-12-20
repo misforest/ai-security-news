@@ -1,6 +1,250 @@
 {
- "updatedAt": "2026-12-19T08:35:00+08:00",
+ "updatedAt": "2026-12-20T08:30:00+08:00",
  "days": [
+  {
+   "date": "2026-12-20",
+   "updatedAt": "2026-12-20T08:30:00+08:00",
+   "items": [
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 1,
+     "title": "微軟證實 Windows HTTP.sys 漏洞 IIS2Bleed 已遭利用，修補後仍須輪替 ASP.NET 金鑰",
+     "summary": "微軟表示 HTTP.sys 越界讀取漏洞 IIS2Bleed（CVE-2026-145705）已有可靠的實際利用證據，攻擊者可藉此從 IIS 伺服器洩漏 ASP.NET machineKey、連線字串等敏感資料，進一步可能造成服務中斷或遠端執行程式碼，Exchange 與 SharePoint 地端環境為主要目標。漏洞已在 12 月 8 日例行更新修補，但修補不會讓已外洩的金鑰失效，需另外輪替 machineKey；暫時措施可停用 http.sys 的 HTTP/2 與 HTTP/3。CISA 已列入 KEV。",
+     "flags": [
+      "已遭利用"
+     ],
+     "tags": [
+      "Microsoft",
+      "IIS",
+      "Exchange"
+     ],
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+      },
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 2,
+     "title": "評論平臺 Yotpo 遭入侵，IKEA、Barnes & Noble、利物浦足球俱樂部等多家零售商顧客資料外洩",
+     "summary": "電商評論服務商 Yotpo 遭網路攻擊，依各零售商使用情形，外洩資料可能包含顧客姓名、Email、電話與訂單內容。IKEA 母公司 Ingka 已證實調查中，受影響人數尚未公布；Yotpo 表示 12 月 14 日前已阻斷存取，並自 12 月 17 日起強制所有客戶使用多因素驗證。這是典型的第三方 SaaS 供應鏈事件，民眾需留意利用真實訂單資料包裝的釣魚信。",
+     "flags": [],
+     "tags": [
+      "供應鏈",
+      "個資外洩",
+      "SaaS"
+     ],
+     "sources": [
+      {
+       "name": "CyberInsider",
+       "url": "https://cyberinsider.com/ikea-yotpo-data-breach"
+      },
+      {
+       "name": "Yotpo",
+       "url": "https://www.yotpo.com/blog/notice-of-security-incident.md"
+      },
+      {
+       "name": "CyberDelegate",
+       "url": "https://www.cyberdelegate.com/yotpo-data-breach-exposes-customer-data-across-multiple-global-retailers/"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 3,
+     "title": "駭客在 GitHub 問題回報下張貼假修補教學，誘騙開發者執行 PowerShell 安裝惡意程式",
+     "summary": "BleepingComputer 報導，攻擊者針對開源專案的錯誤回報張貼量身訂做的「修正方法」，誘導使用者複製執行 PowerShell 指令而安裝惡意程式；OpenAI Codex 與 Anthropic（Claude 的開發者）Claude Code 的 GitHub 儲存庫等數十個專案都出現這類留言。開發與維運人員不應執行來源不明留言中的指令。",
+     "flags": [
+      "社交工程"
+     ],
+     "tags": [
+      "GitHub",
+      "開發者",
+      "惡意程式"
+     ],
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 4,
+     "title": "微軟將後量子密碼遷移目標提前到 2027 年底",
+     "summary": "據 CNBC 與 The Decoder 報導，微軟以 AI 加速攻擊與美國國安局（NSA）的提醒為由，把旗下產品與服務完成後量子密碼（PQC）轉換的目標由 2029 年提前到 2027 年底。先前 Cloudflare 也已宣布提前到 2027 年，使用 Microsoft 產品的機關宜開始盤點憑證、VPN 與加密元件。",
+     "flags": [],
+     "tags": [
+      "PQC",
+      "Microsoft",
+      "加密"
+     ],
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+      },
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 5,
+     "title": "Abbott 旗下癌症診斷事業傳出資料外洩，據報影響約 1,450 萬人",
+     "summary": "SecurityWeek 報導，Abbott 旗下癌症診斷事業（前身為 Exact Sciences）發生資料外洩，據報影響人數約 1,450 萬人，影響人數與外洩資料類型仍以官方後續通知為準（尚未證實）。醫療檢驗資料屬高度敏感個資，事件再次凸顯醫療機構與委外廠商的資料保護責任。",
+     "flags": [],
+     "tags": [
+      "醫療",
+      "個資外洩"
+     ],
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 1,
+     "title": "OpenAI 推出 GPT-Live-1.2，ChatGPT 語音可同時看鏡頭與手機畫面",
+     "summary": "OpenAI 發布即時語音模型 GPT-Live-1.2，可同時處理語音與即時影像，包括相機畫面與分享的手機螢幕；即時視訊與螢幕分享先開放 iOS、Android 的 Plus、Pro、Business 與 Enterprise 用戶，免費用戶改用另一款語音模型。OpenAI 也提醒模型可能漏看快速動作、誤讀小字。機關若允許使用，需留意螢幕分享可能帶出公務或個資畫面。",
+     "flags": [],
+     "tags": [
+      "OpenAI",
+      "語音",
+      "多模態"
+     ],
+     "sources": [
+      {
+       "name": "OpenAI",
+       "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 2,
+     "title": "DeepSeek 釋出 V4.1-Flash-1214 開放權重模型，部分訓練使用華為昇騰晶片",
+     "summary": "DeepSeek 在 Hugging Face 以 MIT 授權釋出 V4.1-Flash-1214，宣稱程式撰寫與電腦操作任務較 10 月版本進步。Tom's Hardware 報導，該模型部分在華為昇騰 950DT 與 Nvidia GPU 上訓練，模型本身寫出的昇騰核心程式執行速度約為前代的 3.57 倍。公部門使用中國開源模型仍須依數位部相關規範評估。",
+     "flags": [],
+     "tags": [
+      "DeepSeek",
+      "開放權重",
+      "AI晶片"
+     ],
+     "sources": [
+      {
+       "name": "Hugging Face",
+       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      {
+       "name": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 3,
+     "title": "OpenAI 研究：研究人員難以掌握 AI 代理在研究中做的關鍵決策",
+     "summary": "OpenAI 調查 94 位內部研究人員對 Codex 代理所做研究決策的理解，受訪者答對率約 51%，僅略高於 33% 的隨機基準；Codex 在最終回覆中揭露的重要研究設計決策不到一半。研究凸顯 AI 代理自主程度提高後，人類監督與決策紀錄機制的重要性。",
+     "flags": [],
+     "tags": [
+      "OpenAI",
+      "AI代理",
+      "AI治理"
+     ],
+     "sources": [
+      {
+       "name": "OpenAI",
+       "url": "https://openai.com/index/human-oversight-of-ai-research"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 4,
+     "title": "Pew 調查：美國人對 AI 的看法 2026 年明顯轉向負面",
+     "summary": "Fortune 整理 Pew 研究中心 12 月 9 日公布的調查，45% 美國成人認為未來 20 年 AI 對社會影響偏負面（2 月為 40%），72% 認為 AI 發展太快（原為 63%），年輕族群反彈最明顯；同時 Goldman Sachs 預估 2026 年全球 AI 投資將超過 1 兆美元。",
+     "flags": [],
+     "tags": [
+      "民意調查",
+      "AI投資"
+     ],
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment"
+      },
+      {
+       "name": "Pew Research Center",
+       "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+      }
+     ]
+    }
+   ],
+   "actions": [
+    "使用 IIS、Exchange 地端或 SharePoint 的 Windows 伺服器：確認已安裝 12 月例行更新（IIS2Bleed，CVE-2026-145705 已遭利用），並輪替 ASP.NET machineKey；暫時無法修補者可先停用 http.sys 的 HTTP/2 與 HTTP/3。",
+    "提醒資訊人員與委外開發廠商：不要執行 GitHub 問題回報、論壇或聊天群組留言中來源不明的 PowerShell 或安裝指令；開發用電腦限制腳本執行並保留端點偵測紀錄。",
+    "檢視機關使用的雲端 SaaS 服務（評論、問卷、報名、客服等）是否強制多因素驗證，並確認契約中的資安事件通報義務；留意利用真實訂單或申辦資料包裝的釣魚信。",
+    "開始盤點使用 RSA／ECC 的憑證、VPN 與系統加密元件，配合微軟、Cloudflare 提前到 2027 年的後量子密碼時程，規劃機關 PQC 遷移。",
+    "同仁使用具螢幕分享或即時視訊的 AI 助理時，避免分享含公務資料或個資的畫面，並依機關生成式 AI 使用規範辦理。"
+   ],
+   "ithome": [
+    {
+     "category": "資安",
+     "rank": 1,
+     "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞",
+     "url": "https://www.ithome.com.tw/news/181476",
+     "date": "2026-12-18",
+     "approx": false,
+     "summary": "回顧本週 NemesIIS 漏洞攻擊波及多國政府與企業，並提到臺灣政府已運用先進資安 AI 模型找出逾 2 千個嚴重與高風險漏洞。",
+     "tags": [
+      "資安週報",
+      "NemesIIS",
+      "AI漏洞挖掘"
+     ],
+     "flags": [
+      "已遭利用"
+     ]
+    },
+    {
+     "category": "資安",
+     "rank": 2,
+     "title": "安碁資訊分析AI如何改變資安檢測能力",
+     "url": "https://www.ithome.com.tw/news/181489",
+     "date": "2026-12-19",
+     "approx": false,
+     "summary": "安碁資訊說明 AI 對資安檢測能力帶來的改變。",
+     "tags": [
+      "安碁資訊",
+      "資安檢測",
+      "AI"
+     ],
+     "flags": []
+    }
+   ]
+  },
   {
    "actions": [
     "比對 CISA 12/16 新增的 22 個 KEV 項目：優先確認 FortiWeb（CVE-2026-142383）與 Windows（CVE-2026-145705）已修補，其餘產品（思科、Veeam、SAP 等）依資產清冊逐一確認。",
