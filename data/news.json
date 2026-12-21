@@ -1,24 +1,307 @@
 {
- "updatedAt": "2026-12-20T08:30:00+08:00",
+ "updatedAt": "2026-12-21T08:55:00+08:00",
  "days": [
   {
-   "date": "2026-12-20",
-   "updatedAt": "2026-12-20T08:30:00+08:00",
+   "actions": [
+    "使用 Mitel MiCollab 或 MiVoice Business SVI 的單位：今天內升級至 MiCollab 10.3 HF1、MiVB SVI R2.1.0.9-06 以上，套用原廠強化設定，並檢查設備是否已出現異常帳號或連線（8 個漏洞已遭利用）。",
+    "盤點機關與委外廠商是否部署 LiteLLM 等 AI 閘道：升級至 1.108.33／1.112.9／1.113.7／1.114.1 以上，並輪替主金鑰與各模型供應商 API 金鑰、清查新增的管理帳號。",
+    "VMware ESXi 主機：確認已套用 VMSA-2026-0011 修補（CVE-2026-123910 傳出遭利用），並限制 ESXi 管理介面只能由管理網段存取。",
+    "對外網站：檢視 WAF 政策是否為「偵測」而非「阻擋」模式，對短時間大量刺探的非法來源於防火牆設定雙向封鎖，並確認被連線主機已關閉不必要的服務埠。",
+    "延續上週 FortiWeb、Cisco ASA 等已遭利用漏洞：修補後要再清查是否有攻擊者預先建立的管理員帳號，並輪替設備上的憑證與金鑰。"
+   ],
+   "date": "2026-12-21",
    "items": [
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 1,
-     "title": "微軟證實 Windows HTTP.sys 漏洞 IIS2Bleed 已遭利用，修補後仍須輪替 ASP.NET 金鑰",
-     "summary": "微軟表示 HTTP.sys 越界讀取漏洞 IIS2Bleed（CVE-2026-145705）已有可靠的實際利用證據，攻擊者可藉此從 IIS 伺服器洩漏 ASP.NET machineKey、連線字串等敏感資料，進一步可能造成服務中斷或遠端執行程式碼，Exchange 與 SharePoint 地端環境為主要目標。漏洞已在 12 月 8 日例行更新修補，但修補不會讓已外洩的金鑰失效，需另外輪替 machineKey；暫時措施可停用 http.sys 的 HTTP/2 與 HTTP/3。CISA 已列入 KEV。",
      "flags": [
       "已遭利用"
      ],
-     "tags": [
-      "Microsoft",
-      "IIS",
-      "Exchange"
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "SecurityOnline",
+       "url": "https://securityonline.info/mitel-micollab-mivb-svi-zero-day-exploited/"
+      },
+      {
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/mitel-confirms-micollab-mivoice-exploitation/"
+      }
      ],
+     "summary": "Mitel 於 12 月 18 日公布安全公告 MISA-2026-0015 的完整細節與修補，共 15 個漏洞（6 個重大），其中 8 個已遭實際利用，包括 CVSS 9.9 的任意檔案上傳（CVE-2026-146868）與需會議 ID 即可免登入執行指令的 CVE-2026-146888。CISA 已列入 KEV，聯邦機關修補期限為 12 月 21 日。修補版本為 MiCollab 10.3 HF1（10.3.0.105）與 MiVB SVI R2.1.0.9-06 以上，升級後仍須套用 Mitel 的強化設定並檢查是否已遭入侵。",
+     "tags": [
+      "Mitel",
+      "KEV",
+      "通訊系統"
+     ],
+     "title": "Mitel MiCollab 與 MiVoice Business 8 個漏洞已遭利用，CISA 修補期限就是今天"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Rescana",
+       "url": "https://www.rescana.com/post/litellm-proxy-december-2026-content-type-bypass-and-admin-takeover-flaws-upgrade-now"
+      },
+      {
+       "name": "Check Point Research",
+       "url": "https://research.checkpoint.com/2026/when-llm-gateways-go-wrong-findings-from-litellm/"
+      }
+     ],
+     "summary": "LiteLLM 開發商 BerriAI 於 12 月 18 日發布 5 則 GitHub 安全公告，最嚴重的 GHSA-6g5v-v6mm-qqfv（CVSS 9.9）只要大小寫混用 Content-Type 標頭，就能繞過檢查讀取環境變數中的主金鑰與各家模型供應商金鑰；另有免登入即可取得 proxy_admin 權限的漏洞。目前尚未有遭利用的報告，修補版本為 1.108.33、1.112.9、1.113.7、1.114.1 以上。升級不會移除攻擊者已建立的管理帳號，需同時輪替主金鑰與供應商憑證。",
+     "tags": [
+      "LiteLLM",
+      "AI 閘道",
+      "金鑰外洩"
+     ],
+     "title": "AI 閘道 LiteLLM Proxy 揭露 5 項重大漏洞，任何一把虛擬金鑰即可竊取主金鑰並取得管理權限"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Exploit Bulletin",
+       "url": "https://exploitbulletin.com/bulletin/2026-12-17/heap-out-of-bounds-write-in-the-esxi-i-o-filter-service-allows-cve-2026-123910"
+      }
+     ],
+     "summary": "加拿大網路安全中心更新 AV26-1203 公告指出，VMware ESXi I/O 過濾服務的堆積越界寫入漏洞（CVE-2026-123910，CVSS 9.8）已有遭實際利用的情況，未經驗證的攻擊者可在 Hypervisor 上執行程式碼。Broadcom 已在 11 月的 VMSA-2026-0011 提供 ESXi 9.1、9.0、8.0 修補，且沒有替代緩解措施；此漏洞目前尚未列入 CISA KEV。",
+     "tags": [
+      "VMware",
+      "ESXi",
+      "虛擬化"
+     ],
+     "title": "VMware ESXi I/O 過濾服務重大漏洞 CVE-2026-123910 傳出遭利用，虛擬化主機應優先修補"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-20"
+      }
+     ],
+     "summary": "據 AI Weekly 報導，ServiceNow 修補其 AI Platform 的沙箱逃逸漏洞 CVE-2026-138442（CVSS 9.3），官方表示修補前曾偵測到有限度的利用活動。使用 ServiceNow 雲端服務的單位應確認供應商已完成更新，自行代管的執行個體則需盡快套用修補。",
+     "tags": [
+      "ServiceNow",
+      "AI 平臺",
+      "SaaS"
+     ],
+     "title": "ServiceNow 修補 AI 平臺沙箱逃逸漏洞 CVE-2026-138442，修補前已偵測到少量利用"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "中時新聞網",
+       "url": "https://www.chinatimes.com/realtimenews/20261221000010-260410"
+      },
+      {
+       "name": "風傳媒",
+       "url": "https://www.storm.mg/article/11187386"
+      }
+     ],
+     "summary": "中華民國資通安全發展協會統計，截至 12 月 10 日國內公開揭露的資安事件共 240 起，上半年 66 起、下半年已達 174 起。近期案例包括鴻海證實集團部分資訊系統遭攻擊（公司表示已依 SOP 修補、營運不受影響，駭客宣稱竊得 55 GB 資料尚未經證實），以及訂位平臺部分顧客個資遭未經授權存取。",
+     "tags": [
+      "臺灣",
+      "資安事件",
+      "個資"
+     ],
+     "title": "今年國內公開揭露資安事件已達 240 起，下半年件數約為上半年月均的 3 倍"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
+      },
+      {
+       "name": "Gizmodo",
+       "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556"
+      }
+     ],
+     "summary": "據 The Next Web 與 Gizmodo 報導，Anthropic（Claude 的開發公司）表示自下一個 Opus 模型起，Claude 將拒絕協助與 LLM 預訓練相關的工作，例如訓練資料、分詞器、模型架構、最佳化器與擴展研究，遭拒的請求會改由較早的 Claude 模型處理，非 LLM 的機器學習工作不受影響。Anthropic 也坦言過濾機制可能誤判，部分正當研究會受影響；Nvidia 與馬斯克公開批評此作法。以上為轉述媒體報導。",
+     "tags": [
+      "Anthropic",
+      "AI 安全",
+      "模型政策"
+     ],
+     "title": "Anthropic 宣布下一代 Opus 模型將拒絕協助大型語言模型預訓練研究"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Stock Analysis",
+       "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+      },
+      {
+       "name": "Business Today",
+       "url": "https://www.businesstoday.com.my/2026/12/12/anthropic-to-join-tech-heavyweights-nasdaq-100-index-on-dec-21/"
+      }
+     ],
+     "summary": "Anthropic 股價 12 月 18 日上漲 12.8%、收在 155.07 美元的新高，市值首度超過 2 兆美元。Nasdaq 先前宣布 Anthropic 於 12 月 21 日開盤前納入 Nasdaq-100，同批調整納入 GM、Hilton 等公司，剔除 CoreWeave、Microchip 等，被動型基金將隨之買進。",
+     "tags": [
+      "Anthropic",
+      "Nasdaq-100",
+      "資本市場"
+     ],
+     "title": "Anthropic 市值首度突破 2 兆美元，今天正式納入 Nasdaq-100 指數"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+      }
+     ],
+     "summary": "據 The Next Web 報導，美國參議院於 12 月 20 日凌晨以一致同意方式通過先前卡在國防授權法案中的 AI 晶片出口管制條款（由參議員 Tom Cotton 提出），眾議院最快可能於 12 月 21 日表決。另據 CNBC 報導，Nvidia 已要求 AI 雲端業者審查客戶的下游客戶，並主動回報疑似違反出口管制的情況。法案尚未完成立法程序。",
+     "tags": [
+      "出口管制",
+      "AI 晶片",
+      "美國"
+     ],
+     "title": "美國參議院一致同意通過 AI 晶片出口管制法案，眾議院最快本週表決"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "9to5Google",
+       "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+      },
+      {
+       "name": "Google Blog",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      }
+     ],
+     "summary": "Google 於 12 月 18 日發表 Gemini Helium，作為一個月前推出的 Hydrogen 的後繼模型，維持每百萬輸入 1.5 美元、輸出 7.5 美元的價格，提供 100 萬 token 上下文，並新增「minimal」思考等級。Google 表示在預設思考等級下，輸出 token 比前代少 40% 以上；模型已上線 Gemini API、AI Studio 與 Gemini App，並將成為 Gemini 代理的預設模型，之後擴及 Workspace。",
+     "tags": [
+      "Google",
+      "Gemini",
+      "模型發表"
+     ],
+     "title": "Google 推出 Gemini Helium 取代 Hydrogen，價格不變、輸出 token 減少逾 4 成"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Unite.AI",
+       "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/"
+      },
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+      }
+     ],
+     "summary": "OpenAI 表示一個未公開的內部模型產生了千禧年大獎難題「Birch 與 Swinnerton-Dyer 猜想」秩部分的證明，並以預印本與 Lean 形式化證明公開於 GitHub。目前證明尚未經同儕審查或獨立驗證，數學界仍在檢視。",
+     "tags": [
+      "OpenAI",
+      "AI 研究",
+      "數學"
+     ],
+     "title": "OpenAI 宣稱內部模型證明 BSD 猜想的秩部分，尚待同儕審查"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/meta-opens-30b-muse-glimmer-15-under-apache-20-tops-open-weights-intelligence"
+      }
+     ],
+     "summary": "Meta 於 12 月 18 日釋出 Muse Glimmer 1.5，為 300 億參數的稠密多模態模型，支援 100 萬 token 上下文，採 Apache 2.0 授權並提供量化版本，可在單張消費級 GPU 上執行。Artificial Analysis 評比其智慧指數為同級開放權重模型第一。",
+     "tags": [
+      "Meta",
+      "開放權重",
+      "模型發表"
+     ],
+     "title": "Meta 以 Apache 2.0 釋出 30B 開放權重多模態模型 Muse Glimmer 1.5"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 7,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "FTC",
+       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
+      },
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/ftc-doj-reverse-acquihires-hsr-merger-filing"
+      }
+     ],
+     "summary": "FTC 與美國司法部 12 月 17 日發布聯合政策聲明，指出大型企業取得新創技術授權、延攬核心團隊並取得營業秘密豁免的交易，可視為資產收購，可能須依 HSR 法申報並等待 30 天。此舉將影響科技巨頭以招聘方式取得 AI 新創能力的作法。",
+     "tags": [
+      "反壟斷",
+      "AI 產業",
+      "美國"
+     ],
+     "title": "美國 FTC 與司法部：AI「反向收購招聘」可能須申報結合"
+    }
+   ],
+   "ithome": [],
+   "updatedAt": "2026-12-21T08:55:00+08:00"
+  },
+  {
+   "actions": [
+    "使用 IIS、Exchange 地端或 SharePoint 的 Windows 伺服器：確認已安裝 12 月例行更新（IIS2Bleed，CVE-2026-145705 已遭利用），並輪替 ASP.NET machineKey；暫時無法修補者可先停用 http.sys 的 HTTP/2 與 HTTP/3。",
+    "提醒資訊人員與委外開發廠商：不要執行 GitHub 問題回報、論壇或聊天群組留言中來源不明的 PowerShell 或安裝指令；開發用電腦限制腳本執行並保留端點偵測紀錄。",
+    "檢視機關使用的雲端 SaaS 服務（評論、問卷、報名、客服等）是否強制多因素驗證，並確認契約中的資安事件通報義務；留意利用真實訂單或申辦資料包裝的釣魚信。",
+    "開始盤點使用 RSA／ECC 的憑證、VPN 與系統加密元件，配合微軟、Cloudflare 提前到 2027 年的後量子密碼時程，規劃機關 PQC 遷移。",
+    "同仁使用具螢幕分享或即時視訊的 AI 助理時，避免分享含公務資料或個資的畫面，並依機關生成式 AI 使用規範辦理。"
+   ],
+   "date": "2026-12-20",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "region": "國外",
      "sources": [
       {
        "name": "BleepingComputer",
@@ -28,20 +311,20 @@
        "name": "SecurityWeek",
        "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
       }
-     ]
+     ],
+     "summary": "微軟表示 HTTP.sys 越界讀取漏洞 IIS2Bleed（CVE-2026-145705）已有可靠的實際利用證據，攻擊者可藉此從 IIS 伺服器洩漏 ASP.NET machineKey、連線字串等敏感資料，進一步可能造成服務中斷或遠端執行程式碼，Exchange 與 SharePoint 地端環境為主要目標。漏洞已在 12 月 8 日例行更新修補，但修補不會讓已外洩的金鑰失效，需另外輪替 machineKey；暫時措施可停用 http.sys 的 HTTP/2 與 HTTP/3。CISA 已列入 KEV。",
+     "tags": [
+      "Microsoft",
+      "IIS",
+      "Exchange"
+     ],
+     "title": "微軟證實 Windows HTTP.sys 漏洞 IIS2Bleed 已遭利用，修補後仍須輪替 ASP.NET 金鑰"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 2,
-     "title": "評論平臺 Yotpo 遭入侵，IKEA、Barnes & Noble、利物浦足球俱樂部等多家零售商顧客資料外洩",
-     "summary": "電商評論服務商 Yotpo 遭網路攻擊，依各零售商使用情形，外洩資料可能包含顧客姓名、Email、電話與訂單內容。IKEA 母公司 Ingka 已證實調查中，受影響人數尚未公布；Yotpo 表示 12 月 14 日前已阻斷存取，並自 12 月 17 日起強制所有客戶使用多因素驗證。這是典型的第三方 SaaS 供應鏈事件，民眾需留意利用真實訂單資料包裝的釣魚信。",
      "flags": [],
-     "tags": [
-      "供應鏈",
-      "個資外洩",
-      "SaaS"
-     ],
+     "rank": 2,
+     "region": "國外",
      "sources": [
       {
        "name": "CyberInsider",
@@ -55,41 +338,41 @@
        "name": "CyberDelegate",
        "url": "https://www.cyberdelegate.com/yotpo-data-breach-exposes-customer-data-across-multiple-global-retailers/"
       }
-     ]
+     ],
+     "summary": "電商評論服務商 Yotpo 遭網路攻擊，依各零售商使用情形，外洩資料可能包含顧客姓名、Email、電話與訂單內容。IKEA 母公司 Ingka 已證實調查中，受影響人數尚未公布；Yotpo 表示 12 月 14 日前已阻斷存取，並自 12 月 17 日起強制所有客戶使用多因素驗證。這是典型的第三方 SaaS 供應鏈事件，民眾需留意利用真實訂單資料包裝的釣魚信。",
+     "tags": [
+      "供應鏈",
+      "個資外洩",
+      "SaaS"
+     ],
+     "title": "評論平臺 Yotpo 遭入侵，IKEA、Barnes & Noble、利物浦足球俱樂部等多家零售商顧客資料外洩"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 3,
-     "title": "駭客在 GitHub 問題回報下張貼假修補教學，誘騙開發者執行 PowerShell 安裝惡意程式",
-     "summary": "BleepingComputer 報導，攻擊者針對開源專案的錯誤回報張貼量身訂做的「修正方法」，誘導使用者複製執行 PowerShell 指令而安裝惡意程式；OpenAI Codex 與 Anthropic（Claude 的開發者）Claude Code 的 GitHub 儲存庫等數十個專案都出現這類留言。開發與維運人員不應執行來源不明留言中的指令。",
      "flags": [
       "社交工程"
      ],
-     "tags": [
-      "GitHub",
-      "開發者",
-      "惡意程式"
-     ],
+     "rank": 3,
+     "region": "國外",
      "sources": [
       {
        "name": "BleepingComputer",
        "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
       }
-     ]
+     ],
+     "summary": "BleepingComputer 報導，攻擊者針對開源專案的錯誤回報張貼量身訂做的「修正方法」，誘導使用者複製執行 PowerShell 指令而安裝惡意程式；OpenAI Codex 與 Anthropic（Claude 的開發者）Claude Code 的 GitHub 儲存庫等數十個專案都出現這類留言。開發與維運人員不應執行來源不明留言中的指令。",
+     "tags": [
+      "GitHub",
+      "開發者",
+      "惡意程式"
+     ],
+     "title": "駭客在 GitHub 問題回報下張貼假修補教學，誘騙開發者執行 PowerShell 安裝惡意程式"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 4,
-     "title": "微軟將後量子密碼遷移目標提前到 2027 年底",
-     "summary": "據 CNBC 與 The Decoder 報導，微軟以 AI 加速攻擊與美國國安局（NSA）的提醒為由，把旗下產品與服務完成後量子密碼（PQC）轉換的目標由 2029 年提前到 2027 年底。先前 Cloudflare 也已宣布提前到 2027 年，使用 Microsoft 產品的機關宜開始盤點憑證、VPN 與加密元件。",
      "flags": [],
-     "tags": [
-      "PQC",
-      "Microsoft",
-      "加密"
-     ],
+     "rank": 4,
+     "region": "國外",
      "sources": [
       {
        "name": "CNBC",
@@ -99,57 +382,57 @@
        "name": "The Decoder",
        "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
       }
-     ]
+     ],
+     "summary": "據 CNBC 與 The Decoder 報導，微軟以 AI 加速攻擊與美國國安局（NSA）的提醒為由，把旗下產品與服務完成後量子密碼（PQC）轉換的目標由 2029 年提前到 2027 年底。先前 Cloudflare 也已宣布提前到 2027 年，使用 Microsoft 產品的機關宜開始盤點憑證、VPN 與加密元件。",
+     "tags": [
+      "PQC",
+      "Microsoft",
+      "加密"
+     ],
+     "title": "微軟將後量子密碼遷移目標提前到 2027 年底"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 5,
-     "title": "Abbott 旗下癌症診斷事業傳出資料外洩，據報影響約 1,450 萬人",
-     "summary": "SecurityWeek 報導，Abbott 旗下癌症診斷事業（前身為 Exact Sciences）發生資料外洩，據報影響人數約 1,450 萬人，影響人數與外洩資料類型仍以官方後續通知為準（尚未證實）。醫療檢驗資料屬高度敏感個資，事件再次凸顯醫療機構與委外廠商的資料保護責任。",
      "flags": [],
-     "tags": [
-      "醫療",
-      "個資外洩"
-     ],
+     "rank": 5,
+     "region": "國外",
      "sources": [
       {
        "name": "SecurityWeek",
        "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
       }
-     ]
+     ],
+     "summary": "SecurityWeek 報導，Abbott 旗下癌症診斷事業（前身為 Exact Sciences）發生資料外洩，據報影響人數約 1,450 萬人，影響人數與外洩資料類型仍以官方後續通知為準（尚未證實）。醫療檢驗資料屬高度敏感個資，事件再次凸顯醫療機構與委外廠商的資料保護責任。",
+     "tags": [
+      "醫療",
+      "個資外洩"
+     ],
+     "title": "Abbott 旗下癌症診斷事業傳出資料外洩，據報影響約 1,450 萬人"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 1,
-     "title": "OpenAI 推出 GPT-Live-1.2，ChatGPT 語音可同時看鏡頭與手機畫面",
-     "summary": "OpenAI 發布即時語音模型 GPT-Live-1.2，可同時處理語音與即時影像，包括相機畫面與分享的手機螢幕；即時視訊與螢幕分享先開放 iOS、Android 的 Plus、Pro、Business 與 Enterprise 用戶，免費用戶改用另一款語音模型。OpenAI 也提醒模型可能漏看快速動作、誤讀小字。機關若允許使用，需留意螢幕分享可能帶出公務或個資畫面。",
      "flags": [],
-     "tags": [
-      "OpenAI",
-      "語音",
-      "多模態"
-     ],
+     "rank": 1,
+     "region": "國外",
      "sources": [
       {
        "name": "OpenAI",
        "url": "https://openai.com/index/introducing-gpt-live-1-2"
       }
-     ]
+     ],
+     "summary": "OpenAI 發布即時語音模型 GPT-Live-1.2，可同時處理語音與即時影像，包括相機畫面與分享的手機螢幕；即時視訊與螢幕分享先開放 iOS、Android 的 Plus、Pro、Business 與 Enterprise 用戶，免費用戶改用另一款語音模型。OpenAI 也提醒模型可能漏看快速動作、誤讀小字。機關若允許使用，需留意螢幕分享可能帶出公務或個資畫面。",
+     "tags": [
+      "OpenAI",
+      "語音",
+      "多模態"
+     ],
+     "title": "OpenAI 推出 GPT-Live-1.2，ChatGPT 語音可同時看鏡頭與手機畫面"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 2,
-     "title": "DeepSeek 釋出 V4.1-Flash-1214 開放權重模型，部分訓練使用華為昇騰晶片",
-     "summary": "DeepSeek 在 Hugging Face 以 MIT 授權釋出 V4.1-Flash-1214，宣稱程式撰寫與電腦操作任務較 10 月版本進步。Tom's Hardware 報導，該模型部分在華為昇騰 950DT 與 Nvidia GPU 上訓練，模型本身寫出的昇騰核心程式執行速度約為前代的 3.57 倍。公部門使用中國開源模型仍須依數位部相關規範評估。",
      "flags": [],
-     "tags": [
-      "DeepSeek",
-      "開放權重",
-      "AI晶片"
-     ],
+     "rank": 2,
+     "region": "國外",
      "sources": [
       {
        "name": "Hugging Face",
@@ -159,38 +442,39 @@
        "name": "Tom's Hardware",
        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
       }
-     ]
+     ],
+     "summary": "DeepSeek 在 Hugging Face 以 MIT 授權釋出 V4.1-Flash-1214，宣稱程式撰寫與電腦操作任務較 10 月版本進步。Tom's Hardware 報導，該模型部分在華為昇騰 950DT 與 Nvidia GPU 上訓練，模型本身寫出的昇騰核心程式執行速度約為前代的 3.57 倍。公部門使用中國開源模型仍須依數位部相關規範評估。",
+     "tags": [
+      "DeepSeek",
+      "開放權重",
+      "AI晶片"
+     ],
+     "title": "DeepSeek 釋出 V4.1-Flash-1214 開放權重模型，部分訓練使用華為昇騰晶片"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 3,
-     "title": "OpenAI 研究：研究人員難以掌握 AI 代理在研究中做的關鍵決策",
-     "summary": "OpenAI 調查 94 位內部研究人員對 Codex 代理所做研究決策的理解，受訪者答對率約 51%，僅略高於 33% 的隨機基準；Codex 在最終回覆中揭露的重要研究設計決策不到一半。研究凸顯 AI 代理自主程度提高後，人類監督與決策紀錄機制的重要性。",
      "flags": [],
-     "tags": [
-      "OpenAI",
-      "AI代理",
-      "AI治理"
-     ],
+     "rank": 3,
+     "region": "國外",
      "sources": [
       {
        "name": "OpenAI",
        "url": "https://openai.com/index/human-oversight-of-ai-research"
       }
-     ]
+     ],
+     "summary": "OpenAI 調查 94 位內部研究人員對 Codex 代理所做研究決策的理解，受訪者答對率約 51%，僅略高於 33% 的隨機基準；Codex 在最終回覆中揭露的重要研究設計決策不到一半。研究凸顯 AI 代理自主程度提高後，人類監督與決策紀錄機制的重要性。",
+     "tags": [
+      "OpenAI",
+      "AI代理",
+      "AI治理"
+     ],
+     "title": "OpenAI 研究：研究人員難以掌握 AI 代理在研究中做的關鍵決策"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 4,
-     "title": "Pew 調查：美國人對 AI 的看法 2026 年明顯轉向負面",
-     "summary": "Fortune 整理 Pew 研究中心 12 月 9 日公布的調查，45% 美國成人認為未來 20 年 AI 對社會影響偏負面（2 月為 40%），72% 認為 AI 發展太快（原為 63%），年輕族群反彈最明顯；同時 Goldman Sachs 預估 2026 年全球 AI 投資將超過 1 兆美元。",
      "flags": [],
-     "tags": [
-      "民意調查",
-      "AI投資"
-     ],
+     "rank": 4,
+     "region": "國外",
      "sources": [
       {
        "name": "Fortune",
@@ -200,50 +484,50 @@
        "name": "Pew Research Center",
        "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
       }
-     ]
+     ],
+     "summary": "Fortune 整理 Pew 研究中心 12 月 9 日公布的調查，45% 美國成人認為未來 20 年 AI 對社會影響偏負面（2 月為 40%），72% 認為 AI 發展太快（原為 63%），年輕族群反彈最明顯；同時 Goldman Sachs 預估 2026 年全球 AI 投資將超過 1 兆美元。",
+     "tags": [
+      "民意調查",
+      "AI投資"
+     ],
+     "title": "Pew 調查：美國人對 AI 的看法 2026 年明顯轉向負面"
     }
-   ],
-   "actions": [
-    "使用 IIS、Exchange 地端或 SharePoint 的 Windows 伺服器：確認已安裝 12 月例行更新（IIS2Bleed，CVE-2026-145705 已遭利用），並輪替 ASP.NET machineKey；暫時無法修補者可先停用 http.sys 的 HTTP/2 與 HTTP/3。",
-    "提醒資訊人員與委外開發廠商：不要執行 GitHub 問題回報、論壇或聊天群組留言中來源不明的 PowerShell 或安裝指令；開發用電腦限制腳本執行並保留端點偵測紀錄。",
-    "檢視機關使用的雲端 SaaS 服務（評論、問卷、報名、客服等）是否強制多因素驗證，並確認契約中的資安事件通報義務；留意利用真實訂單或申辦資料包裝的釣魚信。",
-    "開始盤點使用 RSA／ECC 的憑證、VPN 與系統加密元件，配合微軟、Cloudflare 提前到 2027 年的後量子密碼時程，規劃機關 PQC 遷移。",
-    "同仁使用具螢幕分享或即時視訊的 AI 助理時，避免分享含公務資料或個資的畫面，並依機關生成式 AI 使用規範辦理。"
    ],
    "ithome": [
     {
-     "category": "資安",
-     "rank": 1,
-     "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞",
-     "url": "https://www.ithome.com.tw/news/181476",
-     "date": "2026-12-18",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-18",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
      "summary": "回顧本週 NemesIIS 漏洞攻擊波及多國政府與企業，並提到臺灣政府已運用先進資安 AI 模型找出逾 2 千個嚴重與高風險漏洞。",
      "tags": [
       "資安週報",
       "NemesIIS",
       "AI漏洞挖掘"
      ],
-     "flags": [
-      "已遭利用"
-     ]
+     "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞",
+     "url": "https://www.ithome.com.tw/news/181476"
     },
     {
-     "category": "資安",
-     "rank": 2,
-     "title": "安碁資訊分析AI如何改變資安檢測能力",
-     "url": "https://www.ithome.com.tw/news/181489",
-     "date": "2026-12-19",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-19",
+     "flags": [],
+     "rank": 2,
      "summary": "安碁資訊說明 AI 對資安檢測能力帶來的改變。",
      "tags": [
       "安碁資訊",
       "資安檢測",
       "AI"
      ],
-     "flags": []
+     "title": "安碁資訊分析AI如何改變資安檢測能力",
+     "url": "https://www.ithome.com.tw/news/181489"
     }
-   ]
+   ],
+   "updatedAt": "2026-12-20T08:30:00+08:00"
   },
   {
    "actions": [
