@@ -1,6 +1,359 @@
 {
- "updatedAt": "2026-12-21T08:55:00+08:00",
+ "updatedAt": "2026-12-22T08:20:00+08:00",
  "days": [
+  {
+   "actions": [
+    "對外網路服務（含網站、申辦系統與 AI 客服）：檢查密碼重設與身分驗證流程是否可被大量嘗試或繞過，設定異常登入、短時間大量簡訊驗證的告警與限流。",
+    "委外代管或使用 cPanel／WHM 虛擬主機的網站：請廠商確認 Acronis 備份外掛已更新至修補版本，並檢查是否有異常帳號或檔案。",
+    "瀏覽器：推送 Chrome 159 最新版，並確認 Edge 等 Chromium 瀏覽器同步更新。",
+    "雲端與 API 金鑰：清查長期有效的存取金鑰，改用短效憑證或定期輪替，並監控異常 API 呼叫（對應 AWS 揭露的 AI 代理攻擊手法）。",
+    "持續追蹤已遭利用漏洞：Mitel MiCollab／MiVoice、Cisco ASA／FTD、Barracuda ESG、VMware ESXi 等，修補後再清查攻擊者預建帳號並輪替憑證。"
+   ],
+   "date": "2026-12-22",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181500"
+      },
+      {
+       "name": "iThome 資安日報",
+       "url": "https://www.ithome.com.tw/news/181523"
+      }
+     ],
+     "summary": "國泰世華銀行 12 月 20 日起遭攻擊，客戶陸續收到非本人申請的簡訊驗證，部分人看到來自國外 IP 的登入失敗紀錄；國泰金 12 月 21 日代子公司發布重大訊息。銀行表示已阻擋攻擊、確認沒有成功登入，暫停網頁版網銀與個人化 AI 助理「阿發」服務，並委請第三方資安公司調查。攻擊者似乎握有部分客戶資料，還曾嘗試透過智能助理重設密碼；銀行稱資料非由內部外洩，目前未發現資產損失或個資外洩，資料來源與攻擊規模尚未證實。",
+     "tags": [
+      "金融業",
+      "帳號攻擊",
+      "AI 客服"
+     ],
+     "title": "國泰世華網銀與「阿發」智能助理遭攻擊，銀行稱攻擊者未成功登入，資料來源與規模仍待釐清"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181504"
+      }
+     ],
+     "summary": "Acronis 用於 cPanel 與 WHM 主機管理平臺的備份外掛被揭露 6 個漏洞，其中 2 個已出現有限度的實際攻擊，美國 CISA 也已將相關漏洞列入已遭利用清單。使用 cPanel／WHM 虛擬主機（包括委外代管的網站）的單位應確認外掛已更新到修補版本。",
+     "tags": [
+      "Acronis",
+      "cPanel",
+      "KEV"
+     ],
+     "title": "Acronis cPanel／WHM 備份外掛 6 個漏洞，其中 2 個已遭實際利用"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181502"
+      }
+     ],
+     "summary": "AWS 首次公開說明與自主運作的 AI 代理攻擊框架交手的情況，指出攻擊者入侵受害組織的主要管道是用戶外洩的長期存取憑證。這顯示 AI 代理能自動化地利用外洩金鑰快速橫向移動，雲端帳號的金鑰管理與異常 API 監控更形重要。",
+     "tags": [
+      "AWS",
+      "AI 代理攻擊",
+      "雲端金鑰"
+     ],
+     "title": "AWS 首度揭露遭遇自主 AI 代理攻擊框架，用戶外洩的長期憑證是主要入侵管道"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181495"
+      }
+     ],
+     "summary": "Google 為 Chrome 159 修補 16 個安全漏洞，其中包括 FileAPI 元件的重大使用後釋放（use-after-free）弱點；目前未見已遭利用的報告。以 Chromium 為基礎的 Edge 等瀏覽器也需跟進更新。",
+     "tags": [
+      "Chrome",
+      "瀏覽器",
+      "安全更新"
+     ],
+     "title": "Google 發布 Chrome 159 安全更新，修補 16 個漏洞含 FileAPI 重大弱點"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "PlayCISO",
+       "url": "https://playciso.com/blog/confirmed-data-breaches-december-2026"
+      },
+      {
+       "name": "SBS News",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903709"
+      }
+     ],
+     "summary": "比利時聯邦財政部 IT 網路遭攻擊，約 60 萬名納稅人個資外洩；葡萄牙國營銀行 Caixa Geral de Depósitos 於 12 月 20 日偵測到攻擊，預防性暫停網站與 App，但卡片與 ATM 仍正常，目前未見資料或帳戶遭入侵跡象。同週比利時銀行 Argenta 網站下線、約 3,000 筆聯絡表單資料遭存取，家樂福比利時會員資料也可能遭複製。",
+     "tags": [
+      "歐洲",
+      "金融業",
+      "個資外洩"
+     ],
+     "title": "歐洲金融與公部門接連遭攻擊：比利時財政部約 60 萬納稅人個資外洩，葡萄牙 Caixa Geral 暫停網銀與 App"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181510"
+      }
+     ],
+     "summary": "日本全家便利商店的網路列印服務遭入侵，最多約 36.5 萬筆列印紀錄可能外洩。列印服務常含有民眾上傳的文件內容，提醒使用雲端列印、檔案轉換等外部服務時需留意資料保存與刪除機制。",
+     "tags": [
+      "日本",
+      "個資外洩",
+      "雲端服務"
+     ],
+     "title": "日本全家便利商店網路列印服務遭駭，逾 36 萬筆列印資訊恐外洩"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181505"
+      }
+     ],
+     "summary": "OpenAI 公開名為「Dynamic Weird Machine Programming」的 AI 漏洞利用技術研究，顯示 AI 能動態組合利用步驟，使過去被視為難以實際利用的記憶體安全漏洞也可能被成功利用。這意味著以「難以利用」為由延後修補的做法風險升高。",
+     "tags": [
+      "OpenAI",
+      "AI 資安",
+      "漏洞利用"
+     ],
+     "title": "OpenAI 揭露 AI 動態漏洞利用新手法，過去難以利用的記憶體安全漏洞風險升高"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "RC Labs AI Daily",
+       "url": "https://daily.rclabs.in/day/2026-12-22"
+      },
+      {
+       "name": "Techmeme",
+       "url": "https://www.techmeme.com/261221/p46"
+      }
+     ],
+     "summary": "美國巴爾的摩新創 Apkudo 以 AI 判定二手手機成色、協助以舊換新，宣布完成 1.05 億美元募資，距前一輪約 3,800 萬美元募資約 3 年。顯示 AI 在硬體回收與檢測流程的商業應用持續吸引資金。",
+     "tags": [
+      "AI 新創",
+      "募資",
+      "循環經濟"
+     ],
+     "title": "以 AI 判定二手手機成色的 Apkudo 宣布募資 1.05 億美元"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 1,
+     "summary": "國泰世華網銀與 AI 助理阿發遭攻擊，銀行稱未成功登入，暫停相關服務並請第三方調查。",
+     "tags": [
+      "金融業",
+      "帳號攻擊"
+     ],
+     "title": "國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+     "url": "https://www.ithome.com.tw/news/181500"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-21",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "summary": "Mitel MiCollab 一系列漏洞已遭實際利用，使用者應盡速更新並檢查是否遭入侵。",
+     "tags": [
+      "Mitel",
+      "通訊系統"
+     ],
+     "title": "Mitel企業通訊平臺MiCollab一系列漏洞遭到利用",
+     "url": "https://www.ithome.com.tw/news/181522"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-21",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "summary": "Acronis cPanel／WHM 備份外掛有 6 個漏洞，其中 2 個已遭利用。",
+     "tags": [
+      "Acronis",
+      "cPanel"
+     ],
+     "title": "Acronis的cPanel與WHM備份外掛程式存在6個漏洞，其中兩個已遭實際利用",
+     "url": "https://www.ithome.com.tw/news/181504"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 4,
+     "summary": "AWS 說明自主 AI 代理攻擊的實際案例，外洩憑證是主要入侵管道。",
+     "tags": [
+      "AWS",
+      "AI 代理攻擊"
+     ],
+     "title": "AWS首度揭露與自主AI代理攻擊交手的情況，用戶外洩的憑證是入侵受害組織的主要管道",
+     "url": "https://www.ithome.com.tw/news/181502"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 5,
+     "summary": "GitHub 更新 5 月事件調查，約 4,300 個內部儲存庫遭竊，部分含客戶提供的資訊。",
+     "tags": [
+      "GitHub",
+      "供應鏈"
+     ],
+     "title": "GitHub證實遭駭客竊取4,300個內部儲存庫，部分有客戶提供的資訊",
+     "url": "https://www.ithome.com.tw/news/181506"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 6,
+     "summary": "Chrome 159 修補 16 個漏洞，含 FileAPI 重大弱點。",
+     "tags": [
+      "Chrome",
+      "瀏覽器"
+     ],
+     "title": "Google為Chrome 159修補16個漏洞，其中包含FileAPI重大弱點",
+     "url": "https://www.ithome.com.tw/news/181495"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 7,
+     "summary": "OpenAI 公開 AI 動態漏洞利用研究，記憶體安全漏洞的利用門檻可能降低。",
+     "tags": [
+      "OpenAI",
+      "漏洞利用"
+     ],
+     "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
+     "url": "https://www.ithome.com.tw/news/181505"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 8,
+     "summary": "日本全家網路列印服務遭駭，逾 36 萬筆列印資訊可能外洩。",
+     "tags": [
+      "日本",
+      "個資外洩"
+     ],
+     "title": "日本全家便利商店網路列印服務遭駭，逾36萬筆列印資訊恐外洩",
+     "url": "https://www.ithome.com.tw/news/181510"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 1,
+     "summary": "Anthropic 宣布下一代 Opus 將拒絕協助 LLM 預訓練研究，引發開發者以授權條款反制。",
+     "tags": [
+      "Anthropic",
+      "模型政策"
+     ],
+     "title": "Anthropic下一代Opus將封鎖LLM預訓練研究，遭開發者抵制並推MITNC條款反制",
+     "url": "https://www.ithome.com.tw/news/181503"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 2,
+     "summary": "Google 推出 Gemini Helium，效能超越上個月推出的 Hydrogen。",
+     "tags": [
+      "Google",
+      "Gemini"
+     ],
+     "title": "Google發表Gemini Helium，效能超越才推出1個月的Hydrogen",
+     "url": "https://www.ithome.com.tw/news/181497"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 3,
+     "summary": "Meta 發表可在本地端執行的 Muse Glimmer 1.5，宣稱效能接近大型模型。",
+     "tags": [
+      "Meta",
+      "開放模型"
+     ],
+     "title": "Meta發表本地端模型Muse Glimmer 1.5，效能媲美數千億參數模型",
+     "url": "https://www.ithome.com.tw/news/181496"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-21",
+     "flags": [],
+     "rank": 4,
+     "summary": "開源 AI 程式開發工具 OpenCode 改用 Rust 原生介面框架取代 Electron。",
+     "tags": [
+      "AI 程式開發",
+      "開源"
+     ],
+     "title": "開源AI程式開發工具OpenCode捨棄Electron，改採Rust原生介面框架",
+     "url": "https://www.ithome.com.tw/news/181482"
+    }
+   ],
+   "updatedAt": "2026-12-22T08:20:00+08:00"
+  },
   {
    "actions": [
     "使用 Mitel MiCollab 或 MiVoice Business SVI 的單位：今天內升級至 MiCollab 10.3 HF1、MiVB SVI R2.1.0.9-06 以上，套用原廠強化設定，並檢查設備是否已出現異常帳號或連線（8 個漏洞已遭利用）。",
