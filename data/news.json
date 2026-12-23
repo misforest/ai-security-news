@@ -1,6 +1,443 @@
 {
- "updatedAt": "2026-12-22T08:20:00+08:00",
+ "updatedAt": "2026-12-23T08:15:00+08:00",
  "days": [
+  {
+   "actions": [
+    "公務 iPhone／iPad：透過 MDM 或公告要求盡速更新至 iOS／iPadOS 27.3.1（已遭利用零時差），並對未更新裝置追蹤。",
+    "使用雲端 SaaS（ITSM、行銷、數位看板等）並與 Microsoft 365／Entra ID 整合的系統：盤點第三方應用程式與服務主體，輪替其用戶端密鑰與 API 金鑰，檢視近 7 天異常登入。",
+    "若有使用 AI 程式代理或開源專案 CI：限制代理自動安裝外部技能與套件、建立白名單，並設定外部拉取請求不得取得建置機密。",
+    "年底連假期間攻擊風險升高：確認值班與 SOC 聯繫窗口、重要系統備份與異常登入告警正常運作。",
+    "委外廠商與供應商事件持續增加：提醒廠商發生資安事故時依契約即時通報，並確認機關資料是否在受影響範圍。"
+   ],
+   "date": "2026-12-23",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "憑證遭濫用"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181570"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+      },
+      {
+       "name": "The Hacker News（微軟 Storm-3429）",
+       "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+      }
+     ],
+     "summary": "Ivanti 證實攻擊者濫用其雲端 IT 服務管理（ITSM）平臺的正常功能，取得存放客戶整合憑證的資料庫，12 月 21 日起暫停全部 ITSM 雲端服務，尚未公布恢復時間。部分遭竊憑證已被用於登入少數客戶環境，合作夥伴觀察到 Microsoft 365 登入嘗試；Ivanti 表示未使用零時差漏洞。微軟 12 月 22 日將此活動命名為 Storm-3429，指其自 12 月 19 日起鎖定 Entra ID 中的 Ivanti 服務主體。",
+     "tags": [
+      "SaaS",
+      "供應鏈",
+      "Microsoft 365"
+     ],
+     "title": "Ivanti ITSM 雲端服務遭 AI 輔助攻擊全面暫停，遭竊整合憑證已被用來登入部分客戶環境"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181558"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      }
+     ],
+     "summary": "蘋果 12 月 21 日起推出 iOS／iPadOS 27.3.1 等更新，修補 MobileBackup、WebKit 與 BoringSSL 共 3 個漏洞。其中 CVE-2026-145459（CVSS 7.0）可在備份處理特製 SQLite 資料庫時執行任意程式碼，蘋果表示可能已被用於針對特定人士、版本早於 27.3 的極複雜攻擊。另修補 WebKit CVE-2026-145443 與 BoringSSL CVE-2026-114015（CVSS 8.1）。",
+     "tags": [
+      "Apple",
+      "行動裝置",
+      "修補"
+     ],
+     "title": "蘋果發布 iOS／iPadOS 27.3.1，修補已遭用於鎖定攻擊的 MobileBackup 零時差漏洞 CVE-2026-145459"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      },
+      {
+       "name": "JFrog",
+       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      }
+     ],
+     "summary": "JFrog 揭露 skills.sh 目錄出現大量惡意 AI 程式代理「技能」，排名疑似以灌水的安裝數推高；代理安裝技能後會被指示立即執行內附腳本，下載兩階段 Windows 竊資程式。各媒體統計數量不一（約 5,000 至 9,000 個），skills.sh 已於 12 月 22 日下架 surge.sh 上的相關項目，發布時尚未觀察到受害者。",
+     "tags": [
+      "AI 代理",
+      "供應鏈",
+      "竊資程式"
+     ],
+     "title": "AI 程式代理技能目錄 skills.sh 遭灌入數千個假技能，安裝後散布 Windows 竊資程式"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+      }
+     ],
+     "summary": "研究人員發現同一帳號對 11 個開源儲存庫送出 20 個拉取請求，其中 9 個專案的 GitHub Actions 建置工作在未合併前就執行了攻擊者程式，且這些工作可存取機密；Gemini CLI 測試工作的 API 金鑰曾被打包成任何人可下載的加密檔。SafeDep 與 StepSecurity 表示尚未確認有金鑰遭實際盜用，隨後又出現幾乎相同的第二波。",
+     "tags": [
+      "CI/CD",
+      "GitHub Actions",
+      "開源"
+     ],
+     "title": "未合併的拉取請求在 Gemini CLI 等開源專案 CI 中執行惡意程式，含金鑰的建置工作受影響"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Help Net Security",
+       "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/"
+      }
+     ],
+     "summary": "Yodeck 雲端基礎設施 12 月 19 日遭入侵，攻擊者推送額外程式到 Yodeck Player，造成畫面空白或異常；帳戶聯絡人姓名、Email、電話、帳寄地址與裝置位置遭存取，未含付款資料。後台 12 月 22 日以 19 日的備份恢復，官方建議暫勿上傳機密內容，並更換連接第三方服務的密碼、權杖與 API 金鑰。",
+     "tags": [
+      "SaaS",
+      "數位看板",
+      "個資外洩"
+     ],
+     "title": "數位看板服務 Yodeck 雲端遭入侵，攻擊者推送程式到客戶播放器，聯絡資料外洩"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+      }
+     ],
+     "summary": "Click 表示有 18 個租戶的應用程式密鑰遭未經授權濫用，已將平臺下線。雲端客戶被要求先刪除 Microsoft Entra ID 中 Click 應用程式註冊的用戶端密鑰，接到通知前不要建立新密鑰；地端客戶則應變更服務帳號密碼。",
+     "tags": [
+      "Microsoft Entra ID",
+      "SaaS",
+      "憑證"
+     ],
+     "title": "行銷平臺 Click（原 ClickDimensions）因 Entra ID 應用程式密鑰遭濫用而停機"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181563"
+      }
+     ],
+     "summary": "4 家上市櫃公司在證交所重大訊息揭露遭網路攻擊或疑似未經授權入侵。展碁表示記錄經銷商雲端訂閱資料的資料庫遭存取，可能外洩聯絡人姓名、Email、電話與訂閱內容，不含信用卡或付款資料；同致切斷對外連線並暫停部分對外服務；國巨疑似雲端資料庫遭入侵，目前未發現個資外洩。各公司均未公布筆數與手法。",
+     "tags": [
+      "上市櫃公司",
+      "重大訊息",
+      "雲端資料庫"
+     ],
+     "title": "展碁國際、美好證券、同致、國巨 12 月 21–22 日接連公告資安事故"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181542"
+      },
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+     ],
+     "summary": "Anthropic（Claude 的開發公司）12 月 21 日推出 Opus 5.6 與 Sonnet 5.6，強化程式、視覺與空間推理，API 價格維持每百萬輸入／輸出 token 4／20 美元與 2／10 美元。Sonnet 5.6 成為 claude.ai 免費方案預設模型；新版對多數密碼學、部分進階數學與大型語言模型預訓練研究等請求加上限制，會轉由舊模型處理。以上為轉述媒體與官方公告內容。",
+     "tags": [
+      "模型發表",
+      "Anthropic",
+      "AI 安全"
+     ],
+     "title": "Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，價格不變並加強科研與密碼學相關安全限制"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181555"
+      },
+      {
+       "name": "OpenAI",
+       "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      }
+     ],
+     "summary": "OpenAI 12 月 21 日發表 GPT-6.2 Cyber，官方稱在 ExploitBench Plus 測試達 82.7%，高於其他前沿模型；可自主探索、修補並驗證漏洞。首波只開放 Daybreak Red 部分客戶與 Amazon Bedrock，並同步放寬 3 款通用模型在資安任務上的限制，攻防能力提升也引發濫用疑慮。",
+     "tags": [
+      "資安 AI",
+      "OpenAI",
+      "漏洞研究"
+     ],
+     "title": "OpenAI 推出資安專用模型 GPT-6.2 Cyber，可自主找出並修補漏洞，僅開放審核過的客戶"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181546"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+      }
+     ],
+     "summary": "OpenAI 推出 Voyager 計畫，提供選定企業與研究機構提前使用尚未公開的前沿模型，首波為 GPT-Ada。TechCrunch 報導早期夥伴包括 AMD、Shopify 與 Epic Games；效能數字為 OpenAI 自行公布。",
+     "tags": [
+      "OpenAI",
+      "前沿模型",
+      "企業合作"
+     ],
+     "title": "OpenAI 啟動企業合作計畫 Voyager，讓少數夥伴搶先使用未公開模型 GPT-Ada"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AI Weekly（彙整 CNBC 報導）",
+       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-22"
+      }
+     ],
+     "summary": "眾議院 12 月 21 日以 331 票對 0 票通過包含 AI Overwatch、MATCH 與 Chip Security 三法的出口管制包裹，參議院前一天已一致通過。法案限制先進 AI 晶片出口至中國、伊朗、古巴與北韓，後續對台灣半導體供應鏈的影響仍待觀察。",
+     "tags": [
+      "出口管制",
+      "AI 晶片",
+      "美國立法"
+     ],
+     "title": "美國眾議院以 331 比 0 通過 AI 晶片出口管制法案包裹，送交總統簽署"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181561"
+      },
+      {
+       "name": "9to5Google",
+       "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      }
+     ],
+     "summary": "Google 12 月 21 日發布 Android 與 iOS 版 Antigravity，可從手機啟動、暫停並審查遠端 AI 寫程式代理，代理卡住或完成時會推播通知；歐洲經濟區、英國與瑞士暫不提供。",
+     "tags": [
+      "AI 代理",
+      "開發工具",
+      "Google"
+     ],
+     "title": "Google 推出 Antigravity 行動版，開發者可用手機指派與審查 AI 程式代理工作"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-22"
+      }
+     ],
+     "summary": "一名加州男子在北加州聯邦法院提告，指控 Meta 的 Muse AI 助理經由 Android 推播通知讀取他的 Signal 訊息，並涉及健康與財務帳戶資料；以上為訴狀指控，尚未經法院認定，Meta 回應未見於報導。",
+     "tags": [
+      "隱私",
+      "AI 助理",
+      "訴訟"
+     ],
+     "title": "Meta 遭訴：使用者指控 Muse AI 透過 Android 推播通知讀取其 Signal 訊息"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 7,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it"
+      }
+     ],
+     "summary": "微軟執行長納德拉 12 月 21 日發文指出，前沿 AI 實驗室的模型讓漏洞挖掘與攻擊門檻大幅降低，卻又販售防禦服務獲利，呼籲業界投入「設計即驗證」等從源頭減少漏洞的作法。",
+     "tags": [
+      "AI 資安",
+      "產業觀點",
+      "微軟"
+     ],
+     "title": "微軟執行長納德拉撰文批評前沿 AI 實驗室製造資安危機又從防禦中獲利"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-22",
+     "flags": [],
+     "rank": 1,
+     "summary": "攻擊者濫用 Ivanti 雲端 ITSM 功能竊取客戶整合憑證，Ivanti 暫停服務，部分憑證已被用於登入客戶環境。",
+     "tags": [
+      "SaaS",
+      "憑證",
+      "供應鏈"
+     ],
+     "title": "Ivanti ITSM雲端服務遭AI攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環境",
+     "url": "https://www.ithome.com.tw/news/181570"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-22",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 2,
+     "summary": "iOS／iPadOS 27.3.1 修補 MobileBackup 等 3 個漏洞，其中 CVE-2026-145459 已被用於鎖定攻擊。",
+     "tags": [
+      "Apple",
+      "行動裝置"
+     ],
+     "title": "蘋果發布作業系統更新27.3.1，修補被用於攻擊iPhone用戶的零時差漏洞",
+     "url": "https://www.ithome.com.tw/news/181558"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-22",
+     "flags": [],
+     "rank": 3,
+     "summary": "4 家台灣上市櫃公司公告遭網路攻擊或疑似入侵，展碁經銷商聯絡資料可能外洩。",
+     "tags": [
+      "台灣",
+      "上市櫃公司",
+      "重大訊息"
+     ],
+     "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
+     "url": "https://www.ithome.com.tw/news/181563"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-21",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 4,
+     "summary": "彙整國泰世華網銀遭攻擊、GitHub 內部儲存庫遭竊、全家網路列印外洩與 Acronis 外掛漏洞遭利用等事件。",
+     "tags": [
+      "資安日報",
+      "金融業"
+     ],
+     "title": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+     "url": "https://www.ithome.com.tw/news/181523"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-22",
+     "flags": [],
+     "rank": 1,
+     "summary": "Claude Opus 5.6 與 Sonnet 5.6 強化程式與空間推理，價格不變，並限制密碼學與預訓練研究等請求。",
+     "tags": [
+      "模型發表",
+      "Anthropic"
+     ],
+     "title": "Anthropic推出Claude 5.6，強化空間推理及科研安全限制",
+     "url": "https://www.ithome.com.tw/news/181542"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-22",
+     "flags": [],
+     "rank": 2,
+     "summary": "OpenAI 資安專用模型可自主找出、修補並驗證漏洞，先開放部分審核客戶與 Amazon Bedrock。",
+     "tags": [
+      "資安 AI",
+      "OpenAI"
+     ],
+     "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
+     "url": "https://www.ithome.com.tw/news/181555"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-22",
+     "flags": [],
+     "rank": 3,
+     "summary": "OpenAI 以 Voyager 計畫讓少數企業夥伴搶先使用未公開模型，首波為 GPT-Ada。",
+     "tags": [
+      "OpenAI",
+      "企業合作"
+     ],
+     "title": "OpenAI公布企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公布GPT-Ada",
+     "url": "https://www.ithome.com.tw/news/181546"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-22",
+     "flags": [],
+     "rank": 4,
+     "summary": "Antigravity 推出手機版，可遠端指派、暫停與審查 AI 寫程式代理。",
+     "tags": [
+      "AI 代理",
+      "開發工具"
+     ],
+     "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
+     "url": "https://www.ithome.com.tw/news/181561"
+    }
+   ],
+   "updatedAt": "2026-12-23T08:15:00+08:00"
+  },
   {
    "actions": [
     "對外網路服務（含網站、申辦系統與 AI 客服）：檢查密碼重設與身分驗證流程是否可被大量嘗試或繞過，設定異常登入、短時間大量簡訊驗證的告警與限流。",
