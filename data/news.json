@@ -1,6 +1,525 @@
 {
- "updatedAt": "2026-12-24T08:50:00+08:00",
+ "updatedAt": "2026-12-25T08:14:17+08:00",
  "days": [
+  {
+   "actions": [
+    "Windows SMB 簽章漏洞（CVE-2026-126983）尚無修補：盤點 Windows 11 與 Windows Server 2022／2025 的檔案伺服器，評估強制 SMB 加密，並確認 TCP 445 只開放給信任網段。",
+    "立即確認是否使用 Trellix HX、ServiceNow、PaperCut NG/MF、Quantum CatDV、Movable Type；有使用者依原廠公告更新，PaperCut 對外伺服器在 12/28 修補前先下線或限制來源。",
+    "連假前比照日本 NCO／IPA 建議，盤點無法即時修補的對外非必要系統，評估預防性停機並加強假期監控與值班聯繫。",
+    "因應 AI 代理自動化攻擊：檢查對外 IIS／ASP.NET 與套件庫服務的修補與管理介面暴露情形，確認帳號 MFA 與異常登入告警有效。",
+    "AI 工具治理：禁止同仁從未審核來源安裝 AI 代理技能或外掛；啟用 Copilot 新模型前，先確認租戶的資料保留設定。"
+   ],
+   "date": "2026-12-25",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "服務中斷"
+     ],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "太報",
+       "url": "https://www.taisounds.com/news/content/79/317197"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181655"
+      }
+     ],
+     "summary": "瑞興銀 12/24 晚間發布重訊，指數位開戶平臺約凌晨 3 時出現不符正常流程的開戶，網路銀行也發現異常，已暫停數位開戶平臺、網路銀行與行動銀行 App。銀行表示目前未發現客戶損失或資料外洩，已委請第三方資安業者調查，金管會證實已收到重大偶發事件通報。國泰世華日前也傳出客戶帳號遭嘗試登入，金融業本週事件頻傳。",
+     "tags": [
+      "金融業",
+      "重大訊息",
+      "數位帳戶"
+     ],
+     "title": "瑞興銀行疑遭駭：數位開戶平臺於凌晨出現非正常流程開戶，緊急關閉數位開戶、網銀與行動銀行"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "個資外洩"
+     ],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "太報",
+       "url": "https://www.taisounds.com/news/content/80/317180"
+      }
+     ],
+     "summary": "台灣好市多表示攻擊者接管會員帳號後異常存取系統，共 870 筆會員資料遭未授權存取：511 筆含姓名、Email、電話、地址與身分證字號，359 筆僅會員卡號。公司稱未涉及密碼與完整信用卡資料，已通報主管機關、以 Email 與簡訊通知受影響會員，並封鎖可疑帳號、強化防護。",
+     "tags": [
+      "個資事件",
+      "帳號接管",
+      "零售業"
+     ],
+     "title": "台灣好市多會員帳號遭盜用，870 筆會員資料遭未授權存取，其中 511 筆含身分證字號"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181634"
+      }
+     ],
+     "summary": "iThome 彙整多家上市櫃公司近日發布的資安事件重大訊息，揚秦、宜鼎與研華相繼揭露資訊系統遭受攻擊；本週國內企業揭露資安事故的數量持續增加。",
+     "tags": [
+      "重大訊息",
+      "上市櫃公司"
+     ],
+     "title": "揚秦、宜鼎、研華揭露資訊系統遭受攻擊"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CyberScoop",
+       "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181637"
+      }
+     ],
+     "summary": "SOCRadar 從 5 臺外露的攻擊者伺服器發現，操作者挑選目標後由 AI 代理自動掃描、利用漏洞並記錄成果，曾利用 NemesIIS 漏洞在聯邦外交部門植入 Web Shell 並外洩 1,221 個檔案。Hunt.io 也指出攻擊者以 Hermes 與 ARTEX 框架掃描逾 130 家美歐航太國防供應鏈業者，並取得 138 臺 JFrog Artifactory 主機的管理權限。",
+     "tags": [
+      "AI代理攻擊",
+      "ARTEX",
+      "政府機關"
+     ],
+     "title": "研究揭露 ARTEX 等 AI 代理框架攻擊美國 51 個政府機關與國防供應商；另有逾 130 家美歐航太國防業者遭鎖定"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "尚無修補"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      }
+     ],
+     "summary": "微軟公告 ADV260003，CVE-2026-126983（CVSS 7.4）影響 Windows 11 23H2 至 26H2 與 Windows Server 2022、2025，攔截 AES-GMAC 簽章 SMB 連線的攻擊者可偽造流量並讀取、修改或刪除使用者可存取的檔案。微軟評估遭利用可能性較低、尚未發現攻擊，修補仍在開發中；暫時作法包括強制 SMB 加密、移除 AES-GMAC 或停用 SMB Multichannel，並限制 TCP 445 僅開放信任網段。",
+     "tags": [
+      "Microsoft",
+      "Windows",
+      "SMB"
+     ],
+     "title": "微軟警告 Windows SMB 簽章漏洞 CVE-2026-126983 尚無修補，可偽造 AES-GMAC 簽章的 SMB 流量"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      }
+     ],
+     "summary": "PaperCut 指出攻擊者利用 AI 工具串接多個弱點，針對暴露在網際網路的 PaperCut NG/MF 伺服器發動攻擊；修補版 26.0.8 與 25.0.15 預計 12/28 23:00（UTC）釋出。釋出前建議先將對外伺服器下線、檢查入侵跡象，24 版以前無法回補，需升級到 26 版。",
+     "tags": [
+      "PaperCut",
+      "列印管理",
+      "AI攻擊"
+     ],
+     "title": "PaperCut 警告對外 NG/MF 伺服器遭 AI 生成的多階段攻擊鎖定，修補版預計 12/28 釋出"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "免認證 RCE"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181640"
+      }
+     ],
+     "summary": "ServiceNow 12/16 揭露 3 個 AI Platform 漏洞，最嚴重的 CVE-2026-138442（CVSS 3.1 為 10.0）為免認證沙箱逃逸，修補前已發現部分利用並直接通知受影響客戶。CISA 已於 12/22 列入 KEV，聯邦機關修補期限為 12/25。",
+     "tags": [
+      "ServiceNow",
+      "KEV",
+      "AI平臺"
+     ],
+     "title": "ServiceNow AI 平臺沙箱逃逸漏洞 CVE-2026-138442 已遭利用，免登入即可能執行任意程式碼"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+      }
+     ],
+     "summary": "荷蘭 NCSC 等歐洲機關指出 CVE-2026-107101、CVE-2026-107105（皆 CVSS 9.2，可繞過認證或上傳任意檔案）與 CVE-2026-13403（CVSS 10.0，免認證 SSRF 可在 HX Console 執行指令）已遭實際利用，使用者應立即更新並檢查主控臺。",
+     "tags": [
+      "Trellix",
+      "EDR",
+      "零時差"
+     ],
+     "title": "Trellix HX 端點防護主控臺 3 個重大漏洞遭利用，含 CVSS 10.0 免認證 SSRF"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+      }
+     ],
+     "summary": "CISA 12/23 新增 4 個已遭利用漏洞，包括 Quantum CatDV 的缺少認證可建立管理員帳號（CVE-2026-156441）與 SQL 注入（CVE-2026-156442），以及 Movable Type 安裝程式的作業系統指令注入（CVE-2026-125615）。Quantum 已釋出 CatDV 10.8.1。",
+     "tags": [
+      "KEV",
+      "CISA",
+      "CMS"
+     ],
+     "title": "CISA 將 Quantum CatDV 與 Six Apart Movable Type 漏洞列入 KEV"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "供應鏈攻擊"
+     ],
+     "rank": 7,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181652"
+      }
+     ],
+     "summary": "JFrog 指出截至 12/23 已有近 1 萬個可疑技能上架 Vercel 營運的 skills.sh，冒充熱門工具衝高安裝排名；部分技能會指示 AI 程式代理執行腳本，下載竊取瀏覽器密碼、Cookie 與加密錢包的 Windows 竊資程式。Vercel 已移除部分項目，但新的儲存庫仍持續出現。",
+     "tags": [
+      "AI代理",
+      "供應鏈",
+      "竊資程式"
+     ],
+     "title": "近萬個可疑 AI 技能湧入 skills.sh，冒充熱門開發工具並誘使 AI 程式代理下載竊資程式"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 8,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181635"
+      }
+     ],
+     "summary": "Cloudflare 表示近期 AI 自動化攻擊大幅增加，向其求助事件應變的案件量成長約 3,000%；Wiz 也觀察到 3 週內應變需求增為 4.5 倍。",
+     "tags": [
+      "AI攻擊",
+      "事件應變",
+      "趨勢"
+     ],
+     "title": "Cloudflare：AI 自動化網攻激增，資安事件應變求助量暴增 3,000%"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "ai.info",
+       "url": "https://ai.info/news/microsoft-claude-5-6-copilot-office-rollout"
+      }
+     ],
+     "summary": "報導指微軟 12/22 起向符合資格的 Copilot 與 Office 使用者推出 Anthropic 的 Claude Opus 5.6、Sonnet 5.6（Claude 由 Anthropic 開發，此為轉述報導），部分組織須同意資料保留設定才能使用 Opus 5.6。使用 Microsoft 365 的機關應先確認租戶的模型選項與資料保留政策。",
+     "tags": [
+      "Microsoft 365",
+      "Copilot",
+      "Claude"
+     ],
+     "title": "微軟開始在 Copilot 與 Word、Excel、PowerPoint 推出 Claude Opus 5.6 與 Sonnet 5.6"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181643"
+      }
+     ],
+     "summary": "iThome 報導 Anthropic 12/21 推出的 Claude Opus 5.6 與 Sonnet 5.6 改用 Structured Outputs v2，輸出不符開發者指定的 schema 時 API 仍可能回傳 HTTP 200 並計費，開發者需自行檢查停止原因；SDK 不會自動重試。此為相容性與計費變更，非資安漏洞。",
+     "tags": [
+      "Claude",
+      "API",
+      "開發"
+     ],
+     "title": "Claude 新模型的結構化輸出不再保證 JSON 符合指定格式，規格不符仍會計費"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "ai.info",
+       "url": "https://ai.info/news/openai-safety-cases-research-inference-jobs"
+      }
+     ],
+     "summary": "報導指 OpenAI 要求所有使用推論的研究作業在執行前須有核准的安全論證，涵蓋模型對齊、模型外傳限制與監控；並揭露 9 至 11 月前沿強化學習與後訓練期間曾暫停模型輸出 41 次以上。",
+     "tags": [
+      "AI安全",
+      "OpenAI",
+      "治理"
+     ],
+     "title": "OpenAI 規定研究用推論作業須先通過安全論證審核"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181641"
+      }
+     ],
+     "summary": "GPT-Live-1.2 可即時邊聽、邊說並觀看手機鏡頭或螢幕畫面，成為 ChatGPT 與 Codex 付費方案的預設語音模型；免費用戶可用僅支援語音的 Quip 版本。",
+     "tags": [
+      "OpenAI",
+      "語音模型",
+      "多模態"
+     ],
+     "title": "OpenAI 推出支援全雙工視訊的語音模型 GPT-Live-1.2"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+      }
+     ],
+     "summary": "Anthropic 12/22 更新 OSS Scanner，自 10 月以來回報約 8.5 萬個問題，維護者已修補 21,337 個，中位修補時間 6.6 天（高風險以上 4.7 天），整體修補率約 25%（轉述報導；Claude 由 Anthropic 開發）。",
+     "tags": [
+      "AI找漏洞",
+      "開源",
+      "Anthropic"
+     ],
+     "title": "Anthropic：開源維護者已修補其掃描工具回報的 21,337 個問題"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [
+      "供應鏈攻擊"
+     ],
+     "rank": 1,
+     "summary": "JFrog 發現近萬個冒充熱門工具的 AI 技能上架 skills.sh，部分會誘使 AI 程式代理下載竊資程式。",
+     "tags": [
+      "AI代理",
+      "供應鏈",
+      "資安日報"
+     ],
+     "title": "【資安日報】12月24日，近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+     "url": "https://www.ithome.com.tw/news/181652"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "summary": "CVE-2026-138442 為免認證沙箱逃逸，修補前已遭利用，CISA 已列入 KEV。",
+     "tags": [
+      "ServiceNow",
+      "KEV"
+     ],
+     "title": "ServiceNow AI平臺沙箱逃逸漏洞已遭利用，攻擊者無須登入就可能執行任意程式碼",
+     "url": "https://www.ithome.com.tw/news/181640"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 3,
+     "summary": "攻擊者以 Hermes 與 ARTEX 等 AI 代理框架掃描航太國防業者，並取得 138 臺 Artifactory 管理權限。",
+     "tags": [
+      "AI代理攻擊",
+      "ARTEX",
+      "供應鏈"
+     ],
+     "title": "美歐逾130家航太國防供應鏈遭鎖定，駭客透過AI大規模掃描JFrog Artifactory伺服器",
+     "url": "https://www.ithome.com.tw/news/181637"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 4,
+     "summary": "彙整本週多國銀行資安事件，以及日本建議無法及時修補的非必要系統在年假期間預防性停機。",
+     "tags": [
+      "資安週報",
+      "金融業"
+     ],
+     "title": "【資安週報】1221～1224，臺灣、印度及葡萄牙銀行接連傳出資安事件，日本政府建議長假非必要系統預防性停機",
+     "url": "https://www.ithome.com.tw/news/181655"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 5,
+     "summary": "多家上市櫃公司發布重大訊息，揭露資訊系統遭受攻擊。",
+     "tags": [
+      "重大訊息",
+      "上市櫃公司"
+     ],
+     "title": "揚秦、宜鼎、研華揭露資訊系統遭受攻擊",
+     "url": "https://www.ithome.com.tw/news/181634"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 6,
+     "summary": "研究人員發現多款 DNS 解析器在 DNSSEC 驗證上的缺陷，偽造的不存在網域回應可能被標示為已驗證。",
+     "tags": [
+      "DNSSEC",
+      "DNS"
+     ],
+     "title": "Unit 42與多所大學合作發現DNSSEC快取汙染漏洞，偽造回應可能通過驗證",
+     "url": "https://www.ithome.com.tw/news/181646"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 7,
+     "summary": "Cloudflare 表示 AI 自動化攻擊增加，使事件應變求助案件量大幅成長。",
+     "tags": [
+      "AI攻擊",
+      "事件應變"
+     ],
+     "title": "Cloudflare揭露AI自動化網攻激增，資安事件應變求助量暴增3,000%",
+     "url": "https://www.ithome.com.tw/news/181635"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 8,
+     "summary": "調查顯示能從備份完整還原資料的企業比例下降，備份還原演練仍待加強。",
+     "tags": [
+      "備份",
+      "營運持續"
+     ],
+     "title": "Apricorn調查指出，美國企業能從備份完整還原資料的比率降至41%，逾半只能取回部分資料",
+     "url": "https://www.ithome.com.tw/news/181639"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 1,
+     "summary": "Claude Opus 5.6 與 Sonnet 5.6 的結構化輸出改版，不符 schema 時仍可能回傳成功並計費，開發者需自行檢查。",
+     "tags": [
+      "Claude",
+      "API"
+     ],
+     "title": "Claude新模型不再保證JSON輸出符合指定格式，規格不符仍計費",
+     "url": "https://www.ithome.com.tw/news/181643"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 2,
+     "summary": "新語音模型可即時邊聽邊說並觀看鏡頭或螢幕，成為 ChatGPT 付費方案預設語音模型。",
+     "tags": [
+      "OpenAI",
+      "多模態"
+     ],
+     "title": "OpenAI推出支援全雙工視訊的模型GPT-Live-1.2",
+     "url": "https://www.ithome.com.tw/news/181641"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 3,
+     "summary": "AI 代理技能平臺出現大量冒名技能，凸顯 AI 代理生態系的供應鏈風險。",
+     "tags": [
+      "AI代理",
+      "技能平臺"
+     ],
+     "title": "近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+     "url": "https://www.ithome.com.tw/news/181638"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 4,
+     "summary": "Palo Alto Networks 宣布併購 Terra Security，強化對 AI 自動化攻擊的防禦能力。",
+     "tags": [
+      "併購",
+      "AI資安"
+     ],
+     "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻",
+     "url": "https://www.ithome.com.tw/news/181642"
+    }
+   ],
+   "updatedAt": "2026-12-25T08:14:17+08:00"
+  },
   {
    "actions": [
     "委外廠商管理：檢視委外廠商遠端維護與客服帳號，限制來源 IP、強制 MFA、定期更換密碼，並對端點監控 DLL 側載等可疑載入行為。",
