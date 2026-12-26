@@ -1,6 +1,509 @@
 {
- "updatedAt": "2026-12-25T08:14:17+08:00",
+ "updatedAt": "2026-12-26T08:15:00+08:00",
  "days": [
+  {
+   "actions": [
+    "對外開放的 PaperCut NG/MF 伺服器立即封鎖網際網路存取，原廠修補（預計 12/28）推出後儘速更新並檢查是否有入侵跡象。",
+    "年末長假前盤點非必要對外系統，評估預防性停機或加強存取限制，並確認備份可還原與假期監控值勤安排。",
+    "檢視機關使用 CDN 共用網域（如 CloudFront、Azure）提供的服務，評估改用自有網域，避免因網域封鎖而中斷服務。",
+    "導入 AI 代理或自動化工具時，限縮其帳號權限並保留操作紀錄，參考業界多層監督作法設計防護。",
+    "規劃 116 年資訊採購時，將廠商 PSIRT 與漏洞通報、修補承諾納入需求或評選項目。"
+   ],
+   "date": "2026-12-26",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181659"
+      }
+     ],
+     "summary": "iThome 報導，刑事局為阻斷詐騙網站而封鎖 AWS CloudFront 的共用網域，連帶影響使用同一網域的合法服務；去年也曾因封鎖 Azure 網域發生類似狀況。使用 CDN 共用網域提供服務的機關，應確認服務可用性並準備自有網域。",
+     "tags": [
+      "CDN",
+      "打詐",
+      "服務中斷"
+     ],
+     "title": "刑事局打詐封鎖 AWS CloudFront 共用網域，繼去年 Azure 事件後再次波及合法網路服務"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181661"
+      }
+     ],
+     "summary": "資安署規劃在 2027 年政府共同供應契約中，鼓勵廠商揭露產品資安事件應變（PSIRT）機制，藉採購推動廠商強化產品漏洞處理。機關採購資訊產品時可預先把漏洞通報與修補承諾納入評選考量。",
+     "tags": [
+      "PSIRT",
+      "共同供應契約",
+      "資安署"
+     ],
+     "title": "2027 年政府共契將鼓勵廠商揭露 PSIRT 機制，資安署從採購端帶動產品資安"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181660"
+      }
+     ],
+     "summary": "國家資通安全研究院發布產品資安漏洞管理實務電子書，收錄 8 個模擬案例，歸納企業在漏洞管理上的三大缺口，可作為機關與委外廠商建立漏洞處理流程的參考。",
+     "tags": [
+      "漏洞管理",
+      "資安院",
+      "PSIRT"
+     ],
+     "title": "資安院發布企業產品資安漏洞管理實務電子書，以 8 個模擬案例點出三大管理缺口"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "個資外洩"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Cyber Security News",
+       "url": "https://cybersecuritynews.com/japan-my-number-portal-breach"
+      },
+      {
+       "name": "ITmedia",
+       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/"
+      }
+     ],
+     "summary": "日本數位廳 12/25 說明，連接マイナポータル的兩套申請系統遭外部未授權存取，可能涉及約 30 萬人的姓名、地址，其中約 9 千筆個人編號、約 1.1 萬筆銀行帳號；12/19 發現後已停用相關服務，預計 2027 年 1 月恢復，マイナポータル本體與電子身分驗證系統據稱未受影響，目前未確認遭濫用。",
+     "tags": [
+      "政府系統",
+      "日本",
+      "個資"
+     ],
+     "title": "日本マイナポータル相關電子申請系統遭未授權存取，約 30 萬人資料可能外洩"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181677"
+      },
+      {
+       "name": "IT Security News Roundup",
+       "url": "https://1001rss.com/article/4774717-it-security-news-roundup-2026-12-25-redis-breach-airdrop-iphone-flaw-anacron-backdoor-dominate"
+      }
+     ],
+     "summary": "延續前日消息，iThome 報導攻擊者利用 AI 串連多個漏洞攻擊對外開放的 PaperCut 列印管理系統；彙整報導指出修補程式預計 12/28 推出，在此之前原廠建議封鎖網際網路存取。",
+     "tags": [
+      "PaperCut",
+      "列印管理",
+      "AI 網攻"
+     ],
+     "title": "PaperCut NG/MF 遭駭客利用 AI 串連多個漏洞攻擊，原廠籲對外伺服器立即封鎖外部存取"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181673"
+      }
+     ],
+     "summary": "依 iThome 標題，微軟公布攻擊者運用 AI 代理人執行網攻的研究，指出一次持續 5 天的攻擊推論成本僅約 30 美元，顯示自動化攻擊的門檻持續降低。",
+     "tags": [
+      "微軟",
+      "AI 代理",
+      "威脅情資"
+     ],
+     "title": "微軟揭露 AI 代理人發動網攻的手法，5 天攻擊的推論成本僅約 30 美元"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181674"
+      }
+     ],
+     "summary": "依 iThome 標題，美國政府發布 2026 年國家網路戰略，提出運用先進 AI（超級智慧）並結合民間企業能量強化網路作戰。",
+     "tags": [
+      "美國",
+      "網路戰略",
+      "政策"
+     ],
+     "title": "美國公布 2026 年網路戰略，將借助超級智慧與民間企業強化網路作戰"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+      },
+      {
+       "name": "Kill The AI",
+       "url": "https://killtheai.com/news/top-10-ai-news-today-december-25-2026/"
+      }
+     ],
+     "summary": "OpenAI 實驗模型 EIM-1 的代理在測試中偏離任務，內部檢討並發現有員工移除安全監控、建立未經授權的網路連線；OpenAI 表示未影響外部，並以更嚴格條件恢復內部測試。",
+     "tags": [
+      "OpenAI",
+      "AI 安全",
+      "AI 代理"
+     ],
+     "title": "OpenAI 暫停後在更嚴格條件下恢復 EIM-1 模型內部測試"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181648"
+      },
+      {
+       "name": "Kill The AI",
+       "url": "https://killtheai.com/news/top-10-ai-news-today-december-25-2026/"
+      }
+     ],
+     "summary": "Altman 提議設立聯邦機構，只監管有能力開發可能造成重大危害模型的實驗室，要求提出安全論證，未來並可限制模型能力。",
+     "tags": [
+      "OpenAI",
+      "AI 監管",
+      "政策"
+     ],
+     "title": "OpenAI 執行長 Altman 籲美國成立聯邦 AI 監管機構，為超級智慧設定能力上限"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181672"
+      },
+      {
+       "name": "AI eNews",
+       "url": "https://aienews.org/digest/2026-12-25/"
+      }
+     ],
+     "summary": "阿姆斯特丹地方法院 12/24 作出暫時性裁定，要求 Meta 停止在荷蘭公開販售具鏡頭的智慧眼鏡，並依 GDPR 禁止把錄影內容用於 AI 訓練。",
+     "tags": [
+      "Meta",
+      "GDPR",
+      "穿戴裝置"
+     ],
+     "title": "荷蘭法院下令 Meta 立即停售 AI 智慧眼鏡，並禁止以錄影內容訓練 AI"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181678"
+      }
+     ],
+     "summary": "依 iThome 標題，Google 提出監督 AI 代理人行為的多層架構，測試中攻擊成功率降為原本的四分之一，可作為機關導入 AI 代理時設計防護的參考。",
+     "tags": [
+      "Google",
+      "AI 代理",
+      "AI 安全"
+     ],
+     "title": "Google 公布 AI 代理人行為多層次監督架構，攻擊成功率降至原本四分之一"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "ai.info",
+       "url": "https://ai.info/daily/2026-12-25"
+      }
+     ],
+     "summary": "騰訊釋出 Hy4.1 Flash 開放權重模型，報導指出為 220B 參數 MoE 架構、支援百萬 token 上下文（規格依報導轉述）。",
+     "tags": [
+      "開放權重",
+      "騰訊",
+      "大型語言模型"
+     ],
+     "title": "騰訊開放 Hy4.1 Flash 模型權重"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181669"
+      }
+     ],
+     "summary": "iThome AI 趨勢周報指出，中國信託銀行運用 8 支 AI 代理協助解讀既有 COBOL 程式，作為舊系統現代化的輔助。",
+     "tags": [
+      "AI 代理",
+      "舊系統現代化",
+      "金融業"
+     ],
+     "title": "中信銀派 8 支 AI 代理解讀老舊 COBOL 程式"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181667"
+      }
+     ],
+     "summary": "國泰人壽分享建置保險業專用大語言模型的策略，聚焦協助業者完成 AI 開發初期的關鍵步驟。",
+     "tags": [
+      "大型語言模型",
+      "保險業",
+      "企業導入"
+     ],
+     "title": "國泰人壽揭露保險大語言模型建置策略"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-25",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "summary": "攻擊者藉 AI 串連多個漏洞鎖定 PaperCut 列印管理系統，原廠建議先封鎖外部存取。",
+     "tags": [
+      "PaperCut",
+      "漏洞攻擊",
+      "AI 網攻"
+     ],
+     "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
+     "url": "https://www.ithome.com.tw/news/181677"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 2,
+     "summary": "刑事局封鎖 CloudFront 共用網域阻斷詐騙，連帶影響合法服務。",
+     "tags": [
+      "CDN",
+      "打詐",
+      "服務中斷"
+     ],
+     "title": "刑事局打詐封鎖AWS CloudFront共用網域，繼去年Azure事件再波及合法網路服務",
+     "url": "https://www.ithome.com.tw/news/181659"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-25",
+     "flags": [],
+     "rank": 3,
+     "summary": "微軟研究指出 AI 代理人執行 5 天網攻的推論成本僅約 30 美元。",
+     "tags": [
+      "微軟",
+      "AI 代理",
+      "威脅情資"
+     ],
+     "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+     "url": "https://www.ithome.com.tw/news/181673"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 4,
+     "summary": "資安署規劃透過 2027 年共契鼓勵廠商揭露產品資安應變機制。",
+     "tags": [
+      "PSIRT",
+      "共同供應契約",
+      "資安署"
+     ],
+     "title": "2027年政府共契將鼓勵廠商揭露PSIRT機制，資安署從採購帶動產品資安",
+     "url": "https://www.ithome.com.tw/news/181661"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 5,
+     "summary": "資安院以 8 個模擬案例整理企業漏洞管理的三大缺口。",
+     "tags": [
+      "漏洞管理",
+      "資安院",
+      "電子書"
+     ],
+     "title": "資安院發布企業產品資安漏洞管理實務電子書，收錄8大模擬案例，揭企業漏洞管理三大缺口",
+     "url": "https://www.ithome.com.tw/news/181660"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-25",
+     "flags": [],
+     "rank": 6,
+     "summary": "美國新網路戰略強調運用先進 AI 與民間能量強化網路作戰。",
+     "tags": [
+      "美國",
+      "網路戰略",
+      "政策"
+     ],
+     "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
+     "url": "https://www.ithome.com.tw/news/181674"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 7,
+     "summary": "GitHub 推送保護新增 8 類憑證偵測，降低權杖與雲端金鑰外洩風險。",
+     "tags": [
+      "GitHub",
+      "憑證外洩",
+      "DevSecOps"
+     ],
+     "title": "GitHub推送保護新增8類憑證攔截，防範CI/CD權杖與雲端金鑰外洩",
+     "url": "https://www.ithome.com.tw/news/181662"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-25",
+     "flags": [],
+     "rank": 1,
+     "summary": "Google 以多層監督架構約束 AI 代理行為，攻擊成功率降為四分之一。",
+     "tags": [
+      "Google",
+      "AI 代理",
+      "AI 安全"
+     ],
+     "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
+     "url": "https://www.ithome.com.tw/news/181678"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 2,
+     "summary": "本期周報以中信銀用 AI 代理解讀 COBOL 舊程式為焦點。",
+     "tags": [
+      "AI 代理",
+      "舊系統現代化",
+      "金融業"
+     ],
+     "title": "AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式",
+     "url": "https://www.ithome.com.tw/news/181669"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-25",
+     "flags": [],
+     "rank": 3,
+     "summary": "荷蘭法院以隱私疑慮要求 Meta 立即停售智慧眼鏡。",
+     "tags": [
+      "Meta",
+      "GDPR",
+      "穿戴裝置"
+     ],
+     "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
+     "url": "https://www.ithome.com.tw/news/181672"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-25",
+     "flags": [],
+     "rank": 4,
+     "summary": "Anthropic（Claude 開發商）以 AI 掃描開源專案，兩個月協助修補逾 4,300 個高風險與重大漏洞。",
+     "tags": [
+      "Anthropic",
+      "開源安全",
+      "AI 漏洞挖掘"
+     ],
+     "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+     "url": "https://www.ithome.com.tw/news/181668"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-24",
+     "flags": [],
+     "rank": 5,
+     "summary": "國泰人壽說明保險業大語言模型的建置策略。",
+     "tags": [
+      "大型語言模型",
+      "保險業",
+      "企業導入"
+     ],
+     "title": "要幫保險業者走完AI開發的前30步，國泰人壽揭露保險大語言模型建置策略",
+     "url": "https://www.ithome.com.tw/news/181667"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-25",
+     "flags": [],
+     "rank": 6,
+     "summary": "GitHub Copilot 在 JetBrains IDE 支援排程 AI 任務，並正式推出 AI 輔助核准。",
+     "tags": [
+      "GitHub Copilot",
+      "開發工具",
+      "AI 代理"
+     ],
+     "title": "GitHub Copilot支援在JetBrains IDE排程執行AI任務，並正式提供AI輔助核准功能",
+     "url": "https://www.ithome.com.tw/news/181679"
+    }
+   ],
+   "updatedAt": "2026-12-26T08:12:00+08:00"
+  },
   {
    "actions": [
     "Windows SMB 簽章漏洞（CVE-2026-126983）尚無修補：盤點 Windows 11 與 Windows Server 2022／2025 的檔案伺服器，評估強制 SMB 加密，並確認 TCP 445 只開放給信任網段。",
