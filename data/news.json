@@ -1,6 +1,133 @@
 {
- "updatedAt": "2026-12-26T08:15:00+08:00",
+ "updatedAt": "2026-12-27T08:40:00+08:00",
  "days": [
+  {
+   "actions": [
+    "盤點機關 Linux 主機（特別是 Debian testing、Kali 與非 LTS 的 Ubuntu）的 anacron 套件版本，屬 2.3-46 至 2.3-53 者立即更新至發行版修正版本並檢查 root 排程異常。",
+    "使用 PaperCut NG/MF 的單位持續封鎖對外存取，並於原廠 12/28 發布修補版後儘速更新。",
+    "檢查機關線上繳費、報名等付款頁面引用的第三方腳本與 CDN，導入子資源完整性（SRI）與內容安全政策，並定期比對頁面是否被竄改。",
+    "盤點委外與 SaaS 服務（分析、客服、行銷工具）可存取的個資範圍，確認契約有資安事件通報時限與稽核條款。",
+    "年假前確認對外網站 WAF 規則為阻擋模式，並追蹤連假期間的告警值班與處理流程。"
+   ],
+   "date": "2026-12-27",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "供應鏈"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "oss-security (Openwall)",
+       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/20"
+      },
+      {
+       "name": "CVE-2026-159651",
+       "url": "https://cvefeed.io/vuln/detail/CVE-2026-159651"
+      }
+     ],
+     "summary": "Debian 安全團隊於 12/24 在 oss-security 公開，Google 研究人員稽核時發現上游 anacron 自 2025 年 12 月起被植入隱藏程式碼，影響 2.3-46 至 2.3-53 版，可讓攻擊者以 root 執行雜湊相符的 4KB 酬載。Debian unstable／testing、Kali rolling 與 Ubuntu 26.10 受影響，Debian 12/13 與 Ubuntu LTS 據報未受影響；已發布修正版，目前未見實際利用報告，但對應酬載尚未找到。使用 Linux 伺服器的機關應確認 anacron 版本。",
+     "tags": [
+      "Linux",
+      "供應鏈攻擊",
+      "後門"
+     ],
+     "title": "Debian、Kali 與 Ubuntu 測試版的 anacron 套件被植入後門，可以 root 權限執行特定酬載"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "個資事件"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"
+      },
+      {
+       "name": "ITmedia",
+       "url": "https://www.itmedia.co.jp/business/articles/2612/23/news082.html"
+      }
+     ],
+     "summary": "KFC Japan 表示，12/18 發現其使用的第三方雲端資料分析服務遭未授權存取，可能外洩的資料包括會員編號、姓名、電話、生日、Email 與 KFC 卡號，公司稱未儲存信用卡資料也未使用密碼。實際受影響人數仍在調查，已封鎖存取路徑並通報日本個人情報保護委員會。事件再次顯示 SaaS 與委外服務是個資外洩的主要破口。",
+     "tags": [
+      "個資外洩",
+      "SaaS",
+      "委外風險"
+     ],
+     "title": "日本肯德基委外雲端分析服務遭入侵，最多 1,745 萬名 App 會員資料可能外洩"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Cloud Security Alliance CISO Daily Briefing",
+       "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261226/"
+      }
+     ],
+     "summary": "根據 Guardio Labs 報告，同一集團透過共用的代收付表單與 CDN 在八國 300 多個付款頁面植入側錄載入程式，受害者包含財產稅、公用事業與社會福利繳費網站，並利用 WebRTC 外傳資料以避開 CSP 的 connect-src 限制。部分網站清除後約兩天又被重新植入，初始入侵途徑仍不明。提供線上繳費的機關應盤點第三方腳本與付款頁面完整性。",
+     "tags": [
+      "網頁側錄",
+      "第三方腳本",
+      "線上繳費"
+     ],
+     "title": "PartyLine 側錄集團在 300 多個繳費頁面植入盜刷程式，包含地方稅、水電與社福繳費入口"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "China Daily",
+       "url": "https://global.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html"
+      },
+      {
+       "name": "CGTN",
+       "url": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/share_amp.html"
+      }
+     ],
+     "summary": "中國全國人大常委會將於 12/28 至 31 召開會議，審議國務院提請的人工智慧法草案，官方稱這是邁向專門 AI 立法的一步，目前尚未公布條文內容。現行規範主要依《生成式人工智慧服務管理暫行辦法》與 AI 生成內容標識辦法等規定。",
+     "tags": [
+      "AI 法規",
+      "中國",
+      "立法"
+     ],
+     "title": "中國全國人大常委會 12/28–31 會期將審議國務院提出的人工智慧法草案"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Windows Latest",
+       "url": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/"
+      }
+     ],
+     "summary": "Windows Latest 實測指出，記事本的撰寫、改寫、摘要功能與小畫家的影像產生功能，需先登入 Microsoft 帳戶再訂閱 Microsoft 365 才能使用；小畫家的生成式清除與移除背景仍免費且可離線使用。機關若未開放個人帳戶登入，相關 AI 按鈕會顯示但無法使用，可評估以群組原則隱藏以減少使用者疑問。",
+     "tags": [
+      "Windows 11",
+      "Microsoft 365",
+      "生成式 AI"
+     ],
+     "title": "Windows 11 記事本與小畫家的 AI 功能須登入 Microsoft 帳戶並訂閱 Microsoft 365"
+    }
+   ],
+   "ithome": [],
+   "updatedAt": "2026-12-27T08:40:00+08:00"
+  },
   {
    "actions": [
     "對外開放的 PaperCut NG/MF 伺服器立即封鎖網際網路存取，原廠修補（預計 12/28）推出後儘速更新並檢查是否有入侵跡象。",
