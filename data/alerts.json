@@ -1,10 +1,21 @@
 {
  "note": "公開版只收錄資安院一般警訊；EWA／INT 等機關專屬通報、標示 TLP 的內容，以及 SOC 與安碁通報不放在公開網站。",
- "updatedAt": "2026-12-28T08:35:00+08:00",
+ "updatedAt": "2026-12-28T09:20:00+08:00",
  "days": [
   {
+   "date": "2026-12-28",
+   "updatedAt": "2026-12-28T09:20:00+08:00",
+   "period": {
+    "from": "2026-12-25T00:00:00+08:00",
+    "to": "2026-12-28T09:20:00+08:00"
+   },
+   "alertCount": 0,
+   "note": "此期間無資安院通報",
+   "items": []
+  },
+  {
    "date": "2026-12-27",
-   "updatedAt": "2026-12-27T08:40:00+08:00",
+   "updatedAt": "2026-12-28T09:20:00+08:00",
    "period": {
     "from": "2026-12-26T00:00:00+08:00",
     "to": "2026-12-27T08:40:00+08:00"
@@ -938,6 +949,7 @@
      "publishedAt": "2026-11-27T10:48:16+08:00",
      "receivedAt": "2026-11-27T11:24:52+08:00",
      "source": "資安院",
+     "summary": "網路子系統無鎖定存取 Socket 時參考計數缺乏記憶體排序保證，遠端攻擊者可傳送特製封包觸發競爭條件，造成核心當機或執行任意程式碼；評估指標：已知被利用[否]、被自動化利用[否]、影響[完全控制]。",
      "title": "Linux Kernel存在高風險安全漏洞(CVE-2026-99676)，請儘速確認並進行處置",
      "tlp": ""
     }
@@ -1288,7 +1300,7 @@
     "to": "2026-11-16T19:40:00+08:00"
    },
    "alertCount": 7,
-   "note": "資安院 7 則公開警訊",
+   "note": "資安院 7 則（Oracle PHP、微軟 11 月更新含 Outlook 漏洞已遭利用；Apache HTTP/2、Linux Kernel、Linux APT、Veeam、Zyxel GS1900 高風險漏洞）",
    "items": [
     {
      "action": "更新至官方修補版本；曝露於公眾網路者 3 天內、未曝露者 60 天內完成處置，暫時可停用 HTTP/2",
@@ -1387,6 +1399,7 @@
      "tlp": ""
     },
     {
+     "action": "儘速安裝 11 月份安全性更新；Outlook CVE-2026-124194 已遭利用（NTLMv2 雜湊外洩），14 天內完成修補",
      "dupCount": 1,
      "eventType": "漏洞預警",
      "flags": [
@@ -1395,6 +1408,7 @@
      "id": "NICS-ANA-2026-0001044",
      "kind": "ANA",
      "level": "高",
+     "platform": "Windows、Office（Outlook/Word/Excel/SharePoint）、Exchange Server、SQL Server、AD DS、DNS、RDP 等；共 1095 個漏洞，269 個高風險",
      "priority": "緊急",
      "public": true,
      "publishedAt": "2026-11-16T11:28:23+08:00",
