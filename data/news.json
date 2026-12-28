@@ -1,6 +1,266 @@
 {
- "updatedAt": "2026-12-27T08:40:00+08:00",
+ "updatedAt": "2026-12-28T08:30:00+08:00",
  "days": [
+  {
+   "actions": [
+    "使用 PaperCut NG/MF 的單位在原廠修補版（台灣時間 12/29 上午）釋出後立即更新，更新前維持封鎖外部存取並檢查伺服器異常帳號與排程。",
+    "使用 Proxmox VE 的單位檢視主控台與容器權限設定，套用 CVE-2026-157312 修補版本。",
+    "針對 AI 代理式自動化攻擊，確認對外網站 WAF 為阻擋模式、登入失敗與異常流量告警有人值班處理，連假後回顧期間日誌。",
+    "訂定 AI 代理使用規範：不得將公務帳號密碼存放在第三方 AI 代理的代登入功能，並提醒同仁提示注入風險。",
+    "年底人員調任、離職集中，依人員異動通知如期停用或移轉帳號權限。"
+   ],
+   "date": "2026-12-28",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [
+      "AI 網攻"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Bloomberg（引述財新）",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+      },
+      {
+       "name": "AI eNews 12/27 摘要",
+       "url": "https://aienews.org/digest/2026-12-27/"
+      }
+     ],
+     "summary": "彭博引述財新報導，攻擊者在 12/24 平安夜利用 AI 工具同時鎖定中國 50 多家第三方支付業者，至少一家因詐騙轉帳損失數百萬元人民幣。攻擊選在長假期間、以 AI 大量自動化，與近期多起 AI 代理式攻擊手法相近；詳細技術細節尚未公開。",
+     "tags": [
+      "金融",
+      "AI 網攻",
+      "支付"
+     ],
+     "title": "中國逾 50 家第三方支付業者平安夜遭 AI 輔助網攻，至少一家被盜轉數百萬人民幣"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "AI 網攻"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "AsiaOne",
+       "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"
+      },
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/ai-news-today"
+      }
+     ],
+     "summary": "新加坡警察部隊與網路安全局 12/27 發表聯合聲明，指出近期多起資料外洩（包括影響約 110 萬人的 NHG Health 事件）使用了 ARTEX、CyberStrikeAI 與 Cairn 等代理式攻擊框架。這是政府首度公開點名特定 AI 攻擊工具，ARTEX 先前也被指攻擊美國政府機關與國防供應商。",
+     "tags": [
+      "AI 代理",
+      "資料外洩",
+      "新加坡"
+     ],
+     "title": "新加坡警方與網安局點名 ARTEX、CyberStrikeAI、Cairn 等 AI 代理攻擊框架為近期資料外洩元凶"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Cyber Sec Guru",
+       "url": "https://thecybersecguru.com/news/coinbase-hack-christmas-day-platform-bug/"
+      },
+      {
+       "name": "IT Security News",
+       "url": "https://www.itsecuritynews.info/hackers-exploit-coinbase-deposit-processing-bug-to-steal-corporate-funds/"
+      }
+     ],
+     "summary": "Coinbase 於 12/25 證實攻擊者利用其平臺入金處理流程的漏洞，取走公司自有資金；公司表示客戶帳戶、客戶資金與底層系統未遭入侵。區塊鏈分析人士觀察到大量鏈上異動，外傳金額約 8,000 萬美元，尚未證實。",
+     "tags": [
+      "加密貨幣",
+      "漏洞攻擊"
+     ],
+     "title": "Coinbase 聖誕節揭露平臺漏洞遭利用，公司自有資金被盜，稱客戶帳戶與資產未受影響"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "IT Security News",
+       "url": "https://www.itsecuritynews.info/proxmox-ve-cve-2026-157312-console-flaw-lets-container-users-run-commands-as-root-on-the-host/"
+      },
+      {
+       "name": "The Cyber Sec Guru",
+       "url": "https://thecybersecguru.com/exploits/proxmox-root-exploit-cve-2026-157312/"
+      }
+     ],
+     "summary": "Proxmox VE 主控台元件存在權限提升漏洞 CVE-2026-157312，在有漏洞的設定下，僅具有限主控台權限的使用者（或容器使用者）可能以 root 身分在主機執行指令。目前報導未提及已遭利用；使用 Proxmox 建置虛擬化環境的單位應盡快套用更新並檢視主控台權限。",
+     "tags": [
+      "虛擬化",
+      "權限提升",
+      "Proxmox"
+     ],
+     "title": "Proxmox VE 主控台漏洞 CVE-2026-157312，特定設定下可從受限權限提升為主機 root"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "PaperCut 原廠預告",
+       "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+      },
+      {
+       "name": "CSA CISO Daily Briefing",
+       "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261226/"
+      }
+     ],
+     "summary": "PaperCut 先前警告對外開放的 NG/MF 伺服器正遭多階段攻擊，並預告修補版於 12/28 23:00 UTC 釋出，在此之前建議將對外伺服器下線或封鎖外部存取。目前仍無 CVE 編號；原廠稱攻擊鏈由 AI 生成，尚無公開技術證據。",
+     "tags": [
+      "PaperCut",
+      "修補",
+      "列印管理"
+     ],
+     "title": "PaperCut NG/MF 修補版依原廠預告於 12/28 23:00 UTC（台灣時間 12/29 上午 7 時）釋出"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Google DeepMind",
+       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/ai-news-today"
+      }
+     ],
+     "summary": "Google DeepMind 12/27 發表文章，說明最新 Gemini 模型將阻擋破解廣泛部署密碼機制的用途，但仍允許密碼學教學、後量子密碼遷移與防禦性資安審查。AI Weekly 指出，這是繼 Anthropic（Claude 的開發公司）與 OpenAI 之後，第三家採取類似限制的美國大型 AI 實驗室。",
+     "tags": [
+      "AI 安全",
+      "密碼學",
+      "Gemini"
+     ],
+     "title": "Google DeepMind 為 Gemini 加入密碼分析防護，拒絕協助破解廣泛使用的加密機制"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+      },
+      {
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10980844"
+      }
+     ],
+     "summary": "SK 海力士 12/27 宣布提前開始量產 8 層堆疊、32GB 的 HBM4E，據報每腳位速度 16 Gbps、能效較 HBM4 提升逾兩成。HBM 是 AI 加速器的關鍵元件，三星預計 2027 年上半年量產，兩家在 AI 記憶體的競爭持續升溫。",
+     "tags": [
+      "AI 晶片",
+      "HBM",
+      "半導體"
+     ],
+     "title": "SK 海力士提前量產 8 層 32GB HBM4E 記憶體，三星預計 2027 上半年跟進"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Nikkei Asia",
+       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+      }
+     ],
+     "summary": "日經亞洲報導，中國 AI 新創 DeepSeek 與月之暗面（Moonshot AI）正轉向採用華為的 AI 晶片，以降低對輝達的依賴。這與美國晶片出口管制持續收緊、中國推動 AI 算力自主的趨勢一致。",
+     "tags": [
+      "AI 晶片",
+      "中國",
+      "華為"
+     ],
+     "title": "日經：DeepSeek 與月之暗面改用華為晶片，降低對輝達依賴"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+      },
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/ai-news-today"
+      }
+     ],
+     "summary": "OpenAI 表示其 AI 系統已證明 BSD 猜想的更強版本，並在 GitHub 公開數千頁手稿與 Lean 形式化程式碼，延伸先前只涵蓋秩的宣稱。據報外部數學家尚未完成檢驗，結果目前應視為 OpenAI 的說法。",
+     "tags": [
+      "AI 研究",
+      "數學",
+      "OpenAI"
+     ],
+     "title": "OpenAI 宣稱 AI 已證明 Birch–Swinnerton-Dyer 猜想的強化版本，仍待數學家驗證"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+      }
+     ],
+     "summary": "Anthropic（Claude 的開發公司）開始在美國分批向 Pro、Max 與 Ultra 訂閱者開放 Saved Logins 測試版，讓 Claude 以加密方式儲存網站帳密並代為登入。據 TNW 報導，Anthropic 也提醒 Claude 可能在使用者察覺前執行網頁中隱藏的提示注入指令。",
+     "tags": [
+      "AI 代理",
+      "帳號安全",
+      "Claude"
+     ],
+     "title": "Anthropic 推出 Claude「Saved Logins」測試功能，可代使用者登入網站，並提醒提示注入風險"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10980937"
+      }
+     ],
+     "summary": "韓國先驅報報導，三星將於 1/4 CES 預展發表製造用人形機器人 HR（身高 176 公分）與研究用小型機種，計畫 2027 年下半年在生產與物流產線試行。",
+     "tags": [
+      "人形機器人",
+      "CES",
+      "三星"
+     ],
+     "title": "三星將在 CES 2027 前發表兩款自研人形機器人，2027 下半年導入產線試行"
+    }
+   ],
+   "ithome": [],
+   "updatedAt": "2026-12-28T08:30:00+08:00"
+  },
   {
    "actions": [
     "盤點機關 Linux 主機（特別是 Debian testing、Kali 與非 LTS 的 Ubuntu）的 anacron 套件版本，屬 2.3-46 至 2.3-53 者立即更新至發行版修正版本並檢查 root 排程異常。",
