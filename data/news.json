@@ -1,6 +1,386 @@
 {
- "updatedAt": "2026-12-28T08:30:00+08:00",
+ "updatedAt": "2026-12-29T08:20:00+08:00",
  "days": [
+  {
+   "date": "2026-12-29",
+   "updatedAt": "2026-12-29T08:20:00+08:00",
+   "items": [
+    {
+     "region": "國內",
+     "category": "資安",
+     "rank": 1,
+     "title": "5 家上市櫃公司 12/24–28 接連揭露資安事件，瑞興銀行與晶豪科證實遭駭客攻擊",
+     "summary": "瑞興銀行、長榮航太、雄獅旅遊、晶豪科與華邦電於聖誕節前後陸續發布重大訊息，其中瑞興銀行數位開戶平臺遭濫用，暗網另有人宣稱握有晶豪科資料（尚未證實）。年底長假前企業資安事件密集，機關委外廠商也需留意。",
+     "flags": [],
+     "tags": [
+      "資安事件",
+      "上市櫃公司",
+      "金融業"
+     ],
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181697"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 1,
+     "title": "PaperCut NG/MF 零時差漏洞遭 AI 輔助攻擊串連利用，原廠釋出 26.0.8／25.0.15 修補版",
+     "summary": "PaperCut 證實攻擊者串連多個漏洞攻擊 NG/MF 列印管理伺服器，修補版本為 26.0.8 與 25.0.15，24 版以前不提供回溯修補。原廠建議修補前先中斷伺服器對外連線、比對 IoC，疑似遭入侵者應重建伺服器並由乾淨備份還原。",
+     "flags": [
+      "已遭利用",
+      "零時差"
+     ],
+     "tags": [
+      "PaperCut",
+      "零時差",
+      "列印管理"
+     ],
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181707"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 2,
+     "title": "SOCRadar：ARTEX AI 攻擊框架被用來鎖定 51 個美國政府單位與國防供應鏈，AI 代理冒充軍官註冊平臺",
+     "summary": "研究人員發現攻擊者以開源 AI 滲透框架 ARTEX 鎖定美國政府機關與國防供應商，部分 AI 代理冒充美國空軍上校註冊國防部 DevSecOps 平臺，並竊走槍械製造商約 12GB 資料。AI 代理自動化攻擊已從掃描延伸到社交工程與身分冒用。",
+     "flags": [
+      "社交工程"
+     ],
+     "tags": [
+      "ARTEX",
+      "AI代理攻擊",
+      "政府機關"
+     ],
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181703"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 3,
+     "title": "MongoDB 修補 Ops Manager 密碼重設流程重大漏洞，未經驗證者可能接管管理帳號",
+     "summary": "MongoDB 一次修補 14 個漏洞，其中 Ops Manager 的 CVE-2026-155101（CVSS 4.0 9.3）與 CVE-2026-159120（9.2）出在密碼重設流程，可能讓未經驗證攻擊者取得 Global Owner 管理權限。目前未見遭實際利用的報告，使用者應儘速升級。",
+     "flags": [],
+     "tags": [
+      "MongoDB",
+      "漏洞",
+      "資料庫"
+     ],
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181695"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 4,
+     "title": "韓國海關入境申報網站疑遭 AI 工具輔助攻擊，約 86 萬旅客個資與護照部分號碼恐外洩",
+     "summary": "韓國關稅廳 12/22 發現入境申報網站遭未授權存取，外洩資料可能包含姓名、出生日期與護照號碼前 3 碼，當局懷疑攻擊者使用 AI 工具。政府對外服務網站的個資保護與異常存取偵測再受關注。",
+     "flags": [],
+     "tags": [
+      "個資外洩",
+      "政府網站",
+      "韓國"
+     ],
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181690"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 5,
+     "title": "新加坡公立醫療集團 NHG Health 約 110 萬人個資遭未授權存取，破口指向雲端 CRM 與第三方問卷程式",
+     "summary": "NHG Health 指出雲端 CRM 系統於 8–9 月間遭存取 3 次，直到 12/22 才發現；初步原因是第三方問卷應用程式弱點與工作階段金鑰遭濫用，醫療紀錄與財務資料未受影響。",
+     "flags": [],
+     "tags": [
+      "個資外洩",
+      "醫療",
+      "第三方風險"
+     ],
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181692"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 6,
+     "title": "Eclipse Adoptium 自動化帳號遭濫用，CI/CD 憑證外洩、Temurin 17 下載中繼資料遭竄改",
+     "summary": "攻擊者濫用 Adoptium 兩個 GitHub 自動化帳號，外洩 CI/CD 憑證並以外洩金鑰重新簽署 Temurin 17 Linux x64 下載資訊；官方 12/24 暫停 API、12/25 恢復，目前未發現官方 JDK 二進位檔遭竄改。",
+     "flags": [],
+     "tags": [
+      "供應鏈攻擊",
+      "Java",
+      "CI/CD"
+     ],
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181700"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "資安",
+     "rank": 7,
+     "title": "Mistral AI 揭露 Vibe 雲端沙箱遭入侵，11 月初建立的沙箱內程式碼與工作階段紀錄恐外洩",
+     "summary": "Mistral 12/24 起通知客戶，有攻擊者存取 11/3–4 建立的少量 Vibe 沙箱，可能接觸 GitHub 儲存庫、上傳檔案與對話紀錄；公司已撤銷遭竊憑證並停用相關沙箱。使用 AI 開發平臺連結程式碼庫的單位應檢視權杖。",
+     "flags": [],
+     "tags": [
+      "AI平臺",
+      "資料外洩",
+      "Mistral"
+     ],
+     "sources": [
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 7,
+     "title": "OpenAI 與 Anthropic 現任及前任研究人員在州檢察長訴訟中宣誓指控公司為加速推出而降低安全標準",
+     "summary": "7 名研究人員的宣誓聲明提交於羅德島等 4 州檢察長提起的訴訟，該案也列名 Google、Meta 等業者，並要求先經獨立審查才可推出先進模型。OpenAI 為被點名主管辯護；Anthropic（Claude 的開發商）表示不同意相關指控，但支持立法要求獨立評估（依媒體報導轉述）。",
+     "flags": [],
+     "tags": [
+      "AI治理",
+      "AI安全",
+      "訴訟"
+     ],
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/openai-anthropic-researchers-allege-safety-cuts-in-court-filings"
+      }
+     ]
+    },
+    {
+     "region": "國外",
+     "category": "AI",
+     "rank": 8,
+     "title": "中國 Podcast 基礎服務商聲湃宣布封鎖 Anthropic 爬蟲與 Claude 相關存取",
+     "summary": "聲湃表示將阻擋 Claude 爬蟲及透過 Claude 存取其音訊、API 與 MCP 服務，理由是爬取量過大，以及 Anthropic 限制以最新 Claude 模型進行預訓練研究。AI 業者與內容平臺間的資料存取對立持續升溫（Claude 為 Anthropic 開發，僅轉述報導）。",
+     "flags": [],
+     "tags": [
+      "AI爬蟲",
+      "資料授權",
+      "Anthropic"
+     ],
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181688"
+      }
+     ]
+    }
+   ],
+   "actions": [
+    "使用 PaperCut NG/MF 的單位立即更新至 26.0.8 或 25.0.15；更新前先阻擋伺服器的對外與對內網際網路連線，並比對原廠公布的 IoC。",
+    "盤點 MongoDB Ops Manager、HPE iLO 7 等管理介面，依原廠公告修補，並確認管理介面不直接暴露於網際網路。",
+    "檢視開源與委外供應鏈：Java（Temurin）等安裝套件下載後驗證簽章與雜湊；CI/CD 與 AI 開發平臺連結的程式碼庫權杖定期輪替。",
+    "年底長假前強化監控與值班：留意帳號暴力登入、異常帳號建立或身分冒用的 AI 代理攻擊，高權限帳號全面啟用多因素驗證，非必要對外服務評估預防性關閉。"
+   ],
+   "ithome": [
+    {
+     "category": "資安",
+     "rank": 1,
+     "title": "ARTEX鎖定美國政府及其供應鏈，冒充軍官及竊取敏感資料",
+     "url": "https://www.ithome.com.tw/news/181703",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "研究人員發現 AI 攻擊框架 ARTEX 被用來攻擊 51 個美國政府單位與國防供應商，並冒充軍官註冊平臺竊資。",
+     "tags": [
+      "AI代理攻擊",
+      "政府機關",
+      "供應鏈"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 2,
+     "title": "5家上市櫃公司接連揭露資安事件，瑞興銀行與晶豪科技透露遭到駭客攻擊",
+     "url": "https://www.ithome.com.tw/news/181697",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "瑞興銀行、晶豪科等 5 家上市櫃公司於 12/24–28 間發布資安事件重訊。",
+     "tags": [
+      "資安事件",
+      "上市櫃公司",
+      "臺灣"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 3,
+     "title": "MongoDB修補Ops Manager重大漏洞，涉及可能導致未經驗證攻擊者取得管理權限的密碼重設流程缺陷",
+     "url": "https://www.ithome.com.tw/news/181695",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "MongoDB 修補 14 個漏洞，其中 Ops Manager 密碼重設流程的 2 個重大漏洞可能讓攻擊者接管管理帳號。",
+     "tags": [
+      "MongoDB",
+      "漏洞",
+      "資料庫"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 4,
+     "title": "加密貨幣交易所Coinbase遭遇漏洞利用攻擊，恐有逾8,000萬美元加密貨幣遭竊",
+     "url": "https://www.ithome.com.tw/news/181689",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "Coinbase 證實聖誕節存款處理漏洞遭利用、公司資金被盜，漏洞已修補但未公布損失金額。",
+     "tags": [
+      "加密貨幣",
+      "漏洞利用",
+      "金融"
+     ],
+     "flags": [
+      "已遭利用"
+     ]
+    },
+    {
+     "category": "資安",
+     "rank": 5,
+     "title": "韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客個資、護照資料",
+     "url": "https://www.ithome.com.tw/news/181690",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "韓國海關入境申報網站疑遭 AI 輔助攻擊，約 86 萬名旅客的個資與部分護照號碼可能外洩。",
+     "tags": [
+      "個資外洩",
+      "政府網站",
+      "AI攻擊"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 6,
+     "title": "新加坡公立醫療集團約110萬人個資遭未授權存取，涉及雲端CRM系統及第三方問卷應用程式弱點",
+     "url": "https://www.ithome.com.tw/news/181692",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "NHG Health 雲端 CRM 遭未授權存取，約 110 萬人個資受影響，破口指向第三方問卷程式。",
+     "tags": [
+      "個資外洩",
+      "醫療",
+      "第三方風險"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 7,
+     "title": "Eclipse Adoptium自動化帳號遭濫用，CI/CD憑證外洩、Temurin下載連結遭竄改",
+     "url": "https://www.ithome.com.tw/news/181700",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "Adoptium 的 GitHub 自動化帳號遭濫用，CI/CD 憑證外洩且 Temurin 17 下載資訊遭竄改。",
+     "tags": [
+      "供應鏈攻擊",
+      "Java",
+      "CI/CD"
+     ],
+     "flags": []
+    },
+    {
+     "category": "資安",
+     "rank": 8,
+     "title": "【資安日報】12月28日，ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
+     "url": "https://www.ithome.com.tw/news/181707",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "12/28 資安日報彙整 ARTEX 攻擊美國政府、韓國海關與新加坡醫療個資外洩、PaperCut 攻擊等消息。",
+     "tags": [
+      "資安日報",
+      "AI代理攻擊",
+      "個資外洩"
+     ],
+     "flags": []
+    },
+    {
+     "category": "AI",
+     "rank": 1,
+     "title": "Google跟進Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術",
+     "url": "https://www.ithome.com.tw/news/181686",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "Google 更新生成式 AI 禁止使用政策，並在最新 Gemini 模型加入密碼分析防護機制。",
+     "tags": [
+      "Gemini",
+      "密碼學",
+      "AI政策"
+     ],
+     "flags": []
+    },
+    {
+     "category": "AI",
+     "rank": 2,
+     "title": "SK海力士提前量產HBM4E，能源效率較前代提升逾20%",
+     "url": "https://www.ithome.com.tw/news/181691",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "SK 海力士提前量產 8 層 32GB HBM4E，能源效率較 HBM4 提升逾兩成。",
+     "tags": [
+      "HBM",
+      "記憶體",
+      "AI晶片"
+     ],
+     "flags": []
+    },
+    {
+     "category": "AI",
+     "rank": 3,
+     "title": "中國Podcast服務業者聲湃限制Anthropic爬蟲存取內容",
+     "url": "https://www.ithome.com.tw/news/181688",
+     "date": "2026-12-28",
+     "approx": false,
+     "summary": "聲湃宣布封鎖 Claude 爬蟲與相關存取，理由包括爬取量過大與 Anthropic 的使用限制。",
+     "tags": [
+      "AI爬蟲",
+      "Anthropic",
+      "資料授權"
+     ],
+     "flags": []
+    }
+   ]
+  },
   {
    "actions": [
     "使用 PaperCut NG/MF 的單位在原廠修補版（台灣時間 12/29 上午）釋出後立即更新，更新前維持封鎖外部存取並檢查伺服器異常帳號與排程。",
