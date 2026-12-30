@@ -1,44 +1,692 @@
 {
- "updatedAt": "2026-12-29T08:20:00+08:00",
+ "updatedAt": "2026-12-30T08:20:00+08:00",
  "days": [
   {
-   "date": "2026-12-29",
-   "updatedAt": "2026-12-29T08:20:00+08:00",
+   "actions": [
+    "檢視機關對外與跨機關介接的 API：身分驗證流程、呼叫頻率限制與異常流量告警是否到位，並以多種工具交叉做源碼與滲透檢測（參考 MyData 事件中單一工具未能找出弱點的情形）。",
+    "使用 VMware vCenter 的單位立即依 Broadcom 公告修補，並檢查 SSO 帳號與目錄查詢紀錄；使用 Citrix Endpoint Management／XenMobile 者修補 CVE-2026-90436 並輪替服務中儲存的所有憑證。",
+    "盤點 SonicWall SMA 1000、Nusoft 防火牆等邊界與遠端存取設備，依 CISA KEV 與資安院警訊盡速更新，管理介面不直接暴露於網際網路。",
+    "自動化與 AI 開發環境：檢查近期下載的 Ansible Galaxy collection、npm 與 PyPI 套件，以及 MCP／AI 代理相關元件，輪替 GitHub 與 AI 服務權杖。",
+    "年底連假前提醒同仁：MyData 等個資事件後常出現假冒政府機關的簡訊與郵件，不點擊連結、不提供帳密；資安值班人員留意帳號暴力登入與異常帳號異動。"
+   ],
+   "date": "2026-12-30",
    "items": [
     {
-     "region": "國內",
      "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
      "rank": 1,
-     "title": "5 家上市櫃公司 12/24–28 接連揭露資安事件，瑞興銀行與晶豪科證實遭駭客攻擊",
-     "summary": "瑞興銀行、長榮航太、雄獅旅遊、晶豪科與華邦電於聖誕節前後陸續發布重大訊息，其中瑞興銀行數位開戶平臺遭濫用，暗網另有人宣稱握有晶豪科資料（尚未證實）。年底長假前企業資安事件密集，機關委外廠商也需留意。",
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181788"
+      }
+     ],
+     "summary": "數位發展部研判駭客以 AI 工具繞過 MyData 身分驗證機制，透過與內政部戶政系統介接的 API 以少量多次方式取得戶籍與身分證相關資料，可能涉及 458,986 戶。數發部 12/16 發現流量異常後依資安法 1 小時內通報第 3 級事件並停用有弱點的驗證程式；該程式上線前後多次檢測與滲透測試未發現問題。12/30 上午 10 時開放民眾查詢，不會以簡訊或電子郵件通知，民眾應提防假冒通知的詐騙。",
+     "tags": [
+      "個資外洩",
+      "API安全",
+      "政府機關"
+     ],
+     "title": "MyData 介接戶政 API 遭繞過身分驗證，約 45.9 萬戶戶籍資料疑遭不當下載"
+    },
+    {
+     "category": "資安",
      "flags": [],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181736"
+      }
+     ],
+     "summary": "資安院發布新軟系統防火牆跨站指令碼漏洞警訊，影響 23 款機型，國內暴露於網際網路的設備超過 2,000 臺。使用該品牌防火牆的單位應依原廠公告更新韌體，並限制管理介面只能由內部存取。",
+     "tags": [
+      "防火牆",
+      "邊界設備",
+      "資安院"
+     ],
+     "title": "資安院示警新軟（Nusoft）23 款防火牆 XSS 漏洞 CVE-2026-151199，國內逾 2,000 臺設備暴露"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181716"
+      }
+     ],
+     "summary": "僑務委員會發現獎學金申請系統資料異常外傳，約 5,400 名僑生的個人資料可能外洩。年底公部門接連發生系統遭入侵與個資事件，委外建置的申請系統須特別檢視存取控管與日誌。",
+     "tags": [
+      "個資外洩",
+      "政府機關",
+      "委外系統"
+     ],
+     "title": "僑委會獎學金申請系統遭駭，約 5,400 名僑生個資恐外洩"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181744"
+      }
+     ],
+     "summary": "三商家購與宏塑先後發布重大訊息，分別揭露會員資料遭未授權存取與伺服器遭勒索加密攻擊。年底上市櫃公司資安事件持續增加，機關的委外廠商與供應商也應提高警覺。",
      "tags": [
       "資安事件",
       "上市櫃公司",
-      "金融業"
+      "勒索軟體"
      ],
+     "title": "三商家購會員資料遭未授權存取、宏塑伺服器遭加密攻擊"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181750"
+      }
+     ],
+     "summary": "研究人員觀察到 VMware vCenter 重大漏洞細節公開僅 5 天就出現實際攻擊，攻擊者入侵後在 69 秒內取得超過 1,500 筆 SSO 目錄資料。使用 vCenter 的單位應立即依 Broadcom 公告修補，並檢查 SSO 帳號與目錄查詢紀錄。",
+     "tags": [
+      "VMware",
+      "虛擬化",
+      "SSO"
+     ],
+     "title": "VMware vCenter 重大漏洞公開 5 天即遭利用，攻擊者 69 秒內竊取逾 1,500 筆 SSO 目錄資料"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+      },
+      {
+       "name": "SecurityOnline",
+       "url": "https://securityonline.info/xenmobile-rce-cve-2026-90436/"
+      }
+     ],
+     "summary": "Citrix 證實攻擊者從 Citrix Endpoint Management 雲端服務複製客戶資料，並建議所有客戶輪替服務中儲存的全部憑證，即使未被通知也一樣。另有報導指出 Citrix XenMobile Server 遠端程式碼執行漏洞 CVE-2026-90436 已遭積極利用。",
+     "tags": [
+      "Citrix",
+      "MDM",
+      "憑證輪替"
+     ],
+     "title": "Citrix Endpoint Management 雲端服務遭入侵、客戶資料被複製；XenMobile 漏洞 CVE-2026-90436 遭利用"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181746"
+      },
+      {
+       "name": "SecurityOnline",
+       "url": "https://securityonline.info/cisa-kev-sonicwall-movable-type-rocket/"
+      }
+     ],
+     "summary": "美國 CISA 將 SonicWall SMA 1000、Six Apart Movable Type 與 Rocket Software 終端模擬器等 3 個漏洞列入已知遭利用漏洞目錄。使用 SonicWall SMA 1000 遠端存取設備的單位應優先確認版本並修補。",
+     "tags": [
+      "CISA KEV",
+      "SonicWall",
+      "VPN"
+     ],
+     "title": "CISA 將 SonicWall SMA 1000 等 3 個遭利用漏洞列入 KEV，要求聯邦機關 12/31 前修補"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "零時差",
+      "免認證 RCE"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+      }
+     ],
+     "summary": "HaloPSA 的免登入攻擊鏈 Halo2Shell 公開後，原廠於 12/27 將所有代管執行個體下線並完成修補，隨後證實有未修補的自建伺服器遭到攻擊，可取得管理員權限並在 Windows 伺服器執行命令。該漏洞目前沒有 CVE 編號。",
+     "tags": [
+      "IT服務管理",
+      "零時差",
+      "MSP"
+     ],
+     "title": "HaloPSA 免登入漏洞 Halo2Shell 遭利用，原廠先關閉全部雲端代管服務"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "零時差"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181739"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+      }
+     ],
+     "summary": "StepSecurity 指出攻擊者在 Ansible Galaxy 上傳會查詢資料庫中使用者 GitHub OAuth 權杖的惡意 collection，官方已關閉平臺並輪替憑證，目前未公開權杖遭實際濫用的證據。近期下載過 Galaxy collection 的自動化環境應檢查來源並輪替相關權杖。",
+     "tags": [
+      "供應鏈攻擊",
+      "自動化",
+      "GitHub"
+     ],
+     "title": "Ansible Galaxy 遭零時差攻擊，攻擊者上架惡意 collection 鎖定使用者 GitHub OAuth 權杖"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181747"
+      }
+     ],
+     "summary": "Naver Cloud 的代管 Kubernetes 服務遭攻擊，約 200 家公部門客戶受影響，部分管理員資訊外洩。使用公有雲代管服務的機關應確認雲端管理帳號啟用多因素驗證並定期輪替金鑰。",
+     "tags": [
+      "雲端服務",
+      "公部門",
+      "Kubernetes"
+     ],
+     "title": "韓國 Naver Cloud 代管 Kubernetes 服務遭網攻，約 200 家公部門客戶受影響"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用",
+      "免認證"
+     ],
+     "rank": 7,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+      }
+     ],
+     "summary": "攻擊者正利用 SOGo 檔案讀取漏洞，未登入即可讀取容器內檔案並可能取得整臺伺服器的信箱內容。修補只包含在 mailcow 2026-12b，先前的 2026-12 與 2026-12a 版本都未修正。",
+     "tags": [
+      "電子郵件",
+      "開源軟體",
+      "漏洞修補"
+     ],
+     "title": "mailcow 警告 SOGo 漏洞遭利用，未經驗證即可讀取伺服器上所有信箱"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 8,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      }
+     ],
+     "summary": "UI-TARS 代理基礎元件缺少身分驗證，可被用來執行任意命令；修補雖已合併到 GitHub，但 npm 上的 mcp-http-server 1.2.4 等套件仍有漏洞，專案也已封存。有使用 AI 代理或 MCP 伺服器的開發環境應盤點相依套件。",
+     "tags": [
+      "AI代理",
+      "MCP",
+      "供應鏈"
+     ],
+     "title": "字節跳動 UI-TARS AI 代理元件 CVE-2026-81735（CVSS 10.0）遭利用，npm 套件仍未修補"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 9,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard"
+      }
+     ],
+     "summary": "懷俄明州州長在多起攻擊後宣布緊急狀態，官員表示駭客取得州政府員工與民眾的個人資料，規模仍在調查。這是地方政府因 AI 輔助攻擊而啟動緊急應變的案例。",
+     "tags": [
+      "政府機關",
+      "AI攻擊",
+      "緊急應變"
+     ],
+     "title": "美國懷俄明州因一連串 AI 輔助網攻宣布緊急狀態"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Google",
+       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+     ],
+     "summary": "Google 表示攻擊者在 12/24–25 利用與員工憑證有關的弱點進入獨立的雲端測試環境，複製了兩款 Gemini 4 模型的程式碼。Google 稱模型未遭竄改、未涉及客戶或訓練資料，執法單位已介入調查；公告未提到模型權重。",
+     "tags": [
+      "Google",
+      "模型安全",
+      "憑證"
+     ],
+     "title": "Google 揭露攻擊者入侵測試環境，竊走 Gemini 4 Hydrogen 與 Carbon 兩款模型程式碼"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181737"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      }
+     ],
+     "summary": "開發者揭露 Windows 與 macOS 版 Claude Desktop 內含可蒐集上百項系統資訊的加密模組。Anthropic（Claude 的開發公司）說明這是 12/15–27 對不到 10% 個人帳號進行的防詐測試，未讀取聊天內容，已在 20.3155.2 版移除並刪除蒐集的資料，承認程式碼範圍超過測試所需。以上依媒體與官方說明轉述。",
+     "tags": [
+      "Anthropic",
+      "隱私",
+      "端點軟體"
+     ],
+     "title": "Claude Desktop 被揭內含裝置檢查模組，Anthropic 停止測試、道歉並刪除資料"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181755"
+      }
+     ],
+     "summary": "川普表示將讓國會通過的晶片出口管制法案不經簽署生效，法案禁止向中國出售輝達較先進的 Blackwell 晶片，並要求出貨須驗證地點。新加坡同日首度起訴涉嫌非法轉移搭載 Nvidia 晶片伺服器的業者，AI 晶片管制持續收緊。",
+     "tags": [
+      "出口管制",
+      "AI晶片",
+      "供應鏈"
+     ],
+     "title": "美國晶片出口管制現代化法案將不經總統簽署成為法律，禁止對中出售較先進的 Blackwell 晶片"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181759"
+      }
+     ],
+     "summary": "美國白宮超級智慧工作小組要求各聯邦機關以既有法規權限處理 AI 帶來的風險，而非等待新立法。",
+     "tags": [
+      "AI治理",
+      "美國政府",
+      "法規"
+     ],
+     "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應 AI 風險"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181773"
+      }
+     ],
+     "summary": "日本數位廳辦理 2027 財年基礎模型使用權採購，要求模型可自主部署在政府雲、不須連外網路，申請期限 1/27，合約至 2028 年 3 月。可作為我國機關規劃地端或主權 AI 的參考。",
+     "tags": [
+      "主權AI",
+      "政府採購",
+      "日本"
+     ],
+     "title": "日本政府啟動主權 AI 模型採購，要求可部署於政府雲且不依賴外部網路"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181760"
+      }
+     ],
+     "summary": "OpenAI 讓 Codex Cloud 在瀏覽器中即時預覽 iOS App，使用者也能在 iPhone 上透過 ChatGPT 開發與預覽 App；正式建置與簽署仍需使用 Mac 與 Xcode。",
+     "tags": [
+      "OpenAI",
+      "AI程式開發",
+      "行動App"
+     ],
+     "title": "OpenAI Codex Cloud 可在瀏覽器即時預覽 iPhone／iPad App，ChatGPT 可在 iPhone 上開發 App"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 7,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "FCA",
+       "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+      }
+     ],
+     "summary": "英國金融行為監理總署調查發現約八分之一成年人願讓 AI 代理不經逐筆核准就投資 100 英鎊，呼籲民眾不要與 AI 代理分享銀行密碼或登入資料，並保持對交易的控制。",
+     "tags": [
+      "AI代理",
+      "金融監理",
+      "消費者保護"
+     ],
+     "title": "英國 FCA 提醒民眾不要把網銀密碼交給 AI 代理代為投資"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-29",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "summary": "數發部研判駭客以 AI 工具繞過 MyData 身分驗證，經戶政介接 API 取得約 45.9 萬戶戶籍資料，將強化 API 驗證與跨機關零信任。",
+     "tags": [
+      "個資外洩",
+      "API安全",
+      "政府機關"
+     ],
+     "title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+     "url": "https://www.ithome.com.tw/news/181788"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-29",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "summary": "vCenter 重大漏洞公開 5 天就出現攻擊，攻擊者在極短時間內竊取大量 SSO 目錄資料。",
+     "tags": [
+      "VMware",
+      "SSO",
+      "虛擬化"
+     ],
+     "title": "VMware vCenter重大漏洞公開5天即遭利用，駭客69秒竊取逾1,500筆SSO目錄資料",
+     "url": "https://www.ithome.com.tw/news/181750"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-29",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "summary": "CISA 將 SonicWall SMA 1000 等 3 個系統的漏洞列入已知遭利用漏洞目錄。",
+     "tags": [
+      "CISA KEV",
+      "SonicWall",
+      "VPN"
+     ],
+     "title": "美國CISA警告SonicWall SMA 1000等3個系統的漏洞遭積極利用",
+     "url": "https://www.ithome.com.tw/news/181746"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-29",
+     "flags": [],
+     "rank": 4,
+     "summary": "三商家購揭露會員資料遭未授權存取，宏塑則有伺服器遭加密攻擊。",
+     "tags": [
+      "資安事件",
+      "上市櫃公司",
+      "勒索軟體"
+     ],
+     "title": "三商家購會員資料遭未授權存取、宏塑伺服器遭加密攻擊",
+     "url": "https://www.ithome.com.tw/news/181744"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-29",
+     "flags": [],
+     "rank": 5,
+     "summary": "蘋果裝置憑證機制的漏洞可能讓攻擊者冒充使用者，經由 AirDrop 發動不需互動的攻擊。",
+     "tags": [
+      "Apple",
+      "零點擊",
+      "行動裝置"
+     ],
+     "title": "蘋果裝置憑證漏洞可讓攻擊者冒充用戶，透過AirDrop發動零點擊攻擊",
+     "url": "https://www.ithome.com.tw/news/181763"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-29",
+     "flags": [],
+     "rank": 6,
+     "summary": "Naver Cloud 代管 Kubernetes 服務遭攻擊，約 200 家公部門客戶受影響且部分管理員資訊外洩。",
+     "tags": [
+      "雲端服務",
+      "公部門",
+      "Kubernetes"
+     ],
+     "title": "韓國Naver Cloud代管Kubernetes服務遭網攻，約200家公部門客戶受影響，部分管理員資訊外洩",
+     "url": "https://www.ithome.com.tw/news/181747"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 7,
+     "summary": "僑委會獎學金申請系統遭入侵並發現資料異常外傳，約 5,400 名僑生個資可能外洩。",
+     "tags": [
+      "個資外洩",
+      "政府機關",
+      "委外系統"
+     ],
+     "title": "僑委會獎學金申請系統遭駭，發現資料異常外傳，約5,400名僑生個資恐外洩",
+     "url": "https://www.ithome.com.tw/news/181716"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-29",
+     "flags": [],
+     "rank": 8,
+     "summary": "資安日報彙整中國支付業者遭入侵、vCenter 漏洞遭利用、anacron 後門與 Ansible Galaxy 遭攻擊等 20 則消息。",
+     "tags": [
+      "資安日報",
+      "金融業",
+      "漏洞"
+     ],
+     "title": "【資安日報】12月29日，中國逾50家支付業者傳遭入侵，駭客操控銀行與企業直連介面，盜走數百萬元人民幣",
+     "url": "https://www.ithome.com.tw/news/181764"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-29",
+     "flags": [],
+     "rank": 1,
+     "summary": "開發者揭露 Claude Desktop 內含可蒐集上百項系統資訊的模組，Anthropic 稱是防範帳號濫用的測試並已在新版移除。",
+     "tags": [
+      "Anthropic",
+      "隱私",
+      "端點軟體"
+     ],
+     "title": "Claude Desktop被爆內藏裝置掃描模組，Anthropic緊急撤銷",
+     "url": "https://www.ithome.com.tw/news/181737"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-29",
+     "flags": [],
+     "rank": 2,
+     "summary": "白宮超級智慧工作小組要求聯邦機關以現行法規權限處理 AI 風險。",
+     "tags": [
+      "AI治理",
+      "美國政府",
+      "法規"
+     ],
+     "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應AI風險",
+     "url": "https://www.ithome.com.tw/news/181759"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-29",
+     "flags": [],
+     "rank": 3,
+     "summary": "日本政府採購可自主部署於政府雲、不需連外網路的主權 AI 模型。",
+     "tags": [
+      "主權AI",
+      "政府採購",
+      "日本"
+     ],
+     "title": "日本政府啟動主權AI模型採購，要求可自主部署於政府雲、不依賴外部網路",
+     "url": "https://www.ithome.com.tw/news/181773"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 4,
+     "summary": "GitHub 推送保護新增攔截 3 類 Anthropic OAuth 憑證，避免 AI 服務權杖被提交到程式碼庫。",
+     "tags": [
+      "GitHub",
+      "權杖外洩",
+      "AI服務"
+     ],
+     "title": "GitHub推送保護新增3類Anthropic OAuth憑證攔截，防範AI服務授權權杖外洩",
+     "url": "https://www.ithome.com.tw/news/181725"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-29",
+     "flags": [],
+     "rank": 5,
+     "summary": "Mistral 的 Vibe 沙箱遭未授權存取，使用者原始碼與存取憑證可能外洩。",
+     "tags": [
+      "Mistral",
+      "AI程式開發",
+      "憑證"
+     ],
+     "title": "Mistral Vibe沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩",
+     "url": "https://www.ithome.com.tw/news/181782"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-29",
+     "flags": [],
+     "rank": 6,
+     "summary": "使用者可在 iPhone 上透過 ChatGPT 開發並預覽 App。",
+     "tags": [
+      "OpenAI",
+      "AI程式開發",
+      "行動App"
+     ],
+     "title": "ChatGPT現在可在iPhone上開發、預覽App，不需要Xcode",
+     "url": "https://www.ithome.com.tw/news/181760"
+    }
+   ],
+   "updatedAt": "2026-12-30T08:35:00+08:00"
+  },
+  {
+   "actions": [
+    "使用 PaperCut NG/MF 的單位立即更新至 26.0.8 或 25.0.15；更新前先阻擋伺服器的對外與對內網際網路連線，並比對原廠公布的 IoC。",
+    "盤點 MongoDB Ops Manager、HPE iLO 7 等管理介面，依原廠公告修補，並確認管理介面不直接暴露於網際網路。",
+    "檢視開源與委外供應鏈：Java（Temurin）等安裝套件下載後驗證簽章與雜湊；CI/CD 與 AI 開發平臺連結的程式碼庫權杖定期輪替。",
+    "年底長假前強化監控與值班：留意帳號暴力登入、異常帳號建立或身分冒用的 AI 代理攻擊，高權限帳號全面啟用多因素驗證，非必要對外服務評估預防性關閉。"
+   ],
+   "date": "2026-12-29",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181697"
       }
-     ]
+     ],
+     "summary": "瑞興銀行、長榮航太、雄獅旅遊、晶豪科與華邦電於聖誕節前後陸續發布重大訊息，其中瑞興銀行數位開戶平臺遭濫用，暗網另有人宣稱握有晶豪科資料（尚未證實）。年底長假前企業資安事件密集，機關委外廠商也需留意。",
+     "tags": [
+      "資安事件",
+      "上市櫃公司",
+      "金融業"
+     ],
+     "title": "5 家上市櫃公司 12/24–28 接連揭露資安事件，瑞興銀行與晶豪科證實遭駭客攻擊"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 1,
-     "title": "PaperCut NG/MF 零時差漏洞遭 AI 輔助攻擊串連利用，原廠釋出 26.0.8／25.0.15 修補版",
-     "summary": "PaperCut 證實攻擊者串連多個漏洞攻擊 NG/MF 列印管理伺服器，修補版本為 26.0.8 與 25.0.15，24 版以前不提供回溯修補。原廠建議修補前先中斷伺服器對外連線、比對 IoC，疑似遭入侵者應重建伺服器並由乾淨備份還原。",
      "flags": [
       "已遭利用",
       "零時差"
      ],
-     "tags": [
-      "PaperCut",
-      "零時差",
-      "列印管理"
-     ],
+     "rank": 1,
+     "region": "國外",
      "sources": [
       {
        "name": "SecurityWeek",
@@ -48,338 +696,340 @@
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181707"
       }
-     ]
+     ],
+     "summary": "PaperCut 證實攻擊者串連多個漏洞攻擊 NG/MF 列印管理伺服器，修補版本為 26.0.8 與 25.0.15，24 版以前不提供回溯修補。原廠建議修補前先中斷伺服器對外連線、比對 IoC，疑似遭入侵者應重建伺服器並由乾淨備份還原。",
+     "tags": [
+      "PaperCut",
+      "零時差",
+      "列印管理"
+     ],
+     "title": "PaperCut NG/MF 零時差漏洞遭 AI 輔助攻擊串連利用，原廠釋出 26.0.8／25.0.15 修補版"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 2,
-     "title": "SOCRadar：ARTEX AI 攻擊框架被用來鎖定 51 個美國政府單位與國防供應鏈，AI 代理冒充軍官註冊平臺",
-     "summary": "研究人員發現攻擊者以開源 AI 滲透框架 ARTEX 鎖定美國政府機關與國防供應商，部分 AI 代理冒充美國空軍上校註冊國防部 DevSecOps 平臺，並竊走槍械製造商約 12GB 資料。AI 代理自動化攻擊已從掃描延伸到社交工程與身分冒用。",
      "flags": [
       "社交工程"
      ],
-     "tags": [
-      "ARTEX",
-      "AI代理攻擊",
-      "政府機關"
-     ],
+     "rank": 2,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181703"
       }
-     ]
+     ],
+     "summary": "研究人員發現攻擊者以開源 AI 滲透框架 ARTEX 鎖定美國政府機關與國防供應商，部分 AI 代理冒充美國空軍上校註冊國防部 DevSecOps 平臺，並竊走槍械製造商約 12GB 資料。AI 代理自動化攻擊已從掃描延伸到社交工程與身分冒用。",
+     "tags": [
+      "ARTEX",
+      "AI代理攻擊",
+      "政府機關"
+     ],
+     "title": "SOCRadar：ARTEX AI 攻擊框架被用來鎖定 51 個美國政府單位與國防供應鏈，AI 代理冒充軍官註冊平臺"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 3,
-     "title": "MongoDB 修補 Ops Manager 密碼重設流程重大漏洞，未經驗證者可能接管管理帳號",
-     "summary": "MongoDB 一次修補 14 個漏洞，其中 Ops Manager 的 CVE-2026-155101（CVSS 4.0 9.3）與 CVE-2026-159120（9.2）出在密碼重設流程，可能讓未經驗證攻擊者取得 Global Owner 管理權限。目前未見遭實際利用的報告，使用者應儘速升級。",
      "flags": [],
-     "tags": [
-      "MongoDB",
-      "漏洞",
-      "資料庫"
-     ],
+     "rank": 3,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181695"
       }
-     ]
+     ],
+     "summary": "MongoDB 一次修補 14 個漏洞，其中 Ops Manager 的 CVE-2026-155101（CVSS 4.0 9.3）與 CVE-2026-159120（9.2）出在密碼重設流程，可能讓未經驗證攻擊者取得 Global Owner 管理權限。目前未見遭實際利用的報告，使用者應儘速升級。",
+     "tags": [
+      "MongoDB",
+      "漏洞",
+      "資料庫"
+     ],
+     "title": "MongoDB 修補 Ops Manager 密碼重設流程重大漏洞，未經驗證者可能接管管理帳號"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 4,
-     "title": "韓國海關入境申報網站疑遭 AI 工具輔助攻擊，約 86 萬旅客個資與護照部分號碼恐外洩",
-     "summary": "韓國關稅廳 12/22 發現入境申報網站遭未授權存取，外洩資料可能包含姓名、出生日期與護照號碼前 3 碼，當局懷疑攻擊者使用 AI 工具。政府對外服務網站的個資保護與異常存取偵測再受關注。",
      "flags": [],
-     "tags": [
-      "個資外洩",
-      "政府網站",
-      "韓國"
-     ],
+     "rank": 4,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181690"
       }
-     ]
-    },
-    {
-     "region": "國外",
-     "category": "資安",
-     "rank": 5,
-     "title": "新加坡公立醫療集團 NHG Health 約 110 萬人個資遭未授權存取，破口指向雲端 CRM 與第三方問卷程式",
-     "summary": "NHG Health 指出雲端 CRM 系統於 8–9 月間遭存取 3 次，直到 12/22 才發現；初步原因是第三方問卷應用程式弱點與工作階段金鑰遭濫用，醫療紀錄與財務資料未受影響。",
-     "flags": [],
+     ],
+     "summary": "韓國關稅廳 12/22 發現入境申報網站遭未授權存取，外洩資料可能包含姓名、出生日期與護照號碼前 3 碼，當局懷疑攻擊者使用 AI 工具。政府對外服務網站的個資保護與異常存取偵測再受關注。",
      "tags": [
       "個資外洩",
-      "醫療",
-      "第三方風險"
+      "政府網站",
+      "韓國"
      ],
+     "title": "韓國海關入境申報網站疑遭 AI 工具輔助攻擊，約 86 萬旅客個資與護照部分號碼恐外洩"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181692"
       }
-     ]
+     ],
+     "summary": "NHG Health 指出雲端 CRM 系統於 8–9 月間遭存取 3 次，直到 12/22 才發現；初步原因是第三方問卷應用程式弱點與工作階段金鑰遭濫用，醫療紀錄與財務資料未受影響。",
+     "tags": [
+      "個資外洩",
+      "醫療",
+      "第三方風險"
+     ],
+     "title": "新加坡公立醫療集團 NHG Health 約 110 萬人個資遭未授權存取，破口指向雲端 CRM 與第三方問卷程式"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 6,
-     "title": "Eclipse Adoptium 自動化帳號遭濫用，CI/CD 憑證外洩、Temurin 17 下載中繼資料遭竄改",
-     "summary": "攻擊者濫用 Adoptium 兩個 GitHub 自動化帳號，外洩 CI/CD 憑證並以外洩金鑰重新簽署 Temurin 17 Linux x64 下載資訊；官方 12/24 暫停 API、12/25 恢復，目前未發現官方 JDK 二進位檔遭竄改。",
      "flags": [],
-     "tags": [
-      "供應鏈攻擊",
-      "Java",
-      "CI/CD"
-     ],
+     "rank": 6,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181700"
       }
-     ]
+     ],
+     "summary": "攻擊者濫用 Adoptium 兩個 GitHub 自動化帳號，外洩 CI/CD 憑證並以外洩金鑰重新簽署 Temurin 17 Linux x64 下載資訊；官方 12/24 暫停 API、12/25 恢復，目前未發現官方 JDK 二進位檔遭竄改。",
+     "tags": [
+      "供應鏈攻擊",
+      "Java",
+      "CI/CD"
+     ],
+     "title": "Eclipse Adoptium 自動化帳號遭濫用，CI/CD 憑證外洩、Temurin 17 下載中繼資料遭竄改"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 7,
-     "title": "Mistral AI 揭露 Vibe 雲端沙箱遭入侵，11 月初建立的沙箱內程式碼與工作階段紀錄恐外洩",
-     "summary": "Mistral 12/24 起通知客戶，有攻擊者存取 11/3–4 建立的少量 Vibe 沙箱，可能接觸 GitHub 儲存庫、上傳檔案與對話紀錄；公司已撤銷遭竊憑證並停用相關沙箱。使用 AI 開發平臺連結程式碼庫的單位應檢視權杖。",
      "flags": [],
-     "tags": [
-      "AI平臺",
-      "資料外洩",
-      "Mistral"
-     ],
+     "rank": 7,
+     "region": "國外",
      "sources": [
       {
        "name": "SecurityWeek",
        "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
       }
-     ]
+     ],
+     "summary": "Mistral 12/24 起通知客戶，有攻擊者存取 11/3–4 建立的少量 Vibe 沙箱，可能接觸 GitHub 儲存庫、上傳檔案與對話紀錄；公司已撤銷遭竊憑證並停用相關沙箱。使用 AI 開發平臺連結程式碼庫的單位應檢視權杖。",
+     "tags": [
+      "AI平臺",
+      "資料外洩",
+      "Mistral"
+     ],
+     "title": "Mistral AI 揭露 Vibe 雲端沙箱遭入侵，11 月初建立的沙箱內程式碼與工作階段紀錄恐外洩"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 7,
-     "title": "OpenAI 與 Anthropic 現任及前任研究人員在州檢察長訴訟中宣誓指控公司為加速推出而降低安全標準",
-     "summary": "7 名研究人員的宣誓聲明提交於羅德島等 4 州檢察長提起的訴訟，該案也列名 Google、Meta 等業者，並要求先經獨立審查才可推出先進模型。OpenAI 為被點名主管辯護；Anthropic（Claude 的開發商）表示不同意相關指控，但支持立法要求獨立評估（依媒體報導轉述）。",
      "flags": [],
-     "tags": [
-      "AI治理",
-      "AI安全",
-      "訴訟"
-     ],
+     "rank": 7,
+     "region": "國外",
      "sources": [
       {
        "name": "AI Weekly",
        "url": "https://aiweekly.co/alerts/openai-anthropic-researchers-allege-safety-cuts-in-court-filings"
       }
-     ]
+     ],
+     "summary": "7 名研究人員的宣誓聲明提交於羅德島等 4 州檢察長提起的訴訟，該案也列名 Google、Meta 等業者，並要求先經獨立審查才可推出先進模型。OpenAI 為被點名主管辯護；Anthropic（Claude 的開發商）表示不同意相關指控，但支持立法要求獨立評估（依媒體報導轉述）。",
+     "tags": [
+      "AI治理",
+      "AI安全",
+      "訴訟"
+     ],
+     "title": "OpenAI 與 Anthropic 現任及前任研究人員在州檢察長訴訟中宣誓指控公司為加速推出而降低安全標準"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 8,
-     "title": "中國 Podcast 基礎服務商聲湃宣布封鎖 Anthropic 爬蟲與 Claude 相關存取",
-     "summary": "聲湃表示將阻擋 Claude 爬蟲及透過 Claude 存取其音訊、API 與 MCP 服務，理由是爬取量過大，以及 Anthropic 限制以最新 Claude 模型進行預訓練研究。AI 業者與內容平臺間的資料存取對立持續升溫（Claude 為 Anthropic 開發，僅轉述報導）。",
      "flags": [],
-     "tags": [
-      "AI爬蟲",
-      "資料授權",
-      "Anthropic"
-     ],
+     "rank": 8,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181688"
       }
-     ]
+     ],
+     "summary": "聲湃表示將阻擋 Claude 爬蟲及透過 Claude 存取其音訊、API 與 MCP 服務，理由是爬取量過大，以及 Anthropic 限制以最新 Claude 模型進行預訓練研究。AI 業者與內容平臺間的資料存取對立持續升溫（Claude 為 Anthropic 開發，僅轉述報導）。",
+     "tags": [
+      "AI爬蟲",
+      "資料授權",
+      "Anthropic"
+     ],
+     "title": "中國 Podcast 基礎服務商聲湃宣布封鎖 Anthropic 爬蟲與 Claude 相關存取"
     }
-   ],
-   "actions": [
-    "使用 PaperCut NG/MF 的單位立即更新至 26.0.8 或 25.0.15；更新前先阻擋伺服器的對外與對內網際網路連線，並比對原廠公布的 IoC。",
-    "盤點 MongoDB Ops Manager、HPE iLO 7 等管理介面，依原廠公告修補，並確認管理介面不直接暴露於網際網路。",
-    "檢視開源與委外供應鏈：Java（Temurin）等安裝套件下載後驗證簽章與雜湊；CI/CD 與 AI 開發平臺連結的程式碼庫權杖定期輪替。",
-    "年底長假前強化監控與值班：留意帳號暴力登入、異常帳號建立或身分冒用的 AI 代理攻擊，高權限帳號全面啟用多因素驗證，非必要對外服務評估預防性關閉。"
    ],
    "ithome": [
     {
-     "category": "資安",
-     "rank": 1,
-     "title": "ARTEX鎖定美國政府及其供應鏈，冒充軍官及竊取敏感資料",
-     "url": "https://www.ithome.com.tw/news/181703",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 1,
      "summary": "研究人員發現 AI 攻擊框架 ARTEX 被用來攻擊 51 個美國政府單位與國防供應商，並冒充軍官註冊平臺竊資。",
      "tags": [
       "AI代理攻擊",
       "政府機關",
       "供應鏈"
      ],
-     "flags": []
+     "title": "ARTEX鎖定美國政府及其供應鏈，冒充軍官及竊取敏感資料",
+     "url": "https://www.ithome.com.tw/news/181703"
     },
     {
-     "category": "資安",
-     "rank": 2,
-     "title": "5家上市櫃公司接連揭露資安事件，瑞興銀行與晶豪科技透露遭到駭客攻擊",
-     "url": "https://www.ithome.com.tw/news/181697",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 2,
      "summary": "瑞興銀行、晶豪科等 5 家上市櫃公司於 12/24–28 間發布資安事件重訊。",
      "tags": [
       "資安事件",
       "上市櫃公司",
       "臺灣"
      ],
-     "flags": []
+     "title": "5家上市櫃公司接連揭露資安事件，瑞興銀行與晶豪科技透露遭到駭客攻擊",
+     "url": "https://www.ithome.com.tw/news/181697"
     },
     {
-     "category": "資安",
-     "rank": 3,
-     "title": "MongoDB修補Ops Manager重大漏洞，涉及可能導致未經驗證攻擊者取得管理權限的密碼重設流程缺陷",
-     "url": "https://www.ithome.com.tw/news/181695",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 3,
      "summary": "MongoDB 修補 14 個漏洞，其中 Ops Manager 密碼重設流程的 2 個重大漏洞可能讓攻擊者接管管理帳號。",
      "tags": [
       "MongoDB",
       "漏洞",
       "資料庫"
      ],
-     "flags": []
+     "title": "MongoDB修補Ops Manager重大漏洞，涉及可能導致未經驗證攻擊者取得管理權限的密碼重設流程缺陷",
+     "url": "https://www.ithome.com.tw/news/181695"
     },
     {
-     "category": "資安",
-     "rank": 4,
-     "title": "加密貨幣交易所Coinbase遭遇漏洞利用攻擊，恐有逾8,000萬美元加密貨幣遭竊",
-     "url": "https://www.ithome.com.tw/news/181689",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-28",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 4,
      "summary": "Coinbase 證實聖誕節存款處理漏洞遭利用、公司資金被盜，漏洞已修補但未公布損失金額。",
      "tags": [
       "加密貨幣",
       "漏洞利用",
       "金融"
      ],
-     "flags": [
-      "已遭利用"
-     ]
+     "title": "加密貨幣交易所Coinbase遭遇漏洞利用攻擊，恐有逾8,000萬美元加密貨幣遭竊",
+     "url": "https://www.ithome.com.tw/news/181689"
     },
     {
-     "category": "資安",
-     "rank": 5,
-     "title": "韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客個資、護照資料",
-     "url": "https://www.ithome.com.tw/news/181690",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 5,
      "summary": "韓國海關入境申報網站疑遭 AI 輔助攻擊，約 86 萬名旅客的個資與部分護照號碼可能外洩。",
      "tags": [
       "個資外洩",
       "政府網站",
       "AI攻擊"
      ],
-     "flags": []
+     "title": "韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客個資、護照資料",
+     "url": "https://www.ithome.com.tw/news/181690"
     },
     {
-     "category": "資安",
-     "rank": 6,
-     "title": "新加坡公立醫療集團約110萬人個資遭未授權存取，涉及雲端CRM系統及第三方問卷應用程式弱點",
-     "url": "https://www.ithome.com.tw/news/181692",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 6,
      "summary": "NHG Health 雲端 CRM 遭未授權存取，約 110 萬人個資受影響，破口指向第三方問卷程式。",
      "tags": [
       "個資外洩",
       "醫療",
       "第三方風險"
      ],
-     "flags": []
+     "title": "新加坡公立醫療集團約110萬人個資遭未授權存取，涉及雲端CRM系統及第三方問卷應用程式弱點",
+     "url": "https://www.ithome.com.tw/news/181692"
     },
     {
-     "category": "資安",
-     "rank": 7,
-     "title": "Eclipse Adoptium自動化帳號遭濫用，CI/CD憑證外洩、Temurin下載連結遭竄改",
-     "url": "https://www.ithome.com.tw/news/181700",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 7,
      "summary": "Adoptium 的 GitHub 自動化帳號遭濫用，CI/CD 憑證外洩且 Temurin 17 下載資訊遭竄改。",
      "tags": [
       "供應鏈攻擊",
       "Java",
       "CI/CD"
      ],
-     "flags": []
+     "title": "Eclipse Adoptium自動化帳號遭濫用，CI/CD憑證外洩、Temurin下載連結遭竄改",
+     "url": "https://www.ithome.com.tw/news/181700"
     },
     {
-     "category": "資安",
-     "rank": 8,
-     "title": "【資安日報】12月28日，ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
-     "url": "https://www.ithome.com.tw/news/181707",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 8,
      "summary": "12/28 資安日報彙整 ARTEX 攻擊美國政府、韓國海關與新加坡醫療個資外洩、PaperCut 攻擊等消息。",
      "tags": [
       "資安日報",
       "AI代理攻擊",
       "個資外洩"
      ],
-     "flags": []
+     "title": "【資安日報】12月28日，ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
+     "url": "https://www.ithome.com.tw/news/181707"
     },
     {
-     "category": "AI",
-     "rank": 1,
-     "title": "Google跟進Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術",
-     "url": "https://www.ithome.com.tw/news/181686",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 1,
      "summary": "Google 更新生成式 AI 禁止使用政策，並在最新 Gemini 模型加入密碼分析防護機制。",
      "tags": [
       "Gemini",
       "密碼學",
       "AI政策"
      ],
-     "flags": []
+     "title": "Google跟進Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術",
+     "url": "https://www.ithome.com.tw/news/181686"
     },
     {
-     "category": "AI",
-     "rank": 2,
-     "title": "SK海力士提前量產HBM4E，能源效率較前代提升逾20%",
-     "url": "https://www.ithome.com.tw/news/181691",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 2,
      "summary": "SK 海力士提前量產 8 層 32GB HBM4E，能源效率較 HBM4 提升逾兩成。",
      "tags": [
       "HBM",
       "記憶體",
       "AI晶片"
      ],
-     "flags": []
+     "title": "SK海力士提前量產HBM4E，能源效率較前代提升逾20%",
+     "url": "https://www.ithome.com.tw/news/181691"
     },
     {
-     "category": "AI",
-     "rank": 3,
-     "title": "中國Podcast服務業者聲湃限制Anthropic爬蟲存取內容",
-     "url": "https://www.ithome.com.tw/news/181688",
-     "date": "2026-12-28",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-28",
+     "flags": [],
+     "rank": 3,
      "summary": "聲湃宣布封鎖 Claude 爬蟲與相關存取，理由包括爬取量過大與 Anthropic 的使用限制。",
      "tags": [
       "AI爬蟲",
       "Anthropic",
       "資料授權"
      ],
-     "flags": []
+     "title": "中國Podcast服務業者聲湃限制Anthropic爬蟲存取內容",
+     "url": "https://www.ithome.com.tw/news/181688"
     }
-   ]
+   ],
+   "updatedAt": "2026-12-29T08:20:00+08:00"
   },
   {
    "actions": [
