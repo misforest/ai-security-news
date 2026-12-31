@@ -1,6 +1,6 @@
 {
  "note": "以 YouTube 公開影片為來源，依上架日期由新到舊排列；標示「約」的日期為依搜尋結果推估。",
- "updatedAt": "2026-12-31T08:14:00+08:00",
+ "updatedAt": "2026-12-31T17:35:00+08:00",
  "videos": [
   {
    "approx": true,
@@ -47,6 +47,21 @@
    ],
    "title": "AI算力：借錢投資變難？需求沒退資金挑信用！馬斯克爆：明年AI支出估近1.5兆美元！｜陳鳳馨 林友銘｜永康情報局 20261212下集精華｜岑永康、陳鳳馨、林友銘【永康情報局】《1212精華版-下集》",
    "type": "講座"
+  },
+  {
+   "id": "AMhMZsPBm-g",
+   "type": "講座",
+   "title": "The full Bill Gates interview: the AI risks no government is ready for",
+   "speaker": "比爾蓋茲（Bill Gates，主持：Zanny Minton Beddoes）",
+   "channel": "The Economist",
+   "date": "2026-12-11",
+   "approx": false,
+   "summary": "《經濟學人》總編輯專訪比爾蓋茲，談 AI 已跨過網攻與生物恐攻的危險門檻但缺乏監管，並預估白領工作約 2 年、藍領約 4 年內受到衝擊，主張高能力模型應在受監控的平台上執行。",
+   "tags": [
+    "AI治理",
+    "AI資安風險",
+    "AI與職場"
+   ]
   },
   {
    "approx": true,
@@ -459,6 +474,21 @@
    ],
    "title": "AI會搶走工作嗎？AI時代的「幸」與「不幸」 ft. 簡立峰",
    "type": "講座"
+  },
+  {
+   "id": "LVHmsT1GvsM",
+   "type": "講座",
+   "title": "东方卫视对话零一万物首席执行官李开复：中美AI哪家强？AI就该收费？中国能否引领全球AI治理？#记者观察 #WAIC2026",
+   "speaker": "李開復（零一萬物執行長）",
+   "channel": "东方卫视",
+   "date": "2026-07-18",
+   "approx": true,
+   "summary": "東方衛視在 2026 世界人工智能大會（WAIC，7/17–20）期間專訪李開復，談中美 AI 競爭、AI 服務收費模式與全球 AI 治理（依標題整理）。",
+   "tags": [
+    "AI產業趨勢",
+    "中美AI競爭",
+    "AI治理"
+   ]
   },
   {
    "approx": false,
