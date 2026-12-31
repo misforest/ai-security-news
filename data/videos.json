@@ -1,6 +1,6 @@
 {
  "note": "以 YouTube 公開影片為來源，依上架日期由新到舊排列；標示「約」的日期為依搜尋結果推估。",
- "updatedAt": "2026-12-31T17:35:00+08:00",
+ "updatedAt": "2026-12-31T17:40:00+08:00",
  "videos": [
   {
    "approx": true,
@@ -60,6 +60,21 @@
    "tags": [
     "AI治理",
     "AI資安風險",
+    "AI與職場"
+   ]
+  },
+  {
+   "id": "JtqP8AufO64",
+   "type": "講座",
+   "title": "Elon Musk, The Singularity, & Exposing Fraud",
+   "speaker": "馬斯克（Elon Musk，主持：Tim Pool）",
+   "channel": "The Tim Pool Show",
+   "date": "2026-12-07",
+   "approx": true,
+   "summary": "馬斯克在 Tim Pool 節目約 94 分鐘專訪中表示「我們已經在奇點裡」，AI 遞迴自我改進的週期正在縮短，並預估 10–15 年內可能出現數十億台機器人、5–10 年內出現「全民高收入」（英文，無中文字幕）。",
+   "tags": [
+    "奇點",
+    "超級智慧",
     "AI與職場"
    ]
   },
