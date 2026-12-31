@@ -1,6 +1,563 @@
 {
- "updatedAt": "2026-12-30T08:20:00+08:00",
+ "updatedAt": "2026-12-31T08:14:00+08:00",
  "days": [
+  {
+   "actions": [
+    "使用 Microsoft IIS 的對外網站：確認 NemesIIS（CVE-2026-142748）修補已安裝且已重新啟動 IIS／主機，並檢查是否有異常程序、排程或對外連線（NukeRAT 等遠控工具）。",
+    "盤點是否使用 GLPI（含 GenericObject 外掛）、Cacti、Nu Html Checker 與 Carel 等空調／機房監控設備：依原廠公告更新，Cacti 在官方修補前應限制管理介面僅供內網存取並檢查 Nginx 組態。",
+    "參考資安署 2026 攻防演練成果，優先檢視機關系統的存取控制、身分驗證與組態設定（三類合計逾六成），並將結果納入明年弱點修補與委外驗收要求。",
+    "Linux 主機套用發行版 glibc 安全更新，並將 Vim 升級至 9.2.1611 以上；提醒同仁不要以終端機 Vim 開啟來源不明的檔案。",
+    "盤點同仁使用的 AI 桌面與行動應用程式，依機關 AI 使用規範確認其權限與資料蒐集範圍，必要時限制安裝或改用經核可的服務。"
+   ],
+   "date": "2026-12-31",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181740"
+      }
+     ],
+     "summary": "數位發展部資安署 12/28 公布今年政府網路攻防演練結果，涵蓋 72 個中央與地方機關，以及關鍵基礎設施與物聯網設備，共找出近 400 項潛在弱點。依 OWASP 分類，存取控制失效占 23%、身分驗證失效 21%、組態設定錯誤 20%、注入攻擊 17%、供應鏈問題 13%，存取控管與身分驗證合計逾四成。",
+     "tags": [
+      "攻防演練",
+      "政府機關",
+      "存取控制"
+     ],
+     "title": "資安署公布 2026 政府網路攻防演練成果：72 個機關找出近 400 項潛在弱點"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 2,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181792"
+      }
+     ],
+     "summary": "數發部自 12/30 上午 10 時開放查詢網站，讓民眾確認自己的戶籍資料是否在 MyData 事件中遭不當下載；事件可能涉及 458,986 戶，約占全國 4.6%。外洩資料不含電話、電子郵件與通訊軟體帳號，因此官方不會主動以簡訊、郵件或通訊軟體通知，民眾應提防假冒通知的詐騙訊息。",
+     "tags": [
+      "個資外洩",
+      "政府機關",
+      "詐騙防範"
+     ],
+     "title": "MyData 個資影響查詢服務上線，數發部不會以簡訊或電子郵件通知"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國內",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181761"
+      }
+     ],
+     "summary": "因應近期國內遠端操控手機盜轉網銀的案件，公股銀行陸續強化線上與行動交易驗證。第一銀行與彰化銀行分別於 12/16、12/21 加入搖動手機確認，一銀並延伸到台灣 Pay 與電腦版網銀；財政部也請銀行評估對非約定轉帳採用生物辨識，其他措施將於 2026 年底至 2027 年第一季陸續上線。",
+     "tags": [
+      "金融業",
+      "交易安全",
+      "遠端操控"
+     ],
+     "title": "八大公股銀行強化網銀交易驗證，一銀、彰銀導入「搖手機」確認實體操作"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181800"
+      }
+     ],
+     "summary": "ReversingLabs 指出，攻擊者持續利用 Microsoft IIS 重大漏洞 NemesIIS（CVE-2026-142748）植入開源遠端控制工具 NukeRAT，8/29 至 12/23 間分析的 118 個檔案中有 61 種建置版本，部分變種加入竊取帳密、常駐與繞過 UAC 的功能；研究人員另找到 43 台疑似相關的控制伺服器。使用 IIS 的單位應確認已完成修補並重新啟動服務，並檢查是否有異常程序與對外連線。",
+     "tags": [
+      "Microsoft",
+      "IIS",
+      "遠端控制"
+     ],
+     "title": "攻擊者利用微軟 IIS 漏洞 NemesIIS 部署開源遠控框架 NukeRAT"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181795"
+      },
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181794"
+      },
+      {
+       "name": "SecurityWeek",
+       "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+      }
+     ],
+     "summary": "CISA 於 12/29 將 4 個已遭利用漏洞加入 KEV 目錄，包括 GLPI 的 CVE-2020-15175、GLPI GenericObject 外掛的 CVE-2026-52728（CISA 指出遭串連其他弱點達成免認證遠端執行）、Carel boss 空調監控設備的 CVE-2026-149358（可預測的高權限帳密，CVSS 9.3），以及 Nu Html Checker 的 CVE-2026-161211（W3C 12/19 遭入侵即與此有關）。美國聯邦民間機關須於 2027/1/1 前完成修補。",
+     "tags": [
+      "CISA KEV",
+      "GLPI",
+      "OT設備"
+     ],
+     "title": "CISA 將 GLPI、Carel boss 與 Nu Html Checker 漏洞列入 KEV，聯邦機關須於 1/1 前修補"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181796"
+      }
+     ],
+     "summary": "AI 代理公司 Wakefield 於 12/29 揭露一個可追溯到 1999 年的 glibc 漏洞，本機低權限使用者不需密碼即可提升為 root；研究團隊在 Debian 12 測試 su 時由 AI 代理發現，並在 Ubuntu、RHEL、Fedora 重現。漏洞已於 11/11 回報、glibc 於 12/8 釋出修補，目前未見遭利用的報導，Linux 主機應盡快套用發行版更新。",
+     "tags": [
+      "Linux",
+      "權限提升",
+      "AI找漏洞"
+     ],
+     "title": "AI 代理找出 glibc 潛藏 26 年的漏洞，本機低權限使用者可免密碼取得 root"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "PoC 已公開",
+      "免認證"
+     ],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181790"
+      }
+     ],
+     "summary": "Cacti 於 12/27 揭露 GHSA-qpc4-4j9q-wc9g（CVSS 9.8），影響 1.2.0 至 1.2.31 與開發分支：在 Nginx 搭配 PHP-FPM、且 Nginx 未檢查 PHP 檔案是否存在的組態下，攻擊者不需登入就能建立管理員帳號，並可能讀取 SNMP community 字串。目前官方尚未釋出修補，PoC 已公開，Field Effect 12/28 表示尚未確認遭利用。",
+     "tags": [
+      "Cacti",
+      "網管系統",
+      "驗證繞過"
+     ],
+     "title": "開源監控工具 Cacti 爆 9.8 分驗證繞過漏洞，PoC 已公開、尚無正式修補"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181791"
+      }
+     ],
+     "summary": "日本數位廳 12/25 揭露 Mynaportal 平台上的電子申請與法人登記相關系統遭未授權存取，約 30 萬人的姓名與地址可能外洩，並可能涉及約 9,000 筆個人編號與約 11,000 筆銀行帳號（不含存款餘額）。系統於 12/19 發現異常後當日停用，預計 1 月恢復服務。",
+     "tags": [
+      "政府系統",
+      "個資外洩",
+      "日本"
+     ],
+     "title": "日本 Mynaportal 相關電子申請系統遭入侵，約 30 萬人個資恐外洩"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181708"
+      }
+     ],
+     "summary": "美國佛州醫療體系 Orlando Health 證實遭到使用 AI 駭客工具 ARTEX 的攻擊，12/20 關閉部分 IT 系統，電子病歷與掛號受影響；院方表示 12/23 已大致控制威脅，MyChart 部分功能 12/24 恢復，電子病歷系統仍在測試，尚未全面復原。",
+     "tags": [
+      "醫療機構",
+      "AI網攻",
+      "服務中斷"
+     ],
+     "title": "Orlando Health 遭 AI 駭客工具 ARTEX 攻擊，醫療記錄系統停擺逾一週"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 7,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181804"
+      }
+     ],
+     "summary": "美國雲端招募平臺 iCIMS 於 12/28 證實內部網路遭入侵，所有服務自 12/17 起離線，預計 2027 年 1 月 4 日當週起分批恢復，其餘客戶再需 7 到 14 天；應徵者與員工個資是否外洩仍在調查，入侵途徑尚未公布。",
+     "tags": [
+      "SaaS",
+      "服務中斷",
+      "供應鏈"
+     ],
+     "title": "招募平臺 iCIMS 內網遭入侵，服務自 12/17 停擺，部分客戶恐一個月無法使用"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 8,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181781"
+      }
+     ],
+     "summary": "Vim 於 12/27 揭露 CVE-2026-160591（CVSS 8.5），惡意檔案的 modeline 可改變 Vim 解讀終端機回應的方式，使終端機自動回覆被當成按鍵輸入，進而在開檔時執行系統命令；影響 9.2.1608 之前的終端機版本，GUI 版不受影響。建議更新至 9.2.1611 以上，即使停用 modeline，特製 tags 檔仍可能觸發類似問題。",
+     "tags": [
+      "Vim",
+      "Linux",
+      "命令執行"
+     ],
+     "title": "Vim 修補終端機版高風險漏洞 CVE-2026-160591，開啟特製檔案可能執行命令"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181798"
+      },
+      {
+       "name": "Tekedia",
+       "url": "https://www.tekedia.com/the-ai-race-enters-a-new-phase-as-openai-faces-90-billion-compute-costs-anthropic-reviews-privacy-and-nvidia-expands-its-ambitions/"
+      }
+     ],
+     "summary": "繼 Claude Desktop 被發現內含裝置檢查模組後，Anthropic（Claude 的開發公司）證實行動版 Claude 也涉及類似的裝置掃描測試，並表示將移除相關程式碼、刪除蒐集到的資料。另有報導指出該測試用於辨識濫用帳號，Anthropic 已在檢討隱私做法；以上僅轉述報導內容。",
+     "tags": [
+      "Anthropic",
+      "隱私",
+      "AI應用程式"
+     ],
+     "title": "Anthropic 證實行動版 Claude 也涉及裝置掃描測試，將移除相關程式碼並刪除資料"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181797"
+      },
+      {
+       "name": "Rio Rundown",
+       "url": "https://riorundown.substack.com/p/ai-news-dec-30-2026-ai-security-governance"
+      }
+     ],
+     "summary": "美國眾議院民主黨人規劃 2027 年 2 月 9 日在能源暨商務委員會舉行聽證，預計 Anthropic、OpenAI、SpaceX、Meta 與 Google 的高層出席，委員會發言人表示執行長們同意自願出席；即將接任主席的 Frank Pallone 主張國會應訂定可執行的 AI 規範。",
+     "tags": [
+      "AI監管",
+      "美國國會",
+      "AI治理"
+     ],
+     "title": "美國國會推動強制性 AI 監管，五大 AI 與科技公司執行長 2 月將赴眾院作證"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The Motley Fool",
+       "url": "https://www.fool.com/investing/2026/12/30/openai-burned-13-billion-last-quarter-and-missed-its-targets-here-s-what-it-means-for-anthropic-in-2027/"
+      },
+      {
+       "name": "Tekedia",
+       "url": "https://www.tekedia.com/the-ai-race-enters-a-new-phase-as-openai-faces-90-billion-compute-costs-anthropic-reviews-privacy-and-nvidia-expands-its-ambitions/"
+      }
+     ],
+     "summary": "Motley Fool 引述《金融時報》報導，OpenAI 上一季現金消耗約 135 億美元，第四季成果未達內部目標、營收成長放緩，且已承諾至 2030 年總支出約 6,000 億美元；另有媒體引述 The Information 指出 OpenAI 2027 年算力帳單約 900 億美元，增加其籌資與上市壓力。上述數字均為媒體報導，OpenAI 未證實。",
+     "tags": [
+      "OpenAI",
+      "AI產業",
+      "算力成本"
+     ],
+     "title": "報導：OpenAI 上季燒掉 135 億美元現金且未達內部目標，明年算力支出估約 900 億美元"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181815"
+      }
+     ],
+     "summary": "Telegram 於 12/29 將 TinyASR 語音辨識程式庫與模型的授權由 GPLv3 改為 Apache 2.0，開發者可整合進商用封閉軟體；TinyASR 支援含繁體中文在內的 75 種語言，可在手機端離線執行，對重視資料不出裝置的應用是一個選項。",
+     "tags": [
+      "語音辨識",
+      "開源授權",
+      "端側AI"
+     ],
+     "title": "Telegram 語音辨識模型 TinyASR 改採 Apache 2.0 授權，支援 75 種語言離線轉錄"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181811"
+      }
+     ],
+     "summary": "Meta 與 AMD 針對 AMD Instinct MI300X、MI350X 改良 PyTorch 的 index_select 反向傳播運算，特定運算最高加速百倍以上，Meta 部分正式環境推薦模型的單步訓練時間縮短 5% 至 8%；相關修改已併入 PyTorch 主線，顯示 AMD GPU 生態系持續補強。",
+     "tags": [
+      "PyTorch",
+      "AMD",
+      "AI訓練"
+     ],
+     "title": "Meta 與 AMD 改良 PyTorch 梯度運算，部分推薦模型訓練時間縮短 5–8%"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-30",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "summary": "Citrix 端點管理雲端服務因第三方元件 Apache Axis 的已知漏洞 CVE-2026-90436 遭入侵，客戶資料、憑證與金鑰外洩。",
+     "tags": [
+      "Citrix",
+      "供應鏈",
+      "資料外洩"
+     ],
+     "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
+     "url": "https://www.ithome.com.tw/news/181799"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-30",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
+     "summary": "攻擊者利用 IIS 漏洞 NemesIIS 植入開源遠控工具 NukeRAT，已出現 61 種建置版本。",
+     "tags": [
+      "Microsoft",
+      "IIS",
+      "遠端控制"
+     ],
+     "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
+     "url": "https://www.ithome.com.tw/news/181800"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-30",
+     "flags": [],
+     "rank": 3,
+     "summary": "數發部開放查詢 MyData 事件影響，並提醒不會以簡訊或郵件通知，慎防詐騙。",
+     "tags": [
+      "個資外洩",
+      "政府機關"
+     ],
+     "title": "數發部開放MyData個資影響查詢服務，民眾可上網確認是否受影響",
+     "url": "https://www.ithome.com.tw/news/181792"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-30",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 4,
+     "summary": "Carel boss 監控設備存在可預測高權限帳密漏洞，修補半年後才公開，且已遭利用。",
+     "tags": [
+      "OT設備",
+      "空調監控",
+      "漏洞揭露"
+     ],
+     "title": "Carel冷凍空調監控設備重大漏洞早在半年多前修補，直到近期才公開揭露，且已遭駭客利用",
+     "url": "https://www.ithome.com.tw/news/181794"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-30",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 5,
+     "summary": "CISA 將 GLPI、Carel 與 Nu Html Checker 等 4 個已遭利用漏洞列入 KEV，限期 1/1 前修補。",
+     "tags": [
+      "CISA KEV",
+      "GLPI"
+     ],
+     "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、Carel及Nu Html Checker",
+     "url": "https://www.ithome.com.tw/news/181795"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2026-12-30",
+     "flags": [],
+     "rank": 6,
+     "summary": "AI 代理找出 glibc 長年存在的本機提權漏洞，低權限使用者可免密碼取得 root。",
+     "tags": [
+      "Linux",
+      "權限提升",
+      "AI找漏洞"
+     ],
+     "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
+     "url": "https://www.ithome.com.tw/news/181796"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-30",
+     "flags": [
+      "PoC 已公開"
+     ],
+     "rank": 7,
+     "summary": "Cacti 在特定 Nginx 組態下可被免登入建立管理員帳號，PoC 已公開、尚無正式修補。",
+     "tags": [
+      "Cacti",
+      "驗證繞過"
+     ],
+     "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
+     "url": "https://www.ithome.com.tw/news/181790"
+    },
+    {
+     "approx": true,
+     "category": "資安",
+     "date": "2026-12-30",
+     "flags": [],
+     "rank": 8,
+     "summary": "日本 Mynaportal 相關系統遭入侵，約 30 萬人姓名地址及部分個人編號、銀行帳號恐外洩。",
+     "tags": [
+      "政府系統",
+      "個資外洩"
+     ],
+     "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號",
+     "url": "https://www.ithome.com.tw/news/181791"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-30",
+     "flags": [],
+     "rank": 1,
+     "summary": "Anthropic 證實行動版 Claude 也有裝置掃描測試，將移除程式碼並刪除資料（依標題改寫）。",
+     "tags": [
+      "Anthropic",
+      "隱私"
+     ],
+     "title": "Anthropic證實行動版Claude亦涉及裝置掃描測試，將移除程式碼及刪除資料",
+     "url": "https://www.ithome.com.tw/news/181798"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-30",
+     "flags": [],
+     "rank": 2,
+     "summary": "美國國會推動強制性 AI 監管，五大科技業執行長將於明年 2 月赴眾院作證（依標題改寫）。",
+     "tags": [
+      "AI監管",
+      "美國國會"
+     ],
+     "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
+     "url": "https://www.ithome.com.tw/news/181797"
+    },
+    {
+     "approx": true,
+     "category": "AI",
+     "date": "2026-12-30",
+     "flags": [],
+     "rank": 3,
+     "summary": "Google 證實攻擊者透過員工憑證弱點入侵測試環境，竊走 Gemini 4 部分模型程式碼。",
+     "tags": [
+      "Google",
+      "AI安全",
+      "程式碼外洩"
+     ],
+     "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
+     "url": "https://www.ithome.com.tw/news/181793"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-30",
+     "flags": [],
+     "rank": 4,
+     "summary": "OpenCode 2.7.0 讓 AI 代理可透過腳本呼叫內部 API，並可依 HTTP 方法與路徑設定權限。",
+     "tags": [
+      "AI代理",
+      "開發工具"
+     ],
+     "title": "OpenCode強化AI代理自動化能力，開放腳本直接呼叫內部API",
+     "url": "https://www.ithome.com.tw/news/181808"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-30",
+     "flags": [],
+     "rank": 5,
+     "summary": "Telegram 將 TinyASR 改為 Apache 2.0 授權，支援 75 種語言手機離線轉錄。",
+     "tags": [
+      "語音辨識",
+      "開源授權"
+     ],
+     "title": "Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄",
+     "url": "https://www.ithome.com.tw/news/181815"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2026-12-30",
+     "flags": [],
+     "rank": 6,
+     "summary": "Meta 與 AMD 優化 PyTorch 梯度累加運算，部分推薦模型單步訓練時間縮短 5–8%。",
+     "tags": [
+      "PyTorch",
+      "AMD"
+     ],
+     "title": "Meta與AMD改良PyTorch梯度運算，部分模型單步訓練時間縮短近一成",
+     "url": "https://www.ithome.com.tw/news/181811"
+    }
+   ],
+   "updatedAt": "2026-12-31T08:14:00+08:00"
+  },
   {
    "actions": [
     "檢視機關對外與跨機關介接的 API：身分驗證流程、呼叫頻率限制與異常流量告警是否到位，並以多種工具交叉做源碼與滲透檢測（參考 MyData 事件中單一工具未能找出弱點的情形）。",
