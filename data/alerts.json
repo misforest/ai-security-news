@@ -1,17 +1,53 @@
 {
  "note": "公開版只收錄資安院一般警訊；EWA／INT 等機關專屬通報、標示 TLP 的內容，以及 SOC 與安碁通報不放在公開網站。",
- "updatedAt": "2026-12-31T15:06:49+08:00",
+ "updatedAt": "2026-12-31T16:06:59+08:00",
  "days": [
   {
    "date": "2026-12-31",
-   "updatedAt": "2026-12-31T15:06:49+08:00",
+   "updatedAt": "2026-12-31T16:06:59+08:00",
    "period": {
     "from": "2026-12-31T00:00:00+08:00",
-    "to": "2026-12-31T15:06:49+08:00"
+    "to": "2026-12-31T16:06:59+08:00"
    },
-   "alertCount": 1,
-   "note": "資安院 1 則：NICS-ANA-2026-0001258 IBM Security Verify Access／Verify Identity Access 2 項高風險漏洞（未經認證遠端執行程式碼，曝露公網者 3 天內處置）。",
+   "alertCount": 3,
+   "note": "資安院 3 則：NICS-ANA-2026-0001258 IBM Security Verify Access／Verify Identity Access、0001259 Dell System Update（免認證 RCE，已被自動化利用）、0001260 Grafana SQL Expressions 競爭條件 RCE，均為高風險漏洞。",
    "items": [
+    {
+     "id": "NICS-ANA-2026-0001260",
+     "source": "資安院",
+     "kind": "ANA",
+     "receivedAt": "2026-12-31T15:23:17+08:00",
+     "publishedAt": "2026-12-31T14:33:16+08:00",
+     "eventType": "漏洞預警",
+     "title": "Grafana OSS與Grafana Enterprise存在高風險安全漏洞(CVE-2026-142621)，請儘速確認並進行處置",
+     "level": "高",
+     "platform": "Grafana OSS／Enterprise 12.1.x–13.4.0 多個版本（啟用 SQL Expressions，13.1.0 起預設啟用）",
+     "action": "升級至官方已修補版本（12.1–12.3 已停止支援須升級至受支援版本）；無法立即升級先停用 SQL Expressions；曝露於公眾網路者 14 天內處置。",
+     "tlp": "",
+     "flags": [],
+     "priority": "高",
+     "dupCount": 1,
+     "public": true
+    },
+    {
+     "id": "NICS-ANA-2026-0001259",
+     "source": "資安院",
+     "kind": "ANA",
+     "receivedAt": "2026-12-31T15:09:38+08:00",
+     "publishedAt": "2026-12-31T14:33:16+08:00",
+     "eventType": "漏洞預警",
+     "title": "Dell System Update存在高風險安全漏洞(CVE-2026-128955)，請儘速確認並進行處置",
+     "level": "高",
+     "platform": "Dell System Update 2.3.0.2（不含）以前版本",
+     "action": "依 Dell DSA-2026-553 公告更新至 2.3.0.2 以上；已被自動化利用，曝露於公眾網路者須 3 天內、未曝露者 60 天內完成處置。",
+     "tlp": "",
+     "flags": [
+      "免認證 RCE"
+     ],
+     "priority": "高",
+     "dupCount": 1,
+     "public": true
+    },
     {
      "action": "依 IBM 官方公告更新修補；依風險導向弱點處置期限指引，曝露於公眾網路者 CVE-2026-125351 須 3 天內、CVE-2026-16995 須 14 天內完成處置。",
      "dupCount": 1,
@@ -966,7 +1002,7 @@
    "note": "資安院公開警訊 3 則",
    "items": [
     {
-     "action": "登入通報應變網站聯防監控專區下載月報與威脅指標清單，比對本署防火牆與監控規則",
+     "action": "登入通報應變網站聯防監控專區下載月報與威脅指標清單，比對本署防火牆與 資安監控規則",
      "dupCount": 1,
      "eventType": "其他",
      "flags": [],
