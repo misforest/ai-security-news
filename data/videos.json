@@ -1,7 +1,22 @@
 {
  "note": "以 YouTube 公開影片為來源，依上架日期由新到舊排列；標示「約」的日期為依搜尋結果推估。",
- "updatedAt": "2026-12-31T17:40:00+08:00",
+ "updatedAt": "2027-01-01T08:40:00+08:00",
  "videos": [
+  {
+   "id": "tY2PvV1zOdc",
+   "type": "講座",
+   "title": "EP276｜【跨年必聽】英國畢業生職缺剩15%！輝達「只租不賣」衝擊台廠？簡立峰總結2026AI劇變，看懂2027台灣紅利。專訪簡立峰（Google台灣前董事總經理）（上集）",
+   "speaker": "簡立峰",
+   "channel": "台灣事實查核中心（新聞真假掰）",
+   "date": "2026-12-30",
+   "approx": true,
+   "summary": "《新聞真假掰》跨年專訪簡立峰，回顧 2026 年 AI 的快速發展，談輝達可能改採租用模式對台灣供應鏈的衝擊，以及台灣最缺懂 AI 人才的問題（依節目介紹整理）。",
+   "tags": [
+    "AI產業趨勢",
+    "台灣供應鏈",
+    "AI人才"
+   ]
+  },
   {
    "approx": true,
    "channel": "天下雜誌",
@@ -18,19 +33,19 @@
    "type": "講座"
   },
   {
-   "id": "8J8W3TO4wbI",
-   "type": "講座",
-   "title": "「不再等人類下指令」2027規則改寫？AI「自己訓練自己」10倍速進化狂飆…「幫你訂票、排隊、領錢」人類恐連工作都不剩！？- 沈萬鈞 劉寶傑《寶傑怎麼說》20261223-1",
-   "speaker": "沈萬鈞（主持：劉寶傑）",
+   "approx": false,
    "channel": "寶傑怎麼說",
    "date": "2026-12-23",
-   "approx": false,
+   "id": "8J8W3TO4wbI",
+   "speaker": "沈萬鈞（主持：劉寶傑）",
    "summary": "《寶傑怎麼說》節目邀沈萬鈞對談 2027 年 AI 發展，談 AI 自我訓練加速進化與 AI 代理代辦日常事務對工作的衝擊（依標題整理）。",
    "tags": [
     "AI Agent",
     "AI趨勢",
     "AI與職場"
-   ]
+   ],
+   "title": "「不再等人類下指令」2027規則改寫？AI「自己訓練自己」10倍速進化狂飆…「幫你訂票、排隊、領錢」人類恐連工作都不剩！？- 沈萬鈞 劉寶傑《寶傑怎麼說》20261223-1",
+   "type": "講座"
   },
   {
    "approx": true,
@@ -49,34 +64,34 @@
    "type": "講座"
   },
   {
-   "id": "AMhMZsPBm-g",
-   "type": "講座",
-   "title": "The full Bill Gates interview: the AI risks no government is ready for",
-   "speaker": "比爾蓋茲（Bill Gates，主持：Zanny Minton Beddoes）",
+   "approx": false,
    "channel": "The Economist",
    "date": "2026-12-11",
-   "approx": false,
+   "id": "AMhMZsPBm-g",
+   "speaker": "比爾蓋茲（Bill Gates，主持：Zanny Minton Beddoes）",
    "summary": "《經濟學人》總編輯專訪比爾蓋茲，談 AI 已跨過網攻與生物恐攻的危險門檻但缺乏監管，並預估白領工作約 2 年、藍領約 4 年內受到衝擊，主張高能力模型應在受監控的平台上執行。",
    "tags": [
     "AI治理",
     "AI資安風險",
     "AI與職場"
-   ]
+   ],
+   "title": "The full Bill Gates interview: the AI risks no government is ready for",
+   "type": "講座"
   },
   {
-   "id": "JtqP8AufO64",
-   "type": "講座",
-   "title": "Elon Musk, The Singularity, & Exposing Fraud",
-   "speaker": "馬斯克（Elon Musk，主持：Tim Pool）",
+   "approx": true,
    "channel": "The Tim Pool Show",
    "date": "2026-12-07",
-   "approx": true,
+   "id": "JtqP8AufO64",
+   "speaker": "馬斯克（Elon Musk，主持：Tim Pool）",
    "summary": "馬斯克在 Tim Pool 節目約 94 分鐘專訪中表示「我們已經在奇點裡」，AI 遞迴自我改進的週期正在縮短，並預估 10–15 年內可能出現數十億台機器人、5–10 年內出現「全民高收入」（英文，無中文字幕）。",
    "tags": [
     "奇點",
     "超級智慧",
     "AI與職場"
-   ]
+   ],
+   "title": "Elon Musk, The Singularity, & Exposing Fraud",
+   "type": "講座"
   },
   {
    "approx": true,
@@ -491,19 +506,19 @@
    "type": "講座"
   },
   {
-   "id": "LVHmsT1GvsM",
-   "type": "講座",
-   "title": "东方卫视对话零一万物首席执行官李开复：中美AI哪家强？AI就该收费？中国能否引领全球AI治理？#记者观察 #WAIC2026",
-   "speaker": "李開復（零一萬物執行長）",
+   "approx": true,
    "channel": "东方卫视",
    "date": "2026-07-18",
-   "approx": true,
+   "id": "LVHmsT1GvsM",
+   "speaker": "李開復（零一萬物執行長）",
    "summary": "東方衛視在 2026 世界人工智能大會（WAIC，7/17–20）期間專訪李開復，談中美 AI 競爭、AI 服務收費模式與全球 AI 治理（依標題整理）。",
    "tags": [
     "AI產業趨勢",
     "中美AI競爭",
     "AI治理"
-   ]
+   ],
+   "title": "东方卫视对话零一万物首席执行官李开复：中美AI哪家强？AI就该收费？中国能否引领全球AI治理？#记者观察 #WAIC2026",
+   "type": "講座"
   },
   {
    "approx": false,
