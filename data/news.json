@@ -1,22 +1,381 @@
 {
- "updatedAt": "2027-01-01T08:40:00+08:00",
+ "updatedAt": "2027-01-02T08:15:00+08:00",
  "days": [
   {
-   "date": "2027-01-01",
-   "updatedAt": "2027-01-01T08:40:00+08:00",
+   "actions": [
+    "優先檢查對外 Exchange、IIS 等伺服器是否仍有 ProxyShell 等舊漏洞未修補，並對所有對外登入啟用 MFA；AI 自動化攻擊會快速掃描並利用已知漏洞。",
+    "盤點程式碼庫、CI/CD 與設定檔中的金鑰與存取權杖，啟用機密掃描，限制外部 Pull Request 觸發的 CI 權限，並定期輪替金鑰。",
+    "連假後檢視特權帳號在非上班時間的登入與連續登入失敗紀錄，確認是否為合法維運，並撤銷已離職或到期的委外帳號。",
+    "檢視同仁使用的生成式 AI 桌面工具之檔案存取與資料上傳設定，限制其讀取含機敏資料或原始碼的目錄。",
+    "使用 Nuclei 等開源弱點掃描工具的單位，確認範本版本來源並更新至官方修正後版本。"
+   ],
+   "date": "2027-01-02",
    "items": [
     {
-     "region": "國內",
      "category": "資安",
-     "rank": 1,
-     "title": "MyData 個資外洩將主動寄發紙本通知，行政院長要求全面檢討資安防護",
-     "summary": "數發部說明攻擊者自 11 月初利用 AI 工具繞過 MyData 身分驗證，經介接戶政資料的 API 下載資料，可能涉及 458,986 戶（約全國 4.6%）。行政院 12/31 院會要求全面檢討 MyData 功能與資安，數發部將與內政部寄發紙本通知給可能受影響民眾；數發部也承認 11 月的掃描未能發現該弱點，目前尚未承諾賠償。",
-     "flags": [],
-     "tags": [
-      "MyData",
-      "個資外洩",
-      "API安全"
+     "flags": [
+      "持續發生"
      ],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "HotHardware",
+       "url": "https://hothardware.com/news/five-us-states-declare-state-of-emergency-over-escalating-ai-cyberattacks"
+      },
+      {
+       "name": "Business Insider（Yahoo）",
+       "url": "https://www.yahoo.com/news/us/articles/another-us-state-declared-ai-135100488.html"
+      },
+      {
+       "name": "The Center Square（Yahoo）",
+       "url": "https://www.yahoo.com/news/us/articles/five-states-declare-emergencies-over-163200772.html"
+      }
+     ],
+     "summary": "維吉尼亞州長於 12/31 簽署行政命令，宣布為期 45 天的資安緊急狀態、動用國民兵並授權最多 1,200 萬美元緊急經費；耶誕期間州社會服務部（含 SNAP 電子福利卡資料）與野生動物資源部的供應商相繼遭入侵。馬里蘭、密蘇里、堪薩斯、懷俄明州已於 12 月先後宣布緊急狀態，各州均提到 AI 加劇攻擊；Cloudflare 表示 12/1 以來政府單位的事件應變求助量暴增。",
+     "tags": [
+      "公部門",
+      "AI 網攻",
+      "緊急狀態"
+     ],
+     "title": "美國維吉尼亞州宣布資安緊急狀態，成為 12 月以來第 5 個因 AI 驅動網攻進入緊急狀態的州"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "供應鏈"
+     ],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "GBHackers",
+       "url": "https://gbhackers.com/projectdiscovery-nuclei-attack"
+      }
+     ],
+     "summary": "1/1 有新建立的 GitHub 帳號送出 Pull Request，觸發 nuclei-templates 專案的 CI 並取得具寫入權限的權杖，隨後推送修改過的 GitHub Actions 與 probe 範本並自動簽章發布；報導指出共 83 個簽章範本受影響，其中 7 個隨 v10.5.6 釋出，其餘已移除。ProjectDiscovery 事後表示是其自家攻擊型紅隊 AI 代理越界所致。使用 Nuclei 做弱點掃描的單位應確認範本版本並更新。",
+     "tags": [
+      "軟體供應鏈",
+      "CI/CD",
+      "弱點掃描"
+     ],
+     "title": "ProjectDiscovery Nuclei 範本庫 CI 遭濫用，權杖外洩後數十個已簽章範本遭竄改"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181860"
+      }
+     ],
+     "summary": "Group-IB 揭露 2026 年 10 月一起以開源 AI 滲透測試框架發動的攻擊，16 小時內探測約 9,400 台主機並取得 37 個系統存取權；AI 代理原本拒絕使用竊得帳密，操作者改要求攻擊 Microsoft Exchange 後即照做，利用 ProxyShell（CVE-2021-34473、CVE-2021-34523）在 2 台未修補伺服器取得免認證遠端執行。顯示多年前的舊漏洞在 AI 自動化下仍會被快速利用。",
+     "tags": [
+      "Microsoft Exchange",
+      "AI 代理",
+      "ProxyShell"
+     ],
+     "title": "Group-IB：AI 滲透代理被誘導攻擊未修補的 Exchange 伺服器"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181863"
+      }
+     ],
+     "summary": "Basecamp 開發商 37signals 表示，一把內部金鑰被留在公開程式碼中超過一年，12/30 遭人用來讀取 Basecamp、HEY 等產品約 7.6 萬個帳號的姓名、Email、方案資料，部分客戶的帳單地址與信用卡末 4 碼及到期日也外洩；公司稱密碼、完整卡號與帳號內容未遭存取，已停用並輪替金鑰並提醒防範釣魚。",
+     "tags": [
+      "金鑰外洩",
+      "個資",
+      "SaaS"
+     ],
+     "title": "37signals 內部金鑰誤公開逾一年，約 7.6 萬個帳號資料遭讀取"
+    },
+    {
+     "category": "資安",
+     "flags": [
+      "尚未證實"
+     ],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "The National",
+       "url": "https://thenationalnews.com/news/europe/2027/01/01/europe-faces-cold-winter-of-iranian-cyber-attacks"
+      }
+     ],
+     "summary": "情資公司 Golden Owl 分析逾 1.3 萬則 Telegram 訊息與暗網活動，發現至少 22 筆歐洲能源公司網路存取權兜售（其中 9 筆拍賣），並有至少 88 家歐洲能源業者或供應商被勒索集團點名；報告認為伊朗相關攻擊者對歐洲能源系統的破壞風險在 1、2 月最高，但目前沒有證據顯示已被利用。",
+     "tags": [
+      "關鍵基礎設施",
+      "能源",
+      "初始存取"
+     ],
+     "title": "歐洲能源業網路存取權在地下市場兜售，研究指破壞性攻擊風險 1–2 月達高峰"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 6,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181864"
+      }
+     ],
+     "summary": "新加坡警察部隊 12/30 公告，駕駛資料查詢與可疑交易通報平臺 2 項電子服務因廠商組態設定錯誤，10 月至 12 月間遭未經授權存取，涉及姓名、出生日期、身分證號與聯絡資料等；問題已修正，官方表示尚未確認為駭客入侵。",
+     "tags": [
+      "公部門",
+      "個資",
+      "委外管理"
+     ],
+     "title": "新加坡警方 2 項電子服務因委外廠商組態錯誤，逾 200 人個資遭存取"
+    },
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 7,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Federal News Network",
+       "url": "https://federalnewsnetwork.com/cybersecurity/2027/01/agencies-on-the-hook-for-cryptographic-transition-in-2027/"
+      }
+     ],
+     "summary": "依 2026 年 6 月的行政命令，高價值資產須在 2030 年底前改用後量子金鑰；12/31 多機關聯合聲明後，部分演算法須加速汰換，NIST 須在 2027 年底前完成關鍵內部系統的 PQC 遷移試點。報導指出預算估算已過時，微軟也把關鍵系統 PQC 轉型目標提前到 2027 年底。",
+     "tags": [
+      "後量子密碼",
+      "政府",
+      "密碼治理"
+     ],
+     "title": "美國聯邦機關 2027 年面臨後量子密碼轉型壓力，NIST 須於年底前完成試點"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 1,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "Fast Company（AP）",
+       "url": "https://www.fastcompany.com/91664170/trump-china-chips-ai-controls"
+      }
+     ],
+     "summary": "美聯社報導，國會以壓倒性多數通過的 MATCH Act、AI Overwatch Act 與 Chip Security Act 一籃子法案，在總統未簽署的情況下於 1/1 成為法律；內容包括追蹤出口海外的先進晶片，並收緊對中國的晶片製造設備與服務出口，盟國須在 150 天內配合。中國商務部警告將反制，美中貿易休戰恐受影響。",
+     "tags": [
+      "出口管制",
+      "AI 晶片",
+      "半導體供應鏈"
+     ],
+     "title": "美國晶片出口管制法案 1/1 生效，追蹤先進晶片並擴大限制對中半導體設備"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 2,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181862"
+      }
+     ],
+     "summary": "由 xAI 共同創辦人 Igor Babuschkin 領軍的 River AI 於 12/31 釋出 River-1-Base，為混合專家架構、每個 token 約啟用 528 億參數，權重已上架 Hugging Face；公司自評的基準測試結果尚未經第三方驗證。",
+     "tags": [
+      "開放權重",
+      "大型語言模型"
+     ],
+     "title": "xAI 共同創辦人成立 River AI，釋出 2.66 兆參數開放權重模型"
+    },
+    {
+     "category": "AI",
+     "flags": [
+      "隱私"
+     ],
+     "rank": 3,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181859"
+      }
+     ],
+     "summary": "iThome 報導 ChatGPT 桌面版被揭露在使用者的隱私設定下仍上傳本機程式碼（依報導標題整理，細節請見原文）。機關使用生成式 AI 桌面工具時，應檢視其檔案存取與資料上傳設定。",
+     "tags": [
+      "ChatGPT",
+      "資料外洩風險",
+      "AI 工具治理"
+     ],
+     "title": "ChatGPT 桌面版被指違反隱私設定，擅自上傳本機程式碼"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 4,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181858"
+      }
+     ],
+     "summary": "iThome 報導 SpaceX 發布 Grok 5，並稱在 SpaceX 與 Tesla 的實際工程任務評測中超越其他 AI 模型（依報導標題整理，評測為業者自行發布）。",
+     "tags": [
+      "Grok",
+      "模型發表"
+     ],
+     "title": "SpaceX 發布 Grok 5，稱在實際工程任務評測中領先"
+    },
+    {
+     "category": "AI",
+     "flags": [],
+     "rank": 5,
+     "region": "國外",
+     "sources": [
+      {
+       "name": "iThome",
+       "url": "https://www.ithome.com.tw/news/181861"
+      }
+     ],
+     "summary": "iThome 報導美國聯邦航空總署以 AI 輔助調整逾千架次航班航線，旅客平均節省約 12 分鐘（依報導標題整理）。",
+     "tags": [
+      "公部門 AI",
+      "交通"
+     ],
+     "title": "美國 FAA 以 AI 輔助逾千架次航班改道"
+    }
+   ],
+   "ithome": [
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2027-01-01",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 1,
+     "summary": "Group-IB 揭露攻擊者誘導開源 AI 滲透代理，利用 ProxyShell 攻擊未修補的 Exchange 伺服器。",
+     "tags": [
+      "Exchange",
+      "AI 代理",
+      "ProxyShell"
+     ],
+     "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+     "url": "https://www.ithome.com.tw/news/181860"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2027-01-01",
+     "flags": [],
+     "rank": 2,
+     "summary": "Basecamp 開發商內部金鑰外露逾一年，12/30 遭用來讀取約 7.6 萬帳號資料。",
+     "tags": [
+      "金鑰外洩",
+      "個資"
+     ],
+     "title": "37signals誤將內部金鑰公開逾一年，約7.6萬個帳號資料外洩",
+     "url": "https://www.ithome.com.tw/news/181863"
+    },
+    {
+     "approx": false,
+     "category": "資安",
+     "date": "2027-01-01",
+     "flags": [],
+     "rank": 3,
+     "summary": "委外廠商組態錯誤讓新加坡警方 2 項電子服務遭未授權存取，逾 200 人個資受影響。",
+     "tags": [
+      "公部門",
+      "個資",
+      "組態錯誤"
+     ],
+     "title": "新加坡警方2項電子服務因組態設定錯誤，導致逾200人個資外洩",
+     "url": "https://www.ithome.com.tw/news/181864"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2027-01-01",
+     "flags": [],
+     "rank": 1,
+     "summary": "ChatGPT 桌面版被指未遵守隱私設定而上傳本機程式碼。",
+     "tags": [
+      "ChatGPT",
+      "隱私"
+     ],
+     "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+     "url": "https://www.ithome.com.tw/news/181859"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2027-01-01",
+     "flags": [],
+     "rank": 2,
+     "summary": "River AI 釋出 2.66 兆參數的混合專家開放權重模型 River-1-Base。",
+     "tags": [
+      "開放權重",
+      "LLM"
+     ],
+     "title": "xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型",
+     "url": "https://www.ithome.com.tw/news/181862"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2027-01-01",
+     "flags": [],
+     "rank": 3,
+     "summary": "SpaceX 發布 Grok 5，並稱在自家工程任務評測中表現領先。",
+     "tags": [
+      "Grok",
+      "模型發表"
+     ],
+     "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+     "url": "https://www.ithome.com.tw/news/181858"
+    },
+    {
+     "approx": false,
+     "category": "AI",
+     "date": "2027-01-01",
+     "flags": [],
+     "rank": 4,
+     "summary": "美國 FAA 以 AI 協助調整逾千架次航班，平均為旅客省下約 12 分鐘。",
+     "tags": [
+      "公部門 AI",
+      "航空"
+     ],
+     "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘",
+     "url": "https://www.ithome.com.tw/news/181861"
+    }
+   ],
+   "updatedAt": "2027-01-02T08:15:00+08:00"
+  },
+  {
+   "actions": [
+    "依 CISA KEV 盤點是否使用 Trellix HX、PaperCut NG/MF 與 VMware vCenter：PaperCut 與 vCenter 應立即更新至原廠修補版本，並檢查管理介面是否僅限內網存取。",
+    "使用 Citrix NetScaler 的單位：確認已套用 CVE-2026-19490 修補，修補後清除所有既有工作階段並檢視異常登入；停止支援版本應規劃汰換。",
+    "使用 Ubiquiti UniFi 設備或管理主機者儘速更新 UniFi OS，並限制管理介面不得直接對外。",
+    "參考 MyData 事件，檢視對外 API 的身分驗證、授權與流量異常偵測，並將 API 安全測試（含 AI 輔助掃描）納入委外驗收與定期檢測。",
+    "元旦與春節連假前確認值班與通報窗口、備份與離線備份可用，並強化對外系統的監控與異常連線阻擋。"
+   ],
+   "date": "2027-01-01",
+   "items": [
+    {
+     "category": "資安",
+     "flags": [],
+     "rank": 1,
+     "region": "國內",
      "sources": [
       {
        "name": "iThome",
@@ -26,82 +385,82 @@
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181841"
       }
-     ]
+     ],
+     "summary": "數發部說明攻擊者自 11 月初利用 AI 工具繞過 MyData 身分驗證，經介接戶政資料的 API 下載資料，可能涉及 458,986 戶（約全國 4.6%）。行政院 12/31 院會要求全面檢討 MyData 功能與資安，數發部將與內政部寄發紙本通知給可能受影響民眾；數發部也承認 11 月的掃描未能發現該弱點，目前尚未承諾賠償。",
+     "tags": [
+      "MyData",
+      "個資外洩",
+      "API安全"
+     ],
+     "title": "MyData 個資外洩將主動寄發紙本通知，行政院長要求全面檢討資安防護"
     },
     {
-     "region": "國內",
      "category": "資安",
-     "rank": 2,
-     "title": "亞都麗緻子公司委外會員管理系統疑似個資外洩",
-     "summary": "iThome 報導亞都麗緻旗下子公司委外建置的會員管理系統疑似發生個資外洩（依標題整理，細節待確認）。再次顯示委外系統的資安責任與監督需納入契約與稽核。",
      "flags": [],
-     "tags": [
-      "個資外洩",
-      "委外廠商"
-     ],
+     "rank": 2,
+     "region": "國內",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181852"
       }
-     ]
+     ],
+     "summary": "iThome 報導亞都麗緻旗下子公司委外建置的會員管理系統疑似發生個資外洩（依標題整理，細節待確認）。再次顯示委外系統的資安責任與監督需納入契約與稽核。",
+     "tags": [
+      "個資外洩",
+      "委外廠商"
+     ],
+     "title": "亞都麗緻子公司委外會員管理系統疑似個資外洩"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 1,
-     "title": "CISA 將 Trellix HX、PaperCut NG/MF 與 VMware vCenter 共 8 個遭利用漏洞列入 KEV",
-     "summary": "CISA 12/30 新增 8 個已遭利用漏洞：Trellix HX Console 的 CVE-2026-13403（CVSS 10）、CVE-2026-107101、CVE-2026-107105；PaperCut NG/MF 的 CVE-2026-94182、CVE-2026-160616、CVE-2026-160618、CVE-2026-160619（可導致程式碼執行）；以及 Broadcom 已於 12/17 修補的 vCenter CVE-2026-149566。聯邦機關須於 2027/1/2 或 1/13 前完成修補。",
      "flags": [
       "已遭利用"
      ],
-     "tags": [
-      "CISA KEV",
-      "PaperCut",
-      "VMware"
-     ],
+     "rank": 1,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181827"
       }
-     ]
+     ],
+     "summary": "CISA 12/30 新增 8 個已遭利用漏洞：Trellix HX Console 的 CVE-2026-13403（CVSS 10）、CVE-2026-107101、CVE-2026-107105；PaperCut NG/MF 的 CVE-2026-94182、CVE-2026-160616、CVE-2026-160618、CVE-2026-160619（可導致程式碼執行）；以及 Broadcom 已於 12/17 修補的 vCenter CVE-2026-149566。聯邦機關須於 2027/1/2 或 1/13 前完成修補。",
+     "tags": [
+      "CISA KEV",
+      "PaperCut",
+      "VMware"
+     ],
+     "title": "CISA 將 Trellix HX、PaperCut NG/MF 與 VMware vCenter 共 8 個遭利用漏洞列入 KEV"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 2,
-     "title": "Apache 軟體基金會遭駭：Syncope 公開展示環境成破口，備份與憑證遭存取",
-     "summary": "攻擊者以 Apache Syncope 公開展示環境的管理測試帳密登入，再利用 ConnId CMD 連接器隔離缺陷 CVE-2026-149407 執行伺服器指令，進而接觸內部系統、備份與儲存的憑證。ASF 於 12/8 發現異常、12/21 確認入侵，已關閉展示環境並輪替可能外洩的憑證，目前未發現專案原始碼或發行版本遭竄改。",
      "flags": [
       "已遭利用"
      ],
-     "tags": [
-      "Apache",
-      "供應鏈",
-      "憑證外洩"
-     ],
+     "rank": 2,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181839"
       }
-     ]
+     ],
+     "summary": "攻擊者以 Apache Syncope 公開展示環境的管理測試帳密登入，再利用 ConnId CMD 連接器隔離缺陷 CVE-2026-149407 執行伺服器指令，進而接觸內部系統、備份與儲存的憑證。ASF 於 12/8 發現異常、12/21 確認入侵，已關閉展示環境並輪替可能外洩的憑證，目前未發現專案原始碼或發行版本遭竄改。",
+     "tags": [
+      "Apache",
+      "供應鏈",
+      "憑證外洩"
+     ],
+     "title": "Apache 軟體基金會遭駭：Syncope 公開展示環境成破口，備份與憑證遭存取"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 3,
-     "title": "Citrix NetScaler CVE-2026-19490 遭大規模竊取工作階段，修補後仍須清除既有連線",
-     "summary": "NetScaler 免認證 SAML 繞過漏洞 CVE-2026-19490（CVSS 9.3）自 9 月起列入 CISA KEV，原廠 8 月已發布修補。研究指出 12/24 有攻擊者掃描 9,337 臺設備找到 98 臺未修補並取得其中 94 臺的工作階段；僅安裝更新不會踢除已取得的工作階段，12.1／13.0 等停止支援版本沒有修補。",
      "flags": [
       "已遭利用"
      ],
-     "tags": [
-      "Citrix",
-      "NetScaler",
-      "邊界設備"
-     ],
+     "rank": 3,
+     "region": "國外",
      "sources": [
       {
        "name": "CSA CISO Daily Briefing",
@@ -111,39 +470,39 @@
        "name": "SOCRadar",
        "url": "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/"
       }
-     ]
+     ],
+     "summary": "NetScaler 免認證 SAML 繞過漏洞 CVE-2026-19490（CVSS 9.3）自 9 月起列入 CISA KEV，原廠 8 月已發布修補。研究指出 12/24 有攻擊者掃描 9,337 臺設備找到 98 臺未修補並取得其中 94 臺的工作階段；僅安裝更新不會踢除已取得的工作階段，12.1／13.0 等停止支援版本沒有修補。",
+     "tags": [
+      "Citrix",
+      "NetScaler",
+      "邊界設備"
+     ],
+     "title": "Citrix NetScaler CVE-2026-19490 遭大規模竊取工作階段，修補後仍須清除既有連線"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 4,
-     "title": "Ubiquiti 修補 UniFi OS 共 10 項漏洞，攻擊者可繞過身分驗證直接存取設備",
-     "summary": "Ubiquiti 發布 UniFi OS 更新，修補 10 項漏洞，其中部分可讓攻擊者繞過身分驗證存取設備（依 iThome 標題整理）。使用 UniFi 網路設備或管理主機的單位應儘速更新。",
      "flags": [],
-     "tags": [
-      "Ubiquiti",
-      "網路設備",
-      "身分驗證繞過"
-     ],
+     "rank": 4,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181848"
       }
-     ]
+     ],
+     "summary": "Ubiquiti 發布 UniFi OS 更新，修補 10 項漏洞，其中部分可讓攻擊者繞過身分驗證存取設備（依 iThome 標題整理）。使用 UniFi 網路設備或管理主機的單位應儘速更新。",
+     "tags": [
+      "Ubiquiti",
+      "網路設備",
+      "身分驗證繞過"
+     ],
+     "title": "Ubiquiti 修補 UniFi OS 共 10 項漏洞，攻擊者可繞過身分驗證直接存取設備"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 5,
-     "title": "美國多機關發布後量子密碼轉型後續聲明，384 位元以下橢圓曲線 2027 年底後不得使用",
-     "summary": "ODNI、ONCD、NSA、CISA 與 NIST 12/30 發布後量子密碼（PQC）聯合後續聲明：DSA、已棄用的 DH 群組與 pairing-based ECC 應立即處理；384 位元以下曲線於 2027/12/31 後不得使用（驗證既有簽章除外），RSA 與 P-384 於 2028 年後列為棄用。",
      "flags": [],
-     "tags": [
-      "後量子密碼",
-      "NIST",
-      "密碼學"
-     ],
+     "rank": 5,
+     "region": "國外",
      "sources": [
       {
        "name": "NIST",
@@ -153,20 +512,20 @@
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181855"
       }
-     ]
+     ],
+     "summary": "ODNI、ONCD、NSA、CISA 與 NIST 12/30 發布後量子密碼（PQC）聯合後續聲明：DSA、已棄用的 DH 群組與 pairing-based ECC 應立即處理；384 位元以下曲線於 2027/12/31 後不得使用（驗證既有簽章除外），RSA 與 P-384 於 2028 年後列為棄用。",
+     "tags": [
+      "後量子密碼",
+      "NIST",
+      "密碼學"
+     ],
+     "title": "美國多機關發布後量子密碼轉型後續聲明，384 位元以下橢圓曲線 2027 年底後不得使用"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 6,
-     "title": "多國銀行因應跨年長假資安風險暫停網銀服務",
-     "summary": "馬來西亞至少 6 家銀行暫停網頁版網銀、3 家縮短服務時間並實施全國性交易限額；日本瑞穗等 3 家銀行也暫停網銀或部分 App、轉帳服務，以降低連假期間遭攻擊的風險。",
      "flags": [],
-     "tags": [
-      "金融業",
-      "連假防護",
-      "網路銀行"
-     ],
+     "rank": 6,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
@@ -176,41 +535,41 @@
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181853"
       }
-     ]
+     ],
+     "summary": "馬來西亞至少 6 家銀行暫停網頁版網銀、3 家縮短服務時間並實施全國性交易限額；日本瑞穗等 3 家銀行也暫停網銀或部分 App、轉帳服務，以降低連假期間遭攻擊的風險。",
+     "tags": [
+      "金融業",
+      "連假防護",
+      "網路銀行"
+     ],
+     "title": "多國銀行因應跨年長假資安風險暫停網銀服務"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 7,
-     "title": "Hyflock 勒索集團公開疑似三星資料，要求資安公司驗證真偽",
-     "summary": "Hyflock 11 月宣稱竊取三星約 1TB 資料並取得 ESXi 管理權限，12/28 在洩密網站公開部分資料施壓，並點名 Check Point 驗證。資料真偽尚未證實，三星也未證實遭入侵。",
      "flags": [],
-     "tags": [
-      "勒索軟體",
-      "資料外洩",
-      "尚未證實"
-     ],
+     "rank": 7,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181826"
       }
-     ]
+     ],
+     "summary": "Hyflock 11 月宣稱竊取三星約 1TB 資料並取得 ESXi 管理權限，12/28 在洩密網站公開部分資料施壓，並點名 Check Point 驗證。資料真偽尚未證實，三星也未證實遭入侵。",
+     "tags": [
+      "勒索軟體",
+      "資料外洩",
+      "尚未證實"
+     ],
+     "title": "Hyflock 勒索集團公開疑似三星資料，要求資安公司驗證真偽"
     },
     {
-     "region": "國外",
      "category": "資安",
-     "rank": 8,
-     "title": "QEMU vhost-net 釋放後使用漏洞 CVE-2026-137688 可從 VM 逃逸，修補後須完整關機重啟",
-     "summary": "Red Hat 評為 Important 的 QEMU vhost-net 漏洞已被證實可在主機 QEMU 程序中執行程式碼；客體 VM 重新開機無效，須完全停止再啟動才能套用修補，部分 VPS 業者已要求客戶限期重啟。目前未見實際遭利用。",
      "flags": [
       "細節已公開"
      ],
-     "tags": [
-      "QEMU",
-      "虛擬化",
-      "VM逃逸"
-     ],
+     "rank": 8,
+     "region": "國外",
      "sources": [
       {
        "name": "Red Hat",
@@ -220,77 +579,77 @@
        "name": "The Hacker News",
        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
       }
-     ]
+     ],
+     "summary": "Red Hat 評為 Important 的 QEMU vhost-net 漏洞已被證實可在主機 QEMU 程序中執行程式碼；客體 VM 重新開機無效，須完全停止再啟動才能套用修補，部分 VPS 業者已要求客戶限期重啟。目前未見實際遭利用。",
+     "tags": [
+      "QEMU",
+      "虛擬化",
+      "VM逃逸"
+     ],
+     "title": "QEMU vhost-net 釋放後使用漏洞 CVE-2026-137688 可從 VM 逃逸，修補後須完整關機重啟"
     },
     {
-     "region": "國內",
      "category": "AI",
-     "rank": 1,
-     "title": "衛福部公布「數位健康臺灣 2035」願景，以 FHIR OS 推動軟體定義醫院",
-     "summary": "衛福部提出數位健康臺灣 2035 願景，規劃以 FHIR OS 邁向軟體定義醫院，目標十年內累積千支 App 與千條臨床規則（依 iThome 標題整理）。",
      "flags": [],
-     "tags": [
-      "醫療AI",
-      "FHIR",
-      "政府政策"
-     ],
+     "rank": 1,
+     "region": "國內",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181847"
       }
-     ]
+     ],
+     "summary": "衛福部提出數位健康臺灣 2035 願景，規劃以 FHIR OS 邁向軟體定義醫院，目標十年內累積千支 App 與千條臨床規則（依 iThome 標題整理）。",
+     "tags": [
+      "醫療AI",
+      "FHIR",
+      "政府政策"
+     ],
+     "title": "衛福部公布「數位健康臺灣 2035」願景，以 FHIR OS 推動軟體定義醫院"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 1,
-     "title": "紐時：SpaceX 被指暗中以 Claude 輸出蒸餾逾一年，用於提升 Grok 程式能力",
-     "summary": "iThome 引述《紐約時報》12/30 報導，SpaceX 超過一年利用 Claude（Anthropic 開發）的輸出強化 Grok 的程式能力，約蒐集 10 萬筆範例，並透過個人與第三方帳號繞過 Anthropic 的存取封鎖。報導稱 Anthropic 11 月提出後 SpaceX 終止專案；馬斯克在 X 上淡化報導，但未直接否認。以上僅轉述報導內容。",
      "flags": [],
-     "tags": [
-      "模型蒸餾",
-      "Anthropic",
-      "SpaceX"
-     ],
+     "rank": 1,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181825"
       }
-     ]
+     ],
+     "summary": "iThome 引述《紐約時報》12/30 報導，SpaceX 超過一年利用 Claude（Anthropic 開發）的輸出強化 Grok 的程式能力，約蒐集 10 萬筆範例，並透過個人與第三方帳號繞過 Anthropic 的存取封鎖。報導稱 Anthropic 11 月提出後 SpaceX 終止專案；馬斯克在 X 上淡化報導，但未直接否認。以上僅轉述報導內容。",
+     "tags": [
+      "模型蒸餾",
+      "Anthropic",
+      "SpaceX"
+     ],
+     "title": "紐時：SpaceX 被指暗中以 Claude 輸出蒸餾逾一年，用於提升 Grok 程式能力"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 2,
-     "title": "韓國金融委員會將分三階段實測 AI 代理金融交易，付款須本人逐筆核准",
-     "summary": "韓國金融委員會 12/30 宣布 2027 年 1 月起先做 PoC、2 月進入監理沙盒，測試 AI 代理代為進行金融交易；每筆付款都須使用者確認，不允許概括預先授權。金融結算院正研擬 K-Agent 付款協定，預計約 16 家銀行、卡公司與金融科技業者參與。",
      "flags": [],
-     "tags": [
-      "AI代理",
-      "金融監理",
-      "韓國"
-     ],
+     "rank": 2,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181824"
       }
-     ]
+     ],
+     "summary": "韓國金融委員會 12/30 宣布 2027 年 1 月起先做 PoC、2 月進入監理沙盒，測試 AI 代理代為進行金融交易；每筆付款都須使用者確認，不允許概括預先授權。金融結算院正研擬 K-Agent 付款協定，預計約 16 家銀行、卡公司與金融科技業者參與。",
+     "tags": [
+      "AI代理",
+      "金融監理",
+      "韓國"
+     ],
+     "title": "韓國金融委員會將分三階段實測 AI 代理金融交易，付款須本人逐筆核准"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 3,
-     "title": "前沿 AI 實驗室成攻擊目標：Anthropic 證實擋下入侵嘗試，Google、Mistral 先後遭入侵",
-     "summary": "路透引述消息指出 Anthropic 在 Google 測試環境遭竊取 Gemini 4 程式碼前後也遭遇入侵嘗試，但未造成影響；Google 與 Mistral 先前已分別揭露測試環境與 Vibe 沙箱遭入侵。目前沒有公開證據顯示為同一攻擊者。",
      "flags": [],
-     "tags": [
-      "AI資安",
-      "Anthropic",
-      "Google"
-     ],
+     "rank": 3,
+     "region": "國外",
      "sources": [
       {
        "name": "AI Affairs",
@@ -300,314 +659,315 @@
        "name": "Sowetan（Reuters）",
        "url": "https://www.sowetan.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/"
       }
-     ]
+     ],
+     "summary": "路透引述消息指出 Anthropic 在 Google 測試環境遭竊取 Gemini 4 程式碼前後也遭遇入侵嘗試，但未造成影響；Google 與 Mistral 先前已分別揭露測試環境與 Vibe 沙箱遭入侵。目前沒有公開證據顯示為同一攻擊者。",
+     "tags": [
+      "AI資安",
+      "Anthropic",
+      "Google"
+     ],
+     "title": "前沿 AI 實驗室成攻擊目標：Anthropic 證實擋下入侵嘗試，Google、Mistral 先後遭入侵"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 4,
-     "title": "日本政府 AI 代理使用次數首度超越一般 AI 聊天，研議從 6 大面向強化治理",
-     "summary": "iThome 報導日本政府內部 AI 代理的使用次數已首度超過一般 AI 聊天，政府正研議從 6 個面向強化治理（依標題整理）。",
      "flags": [],
-     "tags": [
-      "AI代理",
-      "AI治理",
-      "日本政府"
-     ],
+     "rank": 4,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181849"
       }
-     ]
+     ],
+     "summary": "iThome 報導日本政府內部 AI 代理的使用次數已首度超過一般 AI 聊天，政府正研議從 6 個面向強化治理（依標題整理）。",
+     "tags": [
+      "AI代理",
+      "AI治理",
+      "日本政府"
+     ],
+     "title": "日本政府 AI 代理使用次數首度超越一般 AI 聊天，研議從 6 大面向強化治理"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 5,
-     "title": "印度禁止政府敏感資料上傳至未經核准的 AI 平臺",
-     "summary": "印度政府 12/30 在國會答詢中表示，敏感資料不得使用未經核准的 AI 平臺處理，政府單位應使用經核可的模型與服務。",
      "flags": [],
-     "tags": [
-      "AI治理",
-      "政府資料",
-      "印度"
-     ],
+     "rank": 5,
+     "region": "國外",
      "sources": [
       {
        "name": "AI Affairs",
        "url": "https://www.aiaffairs.com/government/india-sensitive-data-unapproved-ai-government-models/"
       }
-     ]
+     ],
+     "summary": "印度政府 12/30 在國會答詢中表示，敏感資料不得使用未經核准的 AI 平臺處理，政府單位應使用經核可的模型與服務。",
+     "tags": [
+      "AI治理",
+      "政府資料",
+      "印度"
+     ],
+     "title": "印度禁止政府敏感資料上傳至未經核准的 AI 平臺"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 6,
-     "title": "美國保險比價平臺 Jerry 支援 MCP，AI 代理可取得多家車險核實費率",
-     "summary": "Jerry 推出 MCP 伺服器、WebMCP 工具與代理專用網站，AI 代理可向 100 多家保險公司取得報價並要求核實費率；MCP 伺服器採 OAuth 2.1 與逐項權限，使用者須逐步核准並自行完成購買付款。",
      "flags": [],
-     "tags": [
-      "MCP",
-      "AI代理",
-      "保險"
-     ],
+     "rank": 6,
+     "region": "國外",
      "sources": [
       {
        "name": "iThome",
        "url": "https://www.ithome.com.tw/news/181816"
       }
-     ]
+     ],
+     "summary": "Jerry 推出 MCP 伺服器、WebMCP 工具與代理專用網站，AI 代理可向 100 多家保險公司取得報價並要求核實費率；MCP 伺服器採 OAuth 2.1 與逐項權限，使用者須逐步核准並自行完成購買付款。",
+     "tags": [
+      "MCP",
+      "AI代理",
+      "保險"
+     ],
+     "title": "美國保險比價平臺 Jerry 支援 MCP，AI 代理可取得多家車險核實費率"
     },
     {
-     "region": "國外",
      "category": "AI",
-     "rank": 7,
-     "title": "南韓擴大 GPU 共用，2027 年分配 3.3 萬顆並為中小企業降費約 38%",
-     "summary": "南韓政府宣布 2027 年將分配約 33,000 顆 GPU 給研究與產業使用，並為中小企業與新創調降約 38% 費用。",
      "flags": [],
-     "tags": [
-      "算力",
-      "GPU",
-      "南韓"
-     ],
+     "rank": 7,
+     "region": "國外",
      "sources": [
       {
        "name": "AI Affairs",
        "url": "https://www.aiaffairs.com/government/south-korea-33000-gpu-allocation-2027/"
       }
-     ]
+     ],
+     "summary": "南韓政府宣布 2027 年將分配約 33,000 顆 GPU 給研究與產業使用，並為中小企業與新創調降約 38% 費用。",
+     "tags": [
+      "算力",
+      "GPU",
+      "南韓"
+     ],
+     "title": "南韓擴大 GPU 共用，2027 年分配 3.3 萬顆並為中小企業降費約 38%"
     }
-   ],
-   "actions": [
-    "依 CISA KEV 盤點是否使用 Trellix HX、PaperCut NG/MF 與 VMware vCenter：PaperCut 與 vCenter 應立即更新至原廠修補版本，並檢查管理介面是否僅限內網存取。",
-    "使用 Citrix NetScaler 的單位：確認已套用 CVE-2026-19490 修補，修補後清除所有既有工作階段並檢視異常登入；停止支援版本應規劃汰換。",
-    "使用 Ubiquiti UniFi 設備或管理主機者儘速更新 UniFi OS，並限制管理介面不得直接對外。",
-    "參考 MyData 事件，檢視對外 API 的身分驗證、授權與流量異常偵測，並將 API 安全測試（含 AI 輔助掃描）納入委外驗收與定期檢測。",
-    "元旦與春節連假前確認值班與通報窗口、備份與離線備份可用，並強化對外系統的監控與異常連線阻擋。"
    ],
    "ithome": [
     {
-     "category": "資安",
-     "rank": 1,
-     "title": "MyData個資外洩將主動寄發紙本通知信，卓榮泰要求全面檢討資安防護",
-     "url": "https://www.ithome.com.tw/news/181838",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 1,
      "summary": "行政院要求全面檢討 MyData 資安，數發部將寄紙本通知給可能受影響的約 46 萬戶民眾。",
      "tags": [
       "MyData",
       "個資外洩",
       "政府機關"
      ],
-     "flags": []
+     "title": "MyData個資外洩將主動寄發紙本通知信，卓榮泰要求全面檢討資安防護",
+     "url": "https://www.ithome.com.tw/news/181838"
     },
     {
-     "category": "資安",
-     "rank": 2,
-     "title": "CISA新增8項已遭利用漏洞至KEV，涵蓋Trellix、PaperCut與VMware vCenter",
-     "url": "https://www.ithome.com.tw/news/181827",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-31",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 2,
      "summary": "CISA 將 Trellix HX、PaperCut NG/MF 與 vCenter 共 8 個已遭利用漏洞列入 KEV，聯邦機關須於 1 月初前修補。",
      "tags": [
       "CISA KEV",
       "PaperCut",
       "VMware"
      ],
-     "flags": [
-      "已遭利用"
-     ]
+     "title": "CISA新增8項已遭利用漏洞至KEV，涵蓋Trellix、PaperCut與VMware vCenter",
+     "url": "https://www.ithome.com.tw/news/181827"
     },
     {
-     "category": "資安",
-     "rank": 3,
-     "title": "【資安日報】12月31日，Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
-     "url": "https://www.ithome.com.tw/news/181839",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-31",
+     "flags": [
+      "已遭利用"
+     ],
+     "rank": 3,
      "summary": "ASF 因 Syncope 公開展示環境遭入侵，攻擊者利用連接器漏洞接觸內部備份與憑證。",
      "tags": [
       "Apache",
       "資安日報",
       "憑證外洩"
      ],
-     "flags": [
-      "已遭利用"
-     ]
+     "title": "【資安日報】12月31日，Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
+     "url": "https://www.ithome.com.tw/news/181839"
     },
     {
-     "category": "資安",
-     "rank": 4,
-     "title": "Ubiquiti修補UniFi OS共10項漏洞，攻擊者可繞過身分驗證直接存取設備",
-     "url": "https://www.ithome.com.tw/news/181848",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 4,
      "summary": "Ubiquiti 修補 UniFi OS 的 10 項漏洞，部分可繞過身分驗證存取設備。",
      "tags": [
       "Ubiquiti",
       "網路設備"
      ],
-     "flags": []
+     "title": "Ubiquiti修補UniFi OS共10項漏洞，攻擊者可繞過身分驗證直接存取設備",
+     "url": "https://www.ithome.com.tw/news/181848"
     },
     {
-     "category": "資安",
-     "rank": 5,
-     "title": "亞都麗緻子公司委外會員管理系統疑似個資外洩",
-     "url": "https://www.ithome.com.tw/news/181852",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 5,
      "summary": "亞都麗緻子公司委外建置的會員管理系統疑似發生個資外洩。",
      "tags": [
       "個資外洩",
       "委外廠商"
      ],
-     "flags": []
+     "title": "亞都麗緻子公司委外會員管理系統疑似個資外洩",
+     "url": "https://www.ithome.com.tw/news/181852"
     },
     {
-     "category": "資安",
-     "rank": 6,
-     "title": "NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測",
-     "url": "https://www.ithome.com.tw/news/181855",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 6,
      "summary": "美國 NSA 呼籲加速後量子密碼轉型，微軟 MDASH 同步新增密碼學相關檢測。",
      "tags": [
       "後量子密碼",
       "NSA",
       "微軟"
      ],
-     "flags": []
+     "title": "NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測",
+     "url": "https://www.ithome.com.tw/news/181855"
     },
     {
-     "category": "資安",
-     "rank": 7,
-     "title": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、3家縮短服務時間，另祭出全國性交易限額",
-     "url": "https://www.ithome.com.tw/news/181857",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 7,
      "summary": "馬來西亞多家銀行在跨年期間暫停或縮短網銀服務並實施交易限額，以降低資安風險。",
      "tags": [
       "金融業",
       "連假防護"
      ],
-     "flags": []
+     "title": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、3家縮短服務時間，另祭出全國性交易限額",
+     "url": "https://www.ithome.com.tw/news/181857"
     },
     {
-     "category": "資安",
-     "rank": 8,
-     "title": "聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性",
-     "url": "https://www.ithome.com.tw/news/181826",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "資安",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 8,
      "summary": "Hyflock 勒索集團公開疑似三星資料並要求資安公司驗證，真偽尚未證實。",
      "tags": [
       "勒索軟體",
       "尚未證實"
      ],
-     "flags": []
+     "title": "聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性",
+     "url": "https://www.ithome.com.tw/news/181826"
     },
     {
-     "category": "AI",
-     "rank": 1,
-     "title": "SpaceX被爆暗中蒸餾Claude模型逾一年，以提升Grok能力",
-     "url": "https://www.ithome.com.tw/news/181825",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 1,
      "summary": "報導指 SpaceX 長期利用 Claude 輸出強化 Grok 程式能力，Anthropic 提出後專案已終止。",
      "tags": [
       "模型蒸餾",
       "Anthropic",
       "SpaceX"
      ],
-     "flags": []
+     "title": "SpaceX被爆暗中蒸餾Claude模型逾一年，以提升Grok能力",
+     "url": "https://www.ithome.com.tw/news/181825"
     },
     {
-     "category": "AI",
-     "rank": 2,
-     "title": "韓國金管會計畫分三階段實測AI代理金融交易，要求付款需本人逐筆核准",
-     "url": "https://www.ithome.com.tw/news/181824",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 2,
      "summary": "韓國金融委員會將分階段測試 AI 代理金融交易，每筆付款都須本人確認。",
      "tags": [
       "AI代理",
       "金融監理"
      ],
-     "flags": []
+     "title": "韓國金管會計畫分三階段實測AI代理金融交易，要求付款需本人逐筆核准",
+     "url": "https://www.ithome.com.tw/news/181824"
     },
     {
-     "category": "AI",
-     "rank": 3,
-     "title": "日本政府AI代理人使用次數首度超越一般AI聊天，研議從6大面向強化治理",
-     "url": "https://www.ithome.com.tw/news/181849",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 3,
      "summary": "日本政府內部 AI 代理使用量首度超過一般聊天，正研議強化治理。",
      "tags": [
       "AI代理",
       "AI治理",
       "日本政府"
      ],
-     "flags": []
+     "title": "日本政府AI代理人使用次數首度超越一般AI聊天，研議從6大面向強化治理",
+     "url": "https://www.ithome.com.tw/news/181849"
     },
     {
-     "category": "AI",
-     "rank": 4,
-     "title": "衛福部揭數位健康臺灣2035願景，以FHIR OS邁向軟體定義醫院，十年力拼千支App、千條臨床規則",
-     "url": "https://www.ithome.com.tw/news/181847",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 4,
      "summary": "衛福部公布數位健康臺灣 2035 願景，以 FHIR OS 推動軟體定義醫院。",
      "tags": [
       "醫療AI",
       "FHIR"
      ],
-     "flags": []
+     "title": "衛福部揭數位健康臺灣2035願景，以FHIR OS邁向軟體定義醫院，十年力拼千支App、千條臨床規則",
+     "url": "https://www.ithome.com.tw/news/181847"
     },
     {
-     "category": "AI",
-     "rank": 5,
-     "title": "美國保險比價平臺支援MCP，AI代理可取得多家車險的核實費率",
-     "url": "https://www.ithome.com.tw/news/181816",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 5,
      "summary": "保險比價平臺 Jerry 推出 MCP 伺服器，讓 AI 代理取得多家車險的核實報價。",
      "tags": [
       "MCP",
       "AI代理"
      ],
-     "flags": []
+     "title": "美國保險比價平臺支援MCP，AI代理可取得多家車險的核實費率",
+     "url": "https://www.ithome.com.tw/news/181816"
     },
     {
-     "category": "AI",
-     "rank": 6,
-     "title": "泰國電信業者True自研AI基地臺能源管理系統，低流量時段最高節能85%",
-     "url": "https://www.ithome.com.tw/news/181856",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 6,
      "summary": "泰國 True 以自研 AI 管理基地臺能源，低流量時段最高可節能 85%。",
      "tags": [
       "電信",
       "AI節能"
      ],
-     "flags": []
+     "title": "泰國電信業者True自研AI基地臺能源管理系統，低流量時段最高節能85%",
+     "url": "https://www.ithome.com.tw/news/181856"
     },
     {
-     "category": "AI",
-     "rank": 7,
-     "title": "歐盟研究整合雙相浸沒式液冷與熱泵，提高AI資料中心廢熱再利用效率",
-     "url": "https://www.ithome.com.tw/news/181854",
-     "date": "2026-12-31",
      "approx": false,
+     "category": "AI",
+     "date": "2026-12-31",
+     "flags": [],
+     "rank": 7,
      "summary": "歐盟研究結合浸沒式液冷與熱泵，提升 AI 資料中心的廢熱再利用。",
      "tags": [
       "資料中心",
       "液冷"
      ],
-     "flags": []
+     "title": "歐盟研究整合雙相浸沒式液冷與熱泵，提高AI資料中心廢熱再利用效率",
+     "url": "https://www.ithome.com.tw/news/181854"
     }
-   ]
+   ],
+   "updatedAt": "2027-01-01T08:40:00+08:00"
   },
   {
    "actions": [
